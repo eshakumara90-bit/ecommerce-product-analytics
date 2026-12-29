@@ -1,0 +1,11 @@
+rank,product_id,product_name,category,discounted_price,actual_price,discount_percentage,rating,rating_count,adjusted_rating,ranking_score
+1,B0101149,PrimeGear Air Fryer 4L Series-5,Home&Kitchen,147.54,447.1,67.0,4.6,45000.0,4.5993,81.07
+2,B0101032,Lumina Air Fryer 4L Series-5,Home&Kitchen,1110.76,2177.96,49.0,4.7,186172.0,4.6998,79.99
+3,B0100752,EcoHome Power Bank 20000mAh Series-1,Electronics,62.4,120.0,48.0,4.4,206026.0,4.3999,78.45
+4,B0101178,Velo Wireless Earbuds Series-8,Electronics,52.8,120.0,56.0,4.7,11820.0,4.6969,78.21
+5,B0100624,Lumina Gaming Mousepad Series-2,Computers&Accessories,58.8,120.0,51.0,4.6,25071.0,4.5988,77.27
+6,B0100064,EcoHome Laptop Stand Series-8,Computers&Accessories,58.8,120.0,51.0,4.4,92371.0,4.3998,77.23
+7,B0100646,Velo Webcam 1080p Series-7,Computers&Accessories,1794.25,4721.71,62.0,5.0,3321.0,4.9828,77.08
+8,B0100234,ProCraft Sticky Notes Bundle Series-8,OfficeProducts,309.63,491.48,37.0,4.9,23328.0,4.8978,77.03
+9,B0101064,Apex Laptop Stand Series-4,Computers&Accessories,832.1,1364.1,39.0,5.0,15937.0,4.9964,77.01
+10,B0100261,Apex Gaming Mousepad Series-8,Computers&Accessories,1246.55,3196.29,61.0,4.4,107097.0,4.3999,76.32

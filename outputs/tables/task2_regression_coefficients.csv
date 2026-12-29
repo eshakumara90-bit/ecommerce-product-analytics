@@ -1,0 +1,12 @@
+feature,coefficient,std_error,t_stat,p_value
+intercept,3.89402,0.07937,49.06,0.0
+discount_percentage,-0.00171,0.00065,-2.618,0.00895
+log_discounted_price,0.0384,0.00904,4.246,2e-05
+log_rating_count,0.0363,0.00548,6.624,0.0
+cat_Electronics,-0.1275,0.03034,-4.202,3e-05
+cat_Health&PersonalCare,-0.28318,0.04682,-6.048,0.0
+cat_Home&Kitchen,-0.17229,0.03297,-5.225,0.0
+cat_HomeImprovement,-0.22909,0.04029,-5.687,0.0
+cat_MusicalInstruments,0.07603,0.04809,1.581,0.11412
+cat_OfficeProducts,0.04342,0.04067,1.068,0.28589
+cat_Toys&Games,-0.11416,0.04382,-2.605,0.00928

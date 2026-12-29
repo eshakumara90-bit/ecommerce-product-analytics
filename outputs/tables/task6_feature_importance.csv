@@ -1,0 +1,17 @@
+feature,importance
+num__sentiment_score,0.5423
+num__price_ratio,0.1291
+num__discount_percentage,0.1016
+num__log_rating_count,0.0659
+num__log_discounted_price,0.0435
+num__log_actual_price,0.0421
+num__about_length,0.0275
+num__review_length,0.0219
+cat__category_OfficeProducts,0.0052
+cat__category_MusicalInstruments,0.0044
+cat__category_HomeImprovement,0.0038
+cat__category_Computers&Accessories,0.0037
+cat__category_Home&Kitchen,0.0036
+cat__category_Electronics,0.0023
+cat__category_Health&PersonalCare,0.0015
+cat__category_Toys&Games,0.0015

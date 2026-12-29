@@ -1,0 +1,9 @@
+category,count,avg_discount,avg_rating,pearson_r,pearson_p,spearman_rho
+Toys&Games,105,35.28,4.15,-0.3209,0.0008,-0.0911
+HomeImprovement,126,40.71,4.02,-0.2661,0.0026,-0.0721
+Home&Kitchen,235,44.2,4.08,-0.2052,0.0016,-0.0546
+Health&PersonalCare,86,33.12,3.99,-0.1739,0.1092,-0.025
+Computers&Accessories,308,41.79,4.27,-0.0429,0.4532,0.0293
+Electronics,344,36.35,4.17,-0.0091,0.8665,0.0408
+OfficeProducts,134,28.75,4.32,0.0827,0.3423,0.0732
+MusicalInstruments,82,29.61,4.4,0.189,0.089,0.2013

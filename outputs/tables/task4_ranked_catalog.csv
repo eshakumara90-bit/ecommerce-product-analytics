@@ -1,0 +1,1413 @@
+rank,product_id,product_name,category,discounted_price,actual_price,discount_percentage,rating,rating_count,adjusted_rating,ranking_score
+1,B0101149,PrimeGear Air Fryer 4L Series-5,Home&Kitchen,147.54,447.1,67.0,4.6,45000.0,4.5993,81.07
+2,B0101032,Lumina Air Fryer 4L Series-5,Home&Kitchen,1110.76,2177.96,49.0,4.7,186172.0,4.6998,79.99
+3,B0100752,EcoHome Power Bank 20000mAh Series-1,Electronics,62.4,120.0,48.0,4.4,206026.0,4.3999,78.45
+4,B0101178,Velo Wireless Earbuds Series-8,Electronics,52.8,120.0,56.0,4.7,11820.0,4.6969,78.21
+5,B0100624,Lumina Gaming Mousepad Series-2,Computers&Accessories,58.8,120.0,51.0,4.6,25071.0,4.5988,77.27
+6,B0100064,EcoHome Laptop Stand Series-8,Computers&Accessories,58.8,120.0,51.0,4.4,92371.0,4.3998,77.23
+7,B0100646,Velo Webcam 1080p Series-7,Computers&Accessories,1794.25,4721.71,62.0,5.0,3321.0,4.9828,77.08
+8,B0100234,ProCraft Sticky Notes Bundle Series-8,OfficeProducts,309.63,491.48,37.0,4.9,23328.0,4.8978,77.03
+9,B0101064,Apex Laptop Stand Series-4,Computers&Accessories,832.1,1364.1,39.0,5.0,15937.0,4.9964,77.01
+10,B0100261,Apex Gaming Mousepad Series-8,Computers&Accessories,1246.55,3196.29,61.0,4.4,107097.0,4.3999,76.32
+11,B0100174,Zenith Magnetic Building Tiles Series-8,Toys&Games,544.32,989.68,45.0,5.0,5312.0,4.9892,76.02
+12,B0100889,ProCraft Plush Teddy Series-1,Toys&Games,675.7,951.69,29.0,4.7,156830.0,4.6998,75.88
+13,B0100186,EcoHome Studio Condenser Mic Series-8,MusicalInstruments,73.2,120.0,39.0,4.9,6348.0,4.892,75.85
+14,B0100271,Lumina Monitor Riser Series-3,OfficeProducts,166.51,225.01,26.0,4.9,20431.0,4.8975,75.06
+15,B0100953,PrimeGear Wireless Earbuds Series-4,Electronics,1671.37,4517.22,63.0,4.9,2456.0,4.8797,75.01
+16,B0100247,ProCraft Mechanical Keyboard Series-4,Computers&Accessories,1897.36,2672.34,29.0,4.7,167652.0,4.6998,74.89
+17,B0101316,EcoHome Desk Organizer Series-7,OfficeProducts,252.61,371.49,32.0,4.8,23607.0,4.7981,74.64
+18,B0101419,Lumina Whiteboard Markers Series-1,OfficeProducts,93.24,207.19,55.0,4.9,1216.0,4.8602,74.53
+19,B0100521,Lumina Stainless Water Bottle Series-1,Home&Kitchen,1167.17,2202.21,47.0,4.6,45000.0,4.5993,74.51
+20,B0101090,Velo Bluetooth Speaker Series-4,Electronics,2152.36,3985.85,46.0,5.0,4708.0,4.9878,74.39
+21,B0100319,Zenith Non-Stick Pan Series-5,Home&Kitchen,469.57,2347.85,80.0,4.6,1485.0,4.5808,74.09
+22,B0100690,Velo Laptop Stand Series-7,Computers&Accessories,698.4,1790.76,61.0,4.6,8265.0,4.5964,73.96
+23,B0100027,ProCraft LED Desk Lamp Series-7,Home&Kitchen,855.38,1500.67,43.0,4.8,10590.0,4.7959,73.67
+24,B0101177,ProCraft USB-C Fast Charger Series-2,Electronics,709.82,1971.72,64.0,4.5,9239.0,4.4976,73.28
+25,B0101364,Velo Webcam 1080p Series-4,Computers&Accessories,527.4,1465.0,64.0,4.7,2318.0,4.6845,73.27
+26,B0100997,EcoHome Vacuum Flask Series-2,Home&Kitchen,1184.41,2153.48,45.0,4.4,117412.0,4.3999,73.2
+27,B0100388,NovaTech Mechanical Keyboard Series-6,Computers&Accessories,44.4,120.0,63.0,4.2,19156.0,4.1999,73.15
+28,B0100881,PrimeGear Coffee Grinder Series-2,Home&Kitchen,70.56,235.21,70.0,4.7,594.0,4.6444,72.88
+29,B0100539,EcoHome Gaming Mousepad Series-3,Computers&Accessories,365.7,641.58,43.0,5.0,1497.0,4.9628,72.59
+30,B0101089,ProCraft Whiteboard Markers Series-7,OfficeProducts,81.68,199.22,59.0,4.4,7142.0,4.3978,72.41
+31,B0101100,EcoHome 4K HDMI Cable Series-4,Electronics,1764.7,5347.58,67.0,4.6,3723.0,4.5921,72.23
+32,B0101298,Velo Mechanical Keyboard Series-4,Computers&Accessories,58.8,120.0,51.0,4.9,631.0,4.8271,72.09
+33,B0101260,Lumina Stainless Water Bottle Series-5,Home&Kitchen,123.94,413.15,70.0,4.2,10117.0,4.1999,71.98
+34,B0101197,Zenith Wooden Chess Set Series-8,Toys&Games,184.02,317.27,42.0,5.0,1003.0,4.9457,71.91
+35,B0101389,PrimeGear Gaming Mousepad Series-6,Computers&Accessories,551.73,1345.69,59.0,4.4,13510.0,4.3988,71.83
+36,B0100877,Apex USB Hub 7-Port Series-4,Computers&Accessories,365.56,794.69,54.0,4.7,2519.0,4.6857,71.77
+37,B0101262,ProCraft USB Hub 7-Port Series-3,Computers&Accessories,490.58,1691.65,71.0,4.3,8308.0,4.299,71.77
+38,B0100932,NovaTech Wireless Earbuds Series-5,Electronics,3368.89,4744.92,29.0,4.5,203540.0,4.4999,71.53
+39,B0100843,Zenith Smart Watch Series-2,Electronics,1489.86,4966.21,70.0,4.5,3562.0,4.4937,71.38
+40,B0100084,Velo Magnetic Building Tiles Series-7,Toys&Games,136.5,192.26,29.0,4.9,3195.0,4.8843,71.27
+41,B0100728,Zenith Coffee Grinder Series-1,Home&Kitchen,79.41,214.61,63.0,4.9,274.0,4.7516,71.12
+42,B0100828,EcoHome USB Hub 7-Port Series-7,Computers&Accessories,685.8,779.32,12.0,4.6,185130.0,4.5998,71.05
+43,B0101278,ProCraft Wireless Mouse Series-6,Computers&Accessories,216.28,600.77,64.0,4.3,7676.0,4.2989,71.0
+44,B0101318,NovaTech Vacuum Flask Series-5,Home&Kitchen,73.2,120.0,39.0,4.8,1708.0,4.7752,70.85
+45,B0100341,EcoHome Wireless Earbuds Series-7,Electronics,695.99,2174.98,68.0,4.3,8673.0,4.299,70.84
+46,B0100516,EcoHome Laptop Stand Series-1,Computers&Accessories,1008.73,2058.64,51.0,4.7,3110.0,4.6884,70.55
+47,B0101377,Velo Magnetic Building Tiles Series-7,Toys&Games,347.55,631.91,45.0,4.7,3133.0,4.6885,70.48
+48,B0100327,EcoHome Smart Watch Series-6,Electronics,1692.03,3133.39,46.0,4.6,10008.0,4.597,70.25
+49,B0101159,ProCraft Acoustic Guitar Capo Series-3,MusicalInstruments,1729.35,4117.49,58.0,4.9,685.0,4.8323,70.1
+50,B0100442,Lumina Studio Condenser Mic Series-7,MusicalInstruments,79.2,120.0,34.0,5.0,707.0,4.9251,69.98
+51,B0100556,Velo Magnetic Building Tiles Series-7,Toys&Games,158.36,416.75,62.0,4.4,2740.0,4.3944,69.97
+52,B0100133,NovaTech Gaming Mousepad Series-7,Computers&Accessories,2143.68,4203.29,49.0,5.0,799.0,4.933,69.92
+53,B0100440,Apex Non-Stick Pan Series-1,Home&Kitchen,834.17,1702.39,51.0,4.5,7587.0,4.497,69.85
+54,B0100176,Apex LED Desk Lamp Series-7,Home&Kitchen,33.6,120.0,72.0,4.2,1835.0,4.1992,69.74
+55,B0101376,NovaTech Acoustic Guitar Capo Series-8,MusicalInstruments,5396.03,5450.54,1.0,4.8,182588.0,4.7998,69.56
+56,B0100508,PrimeGear Laptop Stand Series-7,Computers&Accessories,742.81,1614.81,54.0,4.5,4739.0,4.4953,69.46
+57,B0100648,Apex Wireless Mouse Series-8,Computers&Accessories,781.67,1906.51,59.0,4.7,948.0,4.6637,69.3
+58,B0101411,NovaTech Gaming Mousepad Series-2,Computers&Accessories,24.0,120.0,80.0,4.6,121.0,4.4443,69.21
+59,B0100211,EcoHome Wireless Mouse Series-5,Computers&Accessories,898.39,2191.2,59.0,5.0,291.0,4.839,69.11
+60,B0100592,ProCraft LED Desk Lamp Series-8,Home&Kitchen,1547.66,2715.19,43.0,4.6,7583.0,4.5961,69.03
+61,B0100533,ProCraft A4 Notebook Pack Series-2,OfficeProducts,165.02,402.49,59.0,4.9,247.0,4.739,69.01
+62,B0100514,ProCraft Heavy Duty Tape Series-5,HomeImprovement,64.53,230.45,72.0,4.7,174.0,4.549,68.96
+63,B0100698,Zenith SSD 1TB External Series-3,Computers&Accessories,580.51,1658.6,65.0,4.4,2498.0,4.3939,68.94
+64,B0100580,NovaTech Webcam 1080p Series-1,Computers&Accessories,807.94,1584.19,49.0,4.6,3262.0,4.591,68.93
+65,B0100311,Apex Bluetooth Speaker Series-8,Electronics,2513.11,5584.7,55.0,4.9,643.0,4.8283,68.83
+66,B0100642,NovaTech Smart Watch Series-8,Electronics,947.58,1974.13,52.0,4.6,2489.0,4.5883,68.7
+67,B0100240,EcoHome Digital Metronome Series-3,MusicalInstruments,1640.58,2310.67,29.0,5.0,1883.0,4.9702,68.6
+68,B0100959,NovaTech Laptop Stand Series-5,Computers&Accessories,286.95,1594.14,82.0,4.1,2390.0,4.1023,68.6
+69,B0100701,Lumina Laptop Stand Series-2,Computers&Accessories,21.6,120.0,82.0,4.6,87.0,4.4108,68.44
+70,B0101017,Zenith RC Stunt Car Series-2,Toys&Games,477.57,702.31,32.0,4.6,8945.0,4.5967,68.41
+71,B0101306,ProCraft Gaming Mousepad Series-2,Computers&Accessories,480.54,1456.19,67.0,4.4,1507.0,4.3901,68.3
+72,B0100325,NovaTech Mechanical Keyboard Series-4,Computers&Accessories,342.65,527.16,35.0,4.6,5644.0,4.5948,68.28
+73,B0101352,ProCraft Noise Cancelling Headphones Series-3,Electronics,573.41,1791.9,68.0,4.5,809.0,4.4741,68.17
+74,B0101371,Lumina Mechanical Keyboard Series-7,Computers&Accessories,143.95,389.06,63.0,4.1,7823.0,4.1007,68.13
+75,B0100650,NovaTech Non-Stick Pan Series-4,Home&Kitchen,54.0,120.0,55.0,4.5,831.0,4.4747,68.09
+76,B0100242,ProCraft Vacuum Flask Series-5,Home&Kitchen,799.14,1902.71,58.0,4.1,26543.0,4.1002,68.08
+77,B0100417,Lumina Whiteboard Markers Series-4,OfficeProducts,330.51,893.27,63.0,4.3,2984.0,4.2972,68.03
+78,B0100418,EcoHome Ergonomic Pen Set Series-8,OfficeProducts,424.89,590.12,28.0,4.8,2932.0,4.7853,68.02
+79,B0101209,ProCraft Puzzle 1000 Pieces Series-6,Toys&Games,116.64,220.07,47.0,4.2,13832.0,4.1999,67.9
+80,B0100297,Apex Gaming Mousepad Series-4,Computers&Accessories,411.02,526.95,22.0,4.6,16249.0,4.5982,67.9
+81,B0100260,Zenith STEM Robot Kit Series-2,Toys&Games,223.85,329.19,32.0,4.7,2794.0,4.6871,67.9
+82,B0100882,NovaTech Stainless Water Bottle Series-4,Home&Kitchen,52.8,120.0,56.0,4.5,699.0,4.4704,67.85
+83,B0101154,Zenith Gaming Mousepad Series-8,Computers&Accessories,1457.11,2601.98,44.0,5.0,525.0,4.9022,67.79
+84,B0100415,Velo SSD 1TB External Series-8,Computers&Accessories,25.2,120.0,79.0,4.3,232.0,4.2716,67.75
+85,B0100265,EcoHome Laptop Stand Series-4,Computers&Accessories,670.21,1264.54,47.0,4.5,4098.0,4.4945,67.73
+86,B0100370,Zenith Electric Kettle Series-4,Home&Kitchen,961.22,1434.66,33.0,5.0,864.0,4.9376,67.67
+87,B0101331,NovaTech Puzzle 1000 Pieces Series-7,Toys&Games,544.63,1047.36,48.0,4.7,1043.0,4.6668,67.64
+88,B0101333,Velo Ergonomic Pen Set Series-1,OfficeProducts,408.31,1166.59,65.0,4.4,1270.0,4.3883,67.62
+89,B0101101,NovaTech Puzzle 1000 Pieces Series-2,Toys&Games,265.81,501.53,47.0,4.5,2367.0,4.4906,67.38
+90,B0100397,Lumina Heavy Duty Tape Series-4,HomeImprovement,495.53,1077.24,54.0,4.8,400.0,4.7064,67.36
+91,B0100838,Apex Air Fryer 4L Series-6,Home&Kitchen,805.54,1873.35,57.0,4.4,3018.0,4.3949,67.34
+92,B0100794,Velo 4K HDMI Cable Series-8,Electronics,1907.49,3346.47,43.0,4.7,2265.0,4.6842,67.31
+93,B0100022,EcoHome Noise Cancelling Headphones Series-2,Electronics,252.75,414.35,39.0,5.0,369.0,4.8675,67.28
+94,B0101266,Velo Bluetooth Speaker Series-1,Electronics,1941.03,3529.15,45.0,4.4,12220.0,4.3987,67.21
+95,B0101072,Zenith Vacuum Flask Series-4,Home&Kitchen,223.24,1063.07,79.0,3.8,11123.0,3.8024,67.15
+96,B0100657,EcoHome USB Hub 7-Port Series-6,Computers&Accessories,863.28,1514.53,43.0,4.5,5068.0,4.4956,67.12
+97,B0101037,Velo Ergonomic Pen Set Series-2,OfficeProducts,411.72,762.45,46.0,4.5,2711.0,4.4918,67.03
+98,B0100294,NovaTech Wireless Mouse Series-8,Computers&Accessories,167.89,645.74,74.0,4.5,230.0,4.4243,67.01
+99,B0100055,ProCraft Stainless Water Bottle Series-3,Home&Kitchen,735.92,1565.79,53.0,4.8,417.0,4.7096,66.86
+100,B0100012,Lumina Mechanical Keyboard Series-1,Computers&Accessories,1576.29,3502.86,55.0,4.8,465.0,4.7177,66.82
+101,B0100217,ProCraft Digital Metronome Series-4,MusicalInstruments,891.58,2228.94,60.0,4.6,657.0,4.5589,66.82
+102,B0100398,PrimeGear Coffee Grinder Series-3,Home&Kitchen,787.2,1543.52,49.0,4.7,842.0,4.6595,66.81
+103,B0100987,Zenith SSD 1TB External Series-2,Computers&Accessories,1932.93,4026.93,52.0,4.2,20550.0,4.1999,66.79
+104,B0101356,Velo Digital Metronome Series-8,MusicalInstruments,1588.4,4180.0,62.0,4.3,3882.0,4.2978,66.7
+105,B0100721,Zenith USB-C Fast Charger Series-1,Electronics,310.65,509.27,39.0,4.6,2058.0,4.586,66.69
+106,B0100145,NovaTech A4 Notebook Pack Series-7,OfficeProducts,290.15,690.83,58.0,4.6,465.0,4.5442,66.59
+107,B0100147,Apex USB Hub 7-Port Series-1,Computers&Accessories,326.45,1053.05,69.0,4.4,550.0,4.3747,66.5
+108,B0100883,PrimeGear Webcam 1080p Series-7,Computers&Accessories,789.09,2391.18,67.0,4.6,344.0,4.528,66.41
+109,B0101157,NovaTech A4 Notebook Pack Series-7,OfficeProducts,378.27,511.18,26.0,4.9,1060.0,4.8547,66.39
+110,B0101111,Lumina Smart Plug WiFi Series-3,HomeImprovement,57.6,120.0,52.0,4.4,968.0,4.3849,66.32
+111,B0100640,Lumina Bluetooth Speaker Series-6,Electronics,2602.16,5204.32,50.0,4.5,3149.0,4.4929,66.2
+112,B0100902,Velo Gaming Mousepad Series-7,Computers&Accessories,574.87,974.36,41.0,4.5,3359.0,4.4934,66.13
+113,B0100331,Zenith USB-C Fast Charger Series-5,Electronics,81.6,120.0,32.0,4.7,968.0,4.6644,66.12
+114,B0100049,Lumina USB Hub 7-Port Series-4,Computers&Accessories,1179.59,2457.48,52.0,4.5,1725.0,4.4873,65.98
+115,B0100558,Zenith Digital Metronome Series-7,MusicalInstruments,1466.15,4581.71,68.0,4.6,344.0,4.528,65.93
+116,B0100568,Lumina Noise Cancelling Headphones Series-7,Electronics,1567.53,3135.06,50.0,5.0,252.0,4.8195,65.92
+117,B0101106,Lumina LED Desk Lamp Series-7,Home&Kitchen,159.13,795.63,80.0,4.0,1310.0,4.0092,65.91
+118,B0101272,Velo USB-C Fast Charger Series-4,Electronics,80.4,120.0,33.0,4.4,4737.0,4.3967,65.9
+119,B0101288,Velo Non-Stick Pan Series-7,Home&Kitchen,468.27,1510.56,69.0,4.5,317.0,4.4412,65.84
+120,B0100784,NovaTech Air Fryer 4L Series-1,Home&Kitchen,51.6,120.0,57.0,4.7,165.0,4.5432,65.8
+121,B0100161,Apex Wireless Mouse Series-1,Computers&Accessories,765.98,1665.18,54.0,4.4,2030.0,4.3925,65.77
+122,B0100722,Zenith A4 Notebook Pack Series-5,OfficeProducts,380.14,927.18,59.0,4.5,571.0,4.4645,65.72
+123,B0100248,NovaTech Noise Cancelling Headphones Series-3,Electronics,2760.49,5019.07,45.0,4.6,2190.0,4.5868,65.69
+124,B0101380,Zenith SSD 1TB External Series-1,Computers&Accessories,252.75,902.69,72.0,4.4,296.0,4.3572,65.67
+125,B0100017,Apex USB-C Fast Charger Series-3,Electronics,72.0,120.0,40.0,4.3,4198.0,4.298,65.65
+126,B0100527,Apex SSD 1TB External Series-4,Computers&Accessories,1126.74,1788.47,37.0,4.6,2784.0,4.5895,65.61
+127,B0100534,Apex Coffee Grinder Series-4,Home&Kitchen,539.53,899.21,40.0,4.6,1460.0,4.5805,65.38
+128,B0100974,Lumina SSD 1TB External Series-7,Computers&Accessories,237.56,416.77,43.0,5.0,197.0,4.7825,65.36
+129,B0100668,NovaTech Wireless Earbuds Series-2,Electronics,54.0,120.0,55.0,4.7,166.0,4.5439,65.35
+130,B0100285,Lumina Mechanical Keyboard Series-8,Computers&Accessories,1163.68,2154.97,46.0,4.6,1222.0,4.5769,65.32
+131,B0100724,ProCraft Bluetooth Speaker Series-7,Electronics,4455.12,6187.67,28.0,4.9,1623.0,4.8698,65.32
+132,B0101222,NovaTech Audio Interface Series-8,MusicalInstruments,1813.56,4318.01,58.0,4.7,384.0,4.6187,65.27
+133,B0101044,Lumina Wireless Mouse Series-8,Computers&Accessories,81.52,198.82,59.0,4.8,117.0,4.5654,65.26
+134,B0100602,Apex Digital Multimeter Series-4,HomeImprovement,510.41,963.04,47.0,4.3,4708.0,4.2982,65.24
+135,B0100362,Velo Vacuum Flask Series-5,Home&Kitchen,281.04,826.6,66.0,4.5,268.0,4.4327,65.24
+136,B0100312,Apex Mechanical Keyboard Series-3,Computers&Accessories,954.57,2121.26,55.0,4.9,199.0,4.7104,65.24
+137,B0100629,ProCraft Bluetooth Speaker Series-3,Electronics,847.37,1842.11,54.0,4.7,376.0,4.6172,65.2
+138,B0100571,PrimeGear USB-C Fast Charger Series-3,Electronics,2082.72,3653.9,43.0,4.6,1827.0,4.5842,65.11
+139,B0100393,Velo Digital Thermometer Series-2,Health&PersonalCare,138.24,294.12,53.0,4.2,2731.0,4.1995,65.1
+140,B0101043,EcoHome SSD 1TB External Series-2,Computers&Accessories,1716.09,3064.45,44.0,4.5,2776.0,4.492,65.07
+141,B0100525,Zenith Motion Sensor Light Series-1,HomeImprovement,174.16,238.58,27.0,4.7,1298.0,4.673,65.06
+142,B0100791,EcoHome Laptop Stand Series-5,Computers&Accessories,149.07,451.73,67.0,4.4,280.0,4.3553,65.03
+143,B0101164,EcoHome Puzzle 1000 Pieces Series-8,Toys&Games,259.82,649.55,60.0,4.3,1018.0,4.2921,65.0
+144,B0101142,Apex A4 Notebook Pack Series-1,OfficeProducts,153.51,251.66,39.0,4.7,519.0,4.6373,64.99
+145,B0100103,Velo Sticky Notes Bundle Series-3,OfficeProducts,349.88,647.92,46.0,4.4,2075.0,4.3927,64.99
+146,B0101174,Velo USB Hub 7-Port Series-3,Computers&Accessories,2234.63,3103.65,28.0,4.7,3337.0,4.6891,64.94
+147,B0100715,EcoHome Smart Plug WiFi Series-6,HomeImprovement,90.04,191.58,53.0,4.3,1123.0,4.2928,64.93
+148,B0100096,Apex Mechanical Keyboard Series-7,Computers&Accessories,2796.65,4740.09,41.0,4.9,510.0,4.8119,64.92
+149,B0100738,PrimeGear A4 Notebook Pack Series-3,OfficeProducts,919.81,1121.72,18.0,4.8,2785.0,4.7846,64.89
+150,B0100874,EcoHome Heavy Duty Tape Series-3,HomeImprovement,1197.97,2218.46,46.0,4.7,636.0,4.6477,64.85
+151,B0100322,NovaTech Keyboard Sustain Pedal Series-7,MusicalInstruments,70.8,120.0,41.0,4.7,341.0,4.6102,64.84
+152,B0101387,PrimeGear Gaming Mousepad Series-6,Computers&Accessories,78.0,120.0,35.0,4.4,2447.0,4.3938,64.73
+153,B0100405,Velo Gaming Mousepad Series-7,Computers&Accessories,363.27,886.03,59.0,4.3,1151.0,4.293,64.72
+154,B0100045,Velo Desk Organizer Series-4,OfficeProducts,600.44,822.52,27.0,5.0,458.0,4.8898,64.64
+155,B0100952,PrimeGear USB Hub 7-Port Series-1,Computers&Accessories,1579.29,2770.68,43.0,4.6,1367.0,4.5792,64.64
+156,B0101030,Lumina Wireless Mouse Series-8,Computers&Accessories,957.17,1709.24,44.0,4.6,1013.0,4.5724,64.59
+157,B0100865,ProCraft Audio Interface Series-7,MusicalInstruments,43.2,120.0,64.0,4.2,491.0,4.1973,64.58
+158,B0100857,Zenith Air Fryer 4L Series-7,Home&Kitchen,204.09,497.77,59.0,4.0,5524.0,4.0023,64.5
+159,B0100142,NovaTech A4 Notebook Pack Series-6,OfficeProducts,571.75,1020.99,44.0,4.6,795.0,4.5655,64.47
+160,B0101291,ProCraft USB Hub 7-Port Series-4,Computers&Accessories,1700.56,2395.16,29.0,4.4,15038.0,4.399,64.45
+161,B0100031,Velo Hair Dryer Ionic Series-8,Health&PersonalCare,834.36,1702.77,51.0,4.6,539.0,4.551,64.38
+162,B0100076,ProCraft Sticky Notes Bundle Series-1,OfficeProducts,134.3,235.62,43.0,4.5,773.0,4.473,64.33
+163,B0100937,NovaTech Gaming Mousepad Series-8,Computers&Accessories,183.49,359.79,49.0,4.9,145.0,4.663,64.29
+164,B0101252,PrimeGear Digital Thermometer Series-1,Health&PersonalCare,471.7,799.49,41.0,4.4,2703.0,4.3943,64.26
+165,B0101003,PrimeGear Laptop Stand Series-3,Computers&Accessories,269.57,599.04,55.0,5.0,101.0,4.6611,64.25
+166,B0100504,Apex Paper Shredder Series-2,OfficeProducts,251.21,628.02,60.0,4.7,148.0,4.5311,64.24
+167,B0101192,NovaTech Whiteboard Markers Series-4,OfficeProducts,521.83,984.58,47.0,4.6,559.0,4.5525,64.16
+168,B0100437,PrimeGear USB-C Fast Charger Series-4,Electronics,490.83,1291.66,62.0,4.6,210.0,4.4936,64.15
+169,B0100032,NovaTech SSD 1TB External Series-6,Computers&Accessories,55.2,120.0,54.0,4.6,173.0,4.4775,64.15
+170,B0101070,Velo STEM Robot Kit Series-4,Toys&Games,76.8,120.0,36.0,4.8,274.0,4.6722,64.15
+171,B0100641,ProCraft Bluetooth Speaker Series-6,Electronics,702.85,1802.19,61.0,4.3,1033.0,4.2922,64.14
+172,B0100848,PrimeGear Keyboard Sustain Pedal Series-7,MusicalInstruments,6285.94,8853.44,29.0,4.6,6516.0,4.5955,64.12
+173,B0100542,Zenith Electric Kettle Series-5,Home&Kitchen,1109.0,2410.86,54.0,4.4,1234.0,4.388,64.09
+174,B0101362,EcoHome Webcam 1080p Series-4,Computers&Accessories,45.6,120.0,62.0,4.3,281.0,4.2756,64.01
+175,B0100350,Velo Laptop Stand Series-4,Computers&Accessories,72.0,120.0,40.0,4.2,4064.0,4.1996,64.01
+176,B0100069,Lumina Desk Organizer Series-6,OfficeProducts,354.17,454.07,22.0,4.8,1015.0,4.7594,63.99
+177,B0100855,Velo Paper Shredder Series-8,OfficeProducts,355.33,658.01,46.0,4.3,2581.0,4.2968,63.97
+178,B0100861,Apex Noise Cancelling Headphones Series-3,Electronics,1972.02,3286.7,40.0,4.7,856.0,4.6601,63.92
+179,B0101077,Velo Whiteboard Markers Series-8,OfficeProducts,174.69,342.53,49.0,4.0,9804.0,4.0013,63.9
+180,B0100669,Apex SSD 1TB External Series-4,Computers&Accessories,763.98,2546.59,70.0,4.1,1501.0,4.1036,63.86
+181,B0100006,EcoHome LED Desk Lamp Series-1,Home&Kitchen,623.13,1354.62,54.0,4.4,880.0,4.3835,63.86
+182,B0100773,Lumina Bluetooth Speaker Series-6,Electronics,96.59,344.95,72.0,4.3,164.0,4.2634,63.84
+183,B0100015,Zenith Electric Kettle Series-1,Home&Kitchen,413.29,738.01,44.0,4.2,5897.0,4.1997,63.81
+184,B0100196,Lumina A4 Notebook Pack Series-1,OfficeProducts,336.5,747.77,55.0,4.4,589.0,4.3762,63.68
+185,B0100136,Lumina Gaming Mousepad Series-2,Computers&Accessories,1638.35,2127.73,23.0,4.7,2674.0,4.6865,63.66
+186,B0100570,EcoHome Air Fryer 4L Series-5,Home&Kitchen,713.14,1927.41,63.0,4.3,699.0,4.2888,63.56
+187,B0101208,EcoHome Studio Condenser Mic Series-2,MusicalInstruments,3760.4,4883.64,23.0,4.7,3644.0,4.69,63.53
+188,B0100938,Apex Air Fryer 4L Series-8,Home&Kitchen,807.88,1584.07,49.0,4.7,307.0,4.6021,63.46
+189,B0100274,EcoHome LED Strip Lights Series-6,HomeImprovement,999.62,2126.85,53.0,4.4,978.0,4.385,63.39
+190,B0100566,EcoHome Monitor Riser Series-2,OfficeProducts,90.0,120.0,25.0,4.5,1920.0,4.4885,63.37
+191,B0100577,Velo USB-C Fast Charger Series-5,Electronics,2027.93,3826.28,47.0,4.5,1200.0,4.4821,63.36
+192,B0101176,Velo SSD 1TB External Series-8,Computers&Accessories,1203.2,2148.57,44.0,4.5,1220.0,4.4823,63.35
+193,B0101059,Apex Audio Interface Series-5,MusicalInstruments,1012.01,2468.32,59.0,4.6,247.0,4.506,63.29
+194,B0100119,PrimeGear LED Desk Lamp Series-7,Home&Kitchen,478.16,1912.62,75.0,3.7,8340.0,3.704,63.2
+195,B0100354,NovaTech Gaming Mousepad Series-8,Computers&Accessories,1311.87,2791.21,53.0,4.4,1005.0,4.3854,63.16
+196,B0101366,Lumina Massage Gun Mini Series-2,Health&PersonalCare,357.75,687.98,48.0,4.6,334.0,4.5262,63.15
+197,B0101062,NovaTech Coffee Grinder Series-5,Home&Kitchen,274.1,702.82,61.0,4.3,453.0,4.2836,63.08
+198,B0101274,Zenith Studio Condenser Mic Series-7,MusicalInstruments,2282.65,3804.41,40.0,4.8,441.0,4.7139,63.03
+199,B0101386,ProCraft Vacuum Flask Series-4,Home&Kitchen,86.4,120.0,28.0,4.3,4376.0,4.2981,63.0
+200,B0100767,PrimeGear Noise Cancelling Headphones Series-4,Electronics,774.45,2093.12,63.0,4.6,165.0,4.4733,62.96
+201,B0101312,Apex Gaming Mousepad Series-3,Computers&Accessories,729.25,1325.91,45.0,4.6,489.0,4.5466,62.95
+202,B0100202,Velo 4K HDMI Cable Series-4,Electronics,356.04,613.86,42.0,4.4,1287.0,4.3884,62.91
+203,B0100332,NovaTech Laptop Stand Series-3,Computers&Accessories,180.19,316.13,43.0,4.5,521.0,4.4615,62.88
+204,B0101373,Zenith USB Hub 7-Port Series-4,Computers&Accessories,803.26,1198.89,33.0,4.4,3896.0,4.396,62.86
+205,B0100810,Velo Bluetooth Speaker Series-8,Electronics,5091.76,6286.12,19.0,5.0,872.0,4.9382,62.86
+206,B0100636,PrimeGear Mechanical Keyboard Series-4,Computers&Accessories,90.0,120.0,25.0,4.6,896.0,4.5691,62.83
+207,B0100447,ProCraft RC Stunt Car Series-2,Toys&Games,668.96,868.78,23.0,4.5,4371.0,4.4949,62.79
+208,B0100280,ProCraft Power Bank 20000mAh Series-5,Electronics,27.6,120.0,77.0,4.3,47.0,4.2271,62.74
+209,B0100584,EcoHome BP Monitor Series-8,Health&PersonalCare,490.93,721.96,32.0,4.6,1000.0,4.5721,62.74
+210,B0100860,Lumina 4K HDMI Cable Series-3,Electronics,1439.82,2879.65,50.0,4.7,283.0,4.5955,62.73
+211,B0101034,Lumina Mechanical Keyboard Series-4,Computers&Accessories,1373.29,3269.74,58.0,4.6,245.0,4.5054,62.71
+212,B0100799,ProCraft Mechanical Keyboard Series-3,Computers&Accessories,934.58,2124.05,56.0,4.5,360.0,4.4471,62.7
+213,B0101171,Apex Ergonomic Pen Set Series-5,OfficeProducts,1385.01,1798.72,23.0,5.0,438.0,4.8855,62.68
+214,B0101385,Zenith SSD 1TB External Series-8,Computers&Accessories,579.55,950.09,39.0,4.5,1040.0,4.4795,62.67
+215,B0101007,EcoHome Beard Trimmer Series-4,Health&PersonalCare,442.78,868.19,49.0,4.2,2413.0,4.1994,62.66
+216,B0100498,NovaTech Gaming Mousepad Series-6,Computers&Accessories,38.4,120.0,68.0,4.0,460.0,4.0239,62.65
+217,B0100048,Velo Non-Stick Pan Series-5,Home&Kitchen,465.94,1411.93,67.0,4.3,288.0,4.276,62.57
+218,B0100769,Lumina USB-C Fast Charger Series-2,Electronics,79.2,120.0,34.0,4.4,1138.0,4.387,62.56
+219,B0101180,Velo Smart Plug WiFi Series-8,HomeImprovement,223.37,971.16,77.0,4.0,434.0,4.0252,62.51
+220,B0100569,Zenith Monitor Riser Series-3,OfficeProducts,84.0,120.0,30.0,4.3,2885.0,4.2971,62.44
+221,B0100198,Lumina Webcam 1080p Series-7,Computers&Accessories,986.13,1471.84,33.0,4.2,13167.0,4.1999,62.43
+222,B0100364,Lumina Air Fryer 4L Series-6,Home&Kitchen,63.6,120.0,47.0,4.3,588.0,4.287,62.4
+223,B0100929,NovaTech Webcam 1080p Series-5,Computers&Accessories,691.81,1235.38,44.0,4.4,1187.0,4.3875,62.39
+224,B0100999,Apex Wireless Earbuds Series-4,Electronics,330.85,330.85,0.0,4.7,5506.0,4.6934,62.38
+225,B0100963,NovaTech STEM Robot Kit Series-5,Toys&Games,82.8,120.0,31.0,4.5,785.0,4.4734,62.36
+226,B0101378,Zenith 4K HDMI Cable Series-7,Electronics,58.8,120.0,51.0,4.1,1308.0,4.1041,62.34
+227,B0100347,Apex 4K HDMI Cable Series-7,Electronics,2711.49,4108.32,34.0,4.5,2643.0,4.4916,62.31
+228,B0100643,PrimeGear Heavy Duty Tape Series-3,HomeImprovement,1004.73,2715.48,63.0,4.2,880.0,4.1984,62.3
+229,B0101061,ProCraft Plush Teddy Series-1,Toys&Games,136.38,166.32,18.0,4.6,1465.0,4.5805,62.24
+230,B0100106,Zenith Laptop Stand Series-4,Computers&Accessories,484.69,1384.84,65.0,4.6,107.0,4.432,62.22
+231,B0101240,ProCraft Desk Organizer Series-2,OfficeProducts,90.0,120.0,25.0,4.8,318.0,4.6866,62.22
+232,B0100094,EcoHome Smart Watch Series-8,Electronics,1225.13,2606.67,53.0,4.3,1162.0,4.293,62.11
+233,B0101407,Apex Bluetooth Speaker Series-6,Electronics,2595.16,3555.01,27.0,4.5,4291.0,4.4948,62.08
+234,B0101242,Velo USB-C Fast Charger Series-3,Electronics,1316.36,2269.58,42.0,4.6,557.0,4.5524,62.06
+235,B0100847,Velo 4K HDMI Cable Series-6,Electronics,3123.1,7263.02,57.0,4.5,422.0,4.4538,62.06
+236,B0100355,PrimeGear Wooden Chess Set Series-8,Toys&Games,672.54,773.03,13.0,4.9,781.0,4.8399,62.02
+237,B0100606,NovaTech Smart Plug WiFi Series-2,HomeImprovement,167.65,508.04,67.0,4.1,425.0,4.1113,62.02
+238,B0100392,Lumina Non-Stick Pan Series-6,Home&Kitchen,91.68,509.36,82.0,3.9,217.0,3.9688,62.01
+239,B0100360,EcoHome Essential Oil Diffuser Series-7,Health&PersonalCare,115.52,240.66,52.0,4.2,761.0,4.1982,62.01
+240,B0100821,Apex Webcam 1080p Series-2,Computers&Accessories,2672.95,5455.01,51.0,4.3,1873.0,4.2956,62.0
+241,B0100239,EcoHome Smart Watch Series-2,Electronics,54.0,120.0,55.0,3.9,2813.0,3.9069,61.98
+242,B0101248,EcoHome RC Stunt Car Series-8,Toys&Games,741.8,1399.63,47.0,4.2,2731.0,4.1995,61.96
+243,B0100898,Zenith STEM Robot Kit Series-7,Toys&Games,171.4,255.82,33.0,4.5,773.0,4.473,61.94
+244,B0100868,Velo Noise Cancelling Headphones Series-5,Electronics,75.6,120.0,37.0,4.0,8492.0,4.0015,61.93
+245,B0100227,Velo Stainless Water Bottle Series-1,Home&Kitchen,601.0,1624.33,63.0,4.0,2132.0,4.0058,61.92
+246,B0100037,Zenith Massage Gun Mini Series-7,Health&PersonalCare,813.65,1214.41,33.0,4.4,2676.0,4.3943,61.92
+247,B0100970,Apex USB-C Fast Charger Series-2,Electronics,438.75,1371.08,68.0,4.2,326.0,4.1962,61.88
+248,B0101342,Zenith Gaming Mousepad Series-5,Computers&Accessories,3535.56,5276.95,33.0,4.6,1487.0,4.5808,61.84
+249,B0100003,ProCraft Digital Metronome Series-4,MusicalInstruments,860.31,1365.57,37.0,4.4,1867.0,4.3919,61.81
+250,B0101293,ProCraft Audio Interface Series-8,MusicalInstruments,3983.29,9052.93,56.0,4.2,2489.0,4.1994,61.77
+251,B0101236,EcoHome Laptop Stand Series-4,Computers&Accessories,56.4,120.0,53.0,4.1,831.0,4.1062,61.76
+252,B0100600,Zenith Acoustic Guitar Capo Series-6,MusicalInstruments,72.0,120.0,40.0,4.6,219.0,4.4969,61.75
+253,B0100296,EcoHome Heavy Duty Tape Series-7,HomeImprovement,1080.49,1895.6,43.0,4.2,4250.0,4.1997,61.75
+254,B0100301,EcoHome Monitor Riser Series-3,OfficeProducts,429.68,810.71,47.0,4.4,587.0,4.3761,61.69
+255,B0100454,Lumina Wireless Earbuds Series-7,Electronics,453.07,823.77,45.0,4.7,203.0,4.565,61.68
+256,B0100357,PrimeGear Power Bank 20000mAh Series-6,Electronics,2759.56,5871.4,53.0,3.9,18997.0,3.901,61.66
+257,B0100530,Apex Monitor Riser Series-1,OfficeProducts,683.52,1051.57,35.0,4.4,1875.0,4.3919,61.65
+258,B0100822,PrimeGear LED Desk Lamp Series-7,Home&Kitchen,490.04,844.89,42.0,4.4,901.0,4.3838,61.63
+259,B0100554,EcoHome Motion Sensor Light Series-3,HomeImprovement,135.5,307.96,56.0,4.2,491.0,4.1973,61.62
+260,B0100586,Lumina 4K HDMI Cable Series-7,Electronics,1028.64,1582.53,35.0,4.8,312.0,4.6849,61.57
+261,B0100426,Apex Whiteboard Markers Series-3,OfficeProducts,130.22,260.44,50.0,4.4,279.0,4.3551,61.55
+262,B0100216,Zenith Plush Teddy Series-4,Toys&Games,421.73,753.09,44.0,4.9,124.0,4.6374,61.52
+263,B0100036,Lumina Webcam 1080p Series-3,Computers&Accessories,850.01,1393.46,39.0,4.6,487.0,4.5464,61.49
+264,B0100625,Velo Electric Kettle Series-3,Home&Kitchen,246.47,385.11,36.0,4.2,3551.0,4.1996,61.47
+265,B0100633,Zenith Smart Watch Series-4,Electronics,460.73,590.68,22.0,4.4,4445.0,4.3965,61.46
+266,B0100771,Apex Magnetic Building Tiles Series-5,Toys&Games,318.91,741.65,57.0,4.4,228.0,4.3475,61.44
+267,B0100778,Velo Gaming Mousepad Series-3,Computers&Accessories,94.8,120.0,21.0,4.4,2348.0,4.3935,61.43
+268,B0100675,Apex SSD 1TB External Series-8,Computers&Accessories,473.55,1691.24,72.0,4.3,130.0,4.2572,61.42
+269,B0100335,Lumina Beard Trimmer Series-3,Health&PersonalCare,382.11,597.05,36.0,4.6,439.0,4.5414,61.42
+270,B0100226,PrimeGear Air Fryer 4L Series-4,Home&Kitchen,1305.42,2373.49,45.0,4.3,1788.0,4.2954,61.41
+271,B0100200,Lumina Gaming Mousepad Series-5,Computers&Accessories,331.03,675.58,51.0,4.3,577.0,4.2867,61.37
+272,B0100750,Velo USB Hub 7-Port Series-1,Computers&Accessories,953.27,1985.97,52.0,4.5,311.0,4.4403,61.37
+273,B0100471,Zenith Wall Shelf Brackets Series-2,HomeImprovement,162.47,353.2,54.0,4.1,1057.0,4.105,61.36
+274,B0100526,ProCraft Laptop Stand Series-4,Computers&Accessories,332.49,563.54,41.0,4.4,746.0,4.3808,61.35
+275,B0100630,EcoHome Wireless Mouse Series-6,Computers&Accessories,45.6,120.0,62.0,4.1,258.0,4.117,61.29
+276,B0100282,EcoHome Noise Cancelling Headphones Series-5,Electronics,2128.93,4529.64,53.0,4.7,185.0,4.5555,61.28
+277,B0100827,NovaTech Guitar Strings Pack Series-7,MusicalInstruments,3890.51,7481.75,48.0,4.8,210.0,4.6431,61.24
+278,B0100981,Zenith Wireless Mouse Series-1,Computers&Accessories,661.8,2451.12,73.0,4.2,194.0,4.1943,61.21
+279,B0100864,NovaTech Vacuum Flask Series-2,Home&Kitchen,78.0,120.0,35.0,4.2,2037.0,4.1993,61.2
+280,B0100452,ProCraft Power Bank 20000mAh Series-5,Electronics,968.96,1309.41,26.0,4.8,466.0,4.7179,61.2
+281,B0100250,Lumina Monitor Riser Series-7,OfficeProducts,548.25,553.79,1.0,4.6,7387.0,4.596,61.19
+282,B0100050,ProCraft Digital Metronome Series-1,MusicalInstruments,115.2,120.0,4.0,4.6,2849.0,4.5898,61.18
+283,B0101134,Apex Air Fryer 4L Series-1,Home&Kitchen,975.69,1682.23,42.0,4.4,1010.0,4.3855,61.16
+284,B0100345,EcoHome A4 Notebook Pack Series-5,OfficeProducts,513.46,658.28,22.0,4.6,1212.0,4.5767,61.1
+285,B0101184,Velo Air Fryer 4L Series-1,Home&Kitchen,424.44,1697.77,75.0,4.1,205.0,4.1203,61.09
+286,B0101202,Velo LED Desk Lamp Series-1,Home&Kitchen,1021.82,1703.04,40.0,4.7,284.0,4.5958,61.0
+287,B0100256,Lumina Studio Condenser Mic Series-7,MusicalInstruments,2762.19,4249.52,35.0,4.5,1465.0,4.4852,60.99
+288,B0100272,Velo SSD 1TB External Series-7,Computers&Accessories,574.74,942.19,39.0,4.4,943.0,4.3845,60.93
+289,B0101036,NovaTech Noise Cancelling Headphones Series-1,Electronics,615.55,1206.96,49.0,4.2,1368.0,4.199,60.93
+290,B0101402,PrimeGear Noise Cancelling Headphones Series-7,Electronics,602.52,1585.59,62.0,4.2,432.0,4.197,60.93
+291,B0101360,EcoHome Audio Interface Series-7,MusicalInstruments,1099.3,1616.62,32.0,4.2,7881.0,4.1998,60.87
+292,B0100990,Zenith Noise Cancelling Headphones Series-1,Electronics,2405.74,4811.47,50.0,4.5,422.0,4.4538,60.86
+293,B0100467,Lumina Whiteboard Markers Series-5,OfficeProducts,479.35,812.45,41.0,4.7,206.0,4.5664,60.82
+294,B0101375,NovaTech 4K HDMI Cable Series-3,Electronics,1909.87,4151.9,54.0,4.4,436.0,4.369,60.7
+295,B0101258,Velo Bluetooth Speaker Series-6,Electronics,61.2,120.0,49.0,4.4,171.0,4.3351,60.69
+296,B0101214,PrimeGear Air Fryer 4L Series-1,Home&Kitchen,353.46,981.84,64.0,4.4,113.0,4.3147,60.63
+297,B0101303,EcoHome 4K HDMI Cable Series-4,Electronics,3231.4,3893.25,17.0,4.5,6145.0,4.4963,60.59
+298,B0101297,Lumina LED Strip Lights Series-5,HomeImprovement,1618.52,2490.03,35.0,4.7,388.0,4.6194,60.54
+299,B0100177,PrimeGear 4K HDMI Cable Series-5,Electronics,93.6,120.0,22.0,4.5,843.0,4.4751,60.51
+300,B0100029,EcoHome Paper Shredder Series-7,OfficeProducts,452.57,603.43,25.0,4.8,322.0,4.6878,60.48
+301,B0100369,Apex Bluetooth Speaker Series-2,Electronics,2119.09,3417.88,38.0,4.5,857.0,4.4754,60.48
+302,B0100973,Velo A4 Notebook Pack Series-1,OfficeProducts,82.8,120.0,31.0,4.4,670.0,4.3788,60.48
+303,B0100007,Apex RC Stunt Car Series-2,Toys&Games,105.69,182.22,42.0,4.4,316.0,4.3594,60.44
+304,B0100712,Zenith Smart Watch Series-6,Electronics,40.8,120.0,66.0,4.0,189.0,4.0489,60.44
+305,B0101028,NovaTech Bluetooth Speaker Series-8,Electronics,935.76,2529.08,63.0,4.3,237.0,4.2721,60.41
+306,B0101287,NovaTech Card Game Family Series-8,Toys&Games,74.4,120.0,38.0,4.7,131.0,4.5168,60.38
+307,B0100366,PrimeGear Heavy Duty Tape Series-7,HomeImprovement,1068.03,2738.54,61.0,4.1,891.0,4.1058,60.36
+308,B0100573,EcoHome Puzzle 1000 Pieces Series-6,Toys&Games,577.65,1031.51,44.0,4.6,221.0,4.4976,60.33
+309,B0100376,Apex Wireless Mouse Series-2,Computers&Accessories,600.59,909.98,34.0,4.2,3974.0,4.1996,60.32
+310,B0100379,PrimeGear Heavy Duty Tape Series-8,HomeImprovement,370.2,1028.34,64.0,4.3,142.0,4.2596,60.24
+311,B0100709,EcoHome Webcam 1080p Series-3,Computers&Accessories,147.39,818.84,82.0,3.7,522.0,3.7573,60.21
+312,B0101011,ProCraft USB Hub 7-Port Series-2,Computers&Accessories,263.59,527.18,50.0,4.1,1173.0,4.1045,60.21
+313,B0100448,EcoHome USB-C Fast Charger Series-5,Electronics,1410.4,3000.85,53.0,4.2,1049.0,4.1987,60.21
+314,B0101302,NovaTech Webcam 1080p Series-3,Computers&Accessories,70.8,120.0,41.0,4.4,268.0,4.3537,60.19
+315,B0100797,NovaTech RC Stunt Car Series-3,Toys&Games,343.58,602.78,43.0,4.4,422.0,4.3682,60.18
+316,B0101093,Lumina Noise Cancelling Headphones Series-7,Electronics,718.14,1795.35,60.0,4.6,93.0,4.4177,60.16
+317,B0101388,PrimeGear Wireless Earbuds Series-1,Electronics,938.74,1805.27,48.0,4.1,2497.0,4.1022,60.15
+318,B0100152,Apex Noise Cancelling Headphones Series-5,Electronics,2245.33,4158.02,46.0,4.5,427.0,4.4542,60.12
+319,B0100424,NovaTech Electric Kettle Series-8,Home&Kitchen,409.47,1574.87,74.0,3.9,497.0,3.9349,60.08
+320,B0101311,NovaTech STEM Robot Kit Series-3,Toys&Games,385.11,427.9,10.0,4.5,3460.0,4.4935,60.05
+321,B0100315,PrimeGear RC Stunt Car Series-1,Toys&Games,564.0,895.24,37.0,4.4,756.0,4.381,59.95
+322,B0100618,Velo Wireless Mouse Series-8,Computers&Accessories,296.44,673.73,56.0,4.7,70.0,4.4376,59.94
+323,B0100741,Velo SSD 1TB External Series-6,Computers&Accessories,809.09,1526.58,47.0,4.6,185.0,4.4832,59.94
+324,B0100764,Apex USB Hub 7-Port Series-1,Computers&Accessories,1187.41,2638.7,55.0,4.1,1350.0,4.1039,59.93
+325,B0101268,EcoHome Motion Sensor Light Series-3,HomeImprovement,44.4,120.0,63.0,4.0,213.0,4.0447,59.92
+326,B0100700,NovaTech Bluetooth Speaker Series-5,Electronics,1648.52,3110.41,47.0,4.3,904.0,4.2912,59.88
+327,B0101182,Velo Digital Metronome Series-4,MusicalInstruments,2767.09,4069.25,32.0,5.0,181.0,4.7687,59.86
+328,B0100547,PrimeGear Studio Condenser Mic Series-1,MusicalInstruments,235.67,336.67,30.0,4.5,526.0,4.4618,59.85
+329,B0100169,Velo Massage Gun Mini Series-1,Health&PersonalCare,76.8,120.0,36.0,3.9,7519.0,3.9026,59.84
+330,B0100201,NovaTech Vacuum Flask Series-3,Home&Kitchen,62.4,120.0,48.0,4.5,103.0,4.369,59.79
+331,B0100759,Lumina Smart Watch Series-5,Electronics,91.2,120.0,24.0,4.5,555.0,4.4636,59.78
+332,B0101053,PrimeGear Massage Gun Mini Series-8,Health&PersonalCare,301.48,430.68,30.0,4.3,1728.0,4.2952,59.77
+333,B0101319,Zenith Digital Multimeter Series-8,HomeImprovement,103.25,382.42,73.0,3.7,941.0,3.7336,59.73
+334,B0101020,Apex Sticky Notes Bundle Series-1,OfficeProducts,360.98,721.96,50.0,4.2,595.0,4.1978,59.73
+335,B0100895,Apex A4 Notebook Pack Series-7,OfficeProducts,207.78,324.66,36.0,4.3,844.0,4.2906,59.67
+336,B0101243,Velo Mechanical Keyboard Series-5,Computers&Accessories,465.42,831.11,44.0,4.3,605.0,4.2873,59.63
+337,B0100788,ProCraft Coffee Grinder Series-6,Home&Kitchen,702.69,1527.59,54.0,4.1,975.0,4.1054,59.55
+338,B0101098,Apex USB-C Fast Charger Series-1,Electronics,4875.64,8126.06,40.0,4.6,453.0,4.5429,59.53
+339,B0100706,NovaTech 4K HDMI Cable Series-7,Electronics,2120.74,3720.59,43.0,4.4,698.0,4.3796,59.53
+340,B0101337,PrimeGear Wireless Earbuds Series-3,Electronics,199.46,474.91,58.0,3.9,1339.0,3.914,59.52
+341,B0101277,ProCraft Air Fryer 4L Series-1,Home&Kitchen,700.13,2414.25,71.0,4.0,348.0,4.0303,59.51
+342,B0101379,Zenith Vacuum Flask Series-6,Home&Kitchen,725.09,1050.85,31.0,4.6,422.0,4.5394,59.51
+343,B0100638,EcoHome Motion Sensor Light Series-5,HomeImprovement,240.08,800.26,70.0,4.0,206.0,4.0459,59.49
+344,B0100984,Lumina Electric Kettle Series-4,Home&Kitchen,1171.47,1920.44,39.0,4.2,2446.0,4.1994,59.48
+345,B0100765,ProCraft Non-Stick Pan Series-4,Home&Kitchen,493.12,913.18,46.0,4.7,116.0,4.5021,59.47
+346,B0100210,NovaTech RC Stunt Car Series-3,Toys&Games,337.1,636.04,47.0,4.2,664.0,4.198,59.43
+347,B0100649,Velo USB Hub 7-Port Series-3,Computers&Accessories,75.6,120.0,37.0,4.6,141.0,4.459,59.41
+348,B0101408,ProCraft LED Strip Lights Series-8,HomeImprovement,462.28,924.55,50.0,4.1,1076.0,4.1049,59.39
+349,B0100191,EcoHome Non-Stick Pan Series-3,Home&Kitchen,465.15,646.04,28.0,4.4,1163.0,4.3873,59.38
+350,B0101086,Zenith Wall Shelf Brackets Series-3,HomeImprovement,157.93,451.23,65.0,4.0,265.0,4.0378,59.36
+351,B0101187,ProCraft Cordless Screwdriver Series-1,HomeImprovement,613.16,1135.48,46.0,4.1,1754.0,4.1031,59.36
+352,B0100846,EcoHome Mechanical Keyboard Series-5,Computers&Accessories,3140.67,5065.59,38.0,4.5,665.0,4.469,59.34
+353,B0100903,NovaTech 4K HDMI Cable Series-6,Electronics,2038.61,3185.33,36.0,4.5,652.0,4.4685,59.34
+354,B0100961,EcoHome Noise Cancelling Headphones Series-5,Electronics,999.54,4164.77,76.0,4.2,84.0,4.1903,59.34
+355,B0100835,Lumina Whiteboard Markers Series-2,OfficeProducts,143.0,238.34,40.0,4.6,141.0,4.459,59.34
+356,B0101179,Lumina LED Desk Lamp Series-1,Home&Kitchen,291.76,767.79,62.0,3.8,2023.0,3.8128,59.32
+357,B0101128,NovaTech Mechanical Keyboard Series-5,Computers&Accessories,320.06,727.41,56.0,4.7,62.0,4.4218,59.32
+358,B0100859,Apex Electric Kettle Series-5,Home&Kitchen,433.64,850.27,49.0,4.3,343.0,4.2792,59.29
+359,B0100104,PrimeGear A4 Notebook Pack Series-2,OfficeProducts,821.15,954.83,14.0,4.6,1412.0,4.5798,59.29
+360,B0100165,PrimeGear BP Monitor Series-3,Health&PersonalCare,270.48,693.54,61.0,3.8,2089.0,3.8125,59.27
+361,B0100308,Velo Magnetic Building Tiles Series-3,Toys&Games,339.11,521.71,35.0,4.3,958.0,4.2916,59.23
+362,B0101085,Velo 4K HDMI Cable Series-8,Electronics,56.4,120.0,53.0,4.1,263.0,4.1168,59.18
+363,B0101001,Apex Gaming Mousepad Series-7,Computers&Accessories,1532.09,2687.87,43.0,4.2,1656.0,4.1991,59.09
+364,B0100576,EcoHome USB Hub 7-Port Series-4,Computers&Accessories,763.01,941.99,19.0,4.6,864.0,4.568,59.07
+365,B0101138,PrimeGear Webcam 1080p Series-2,Computers&Accessories,659.23,1267.75,48.0,4.3,405.0,4.2819,59.05
+366,B0101033,NovaTech Beard Trimmer Series-7,Health&PersonalCare,46.8,120.0,61.0,3.8,716.0,3.8342,58.99
+367,B0100443,ProCraft Desk Organizer Series-7,OfficeProducts,911.08,1138.85,20.0,4.5,1443.0,4.4849,58.99
+368,B0100605,Apex Whiteboard Markers Series-2,OfficeProducts,394.39,499.23,21.0,4.6,564.0,4.5529,58.97
+369,B0100553,Apex Cordless Screwdriver Series-1,HomeImprovement,74.4,120.0,38.0,4.3,348.0,4.2795,58.94
+370,B0101292,Zenith Wireless Earbuds Series-1,Electronics,58.8,120.0,51.0,4.3,115.0,4.2538,58.92
+371,B0100841,Velo Heavy Duty Tape Series-2,HomeImprovement,68.4,120.0,43.0,3.7,9692.0,3.7035,58.9
+372,B0101229,Velo Electric Kettle Series-6,Home&Kitchen,488.19,787.41,38.0,4.5,287.0,4.4363,58.89
+373,B0100800,Velo Cordless Screwdriver Series-7,HomeImprovement,466.88,614.32,24.0,4.3,2437.0,4.2966,58.85
+374,B0100949,NovaTech Wireless Earbuds Series-5,Electronics,1586.61,2266.58,30.0,4.4,1367.0,4.3891,58.85
+375,B0100619,NovaTech Wireless Mouse Series-8,Computers&Accessories,409.93,672.01,39.0,4.5,249.0,4.4288,58.84
+376,B0100854,Apex Vacuum Flask Series-8,Home&Kitchen,619.05,871.9,29.0,4.0,12559.0,4.001,58.82
+377,B0100490,Lumina Digital Thermometer Series-2,Health&PersonalCare,923.32,1126.0,18.0,4.3,5522.0,4.2985,58.8
+378,B0101150,ProCraft Bluetooth Speaker Series-1,Electronics,56.4,120.0,53.0,4.1,220.0,4.1192,58.79
+379,B0100083,ProCraft Air Fryer 4L Series-6,Home&Kitchen,675.21,1227.65,45.0,4.5,198.0,4.4152,58.79
+380,B0101238,EcoHome Digital Multimeter Series-1,HomeImprovement,93.6,120.0,22.0,4.7,215.0,4.5706,58.76
+381,B0101383,PrimeGear Vacuum Flask Series-2,Home&Kitchen,1495.66,2578.72,42.0,4.4,491.0,4.3721,58.75
+382,B0100066,EcoHome Wireless Earbuds Series-1,Electronics,532.86,888.1,40.0,4.1,2170.0,4.1025,58.74
+383,B0100777,Velo LED Strip Lights Series-3,HomeImprovement,447.12,894.25,50.0,4.4,173.0,4.3357,58.73
+384,B0101219,PrimeGear Guitar Strings Pack Series-6,MusicalInstruments,100.8,120.0,16.0,4.4,1252.0,4.3881,58.71
+385,B0100908,ProCraft LED Strip Lights Series-8,HomeImprovement,185.17,462.93,60.0,4.4,65.0,4.2846,58.71
+386,B0100141,Zenith Electric Toothbrush Series-1,Health&PersonalCare,1027.57,1976.1,48.0,4.1,1405.0,4.1038,58.69
+387,B0100276,PrimeGear Wall Shelf Brackets Series-5,HomeImprovement,337.49,496.31,32.0,4.1,3509.0,4.1016,58.69
+388,B0100697,PrimeGear Coffee Grinder Series-3,Home&Kitchen,182.88,571.5,68.0,3.8,589.0,3.8408,58.61
+389,B0101133,NovaTech Wireless Mouse Series-3,Computers&Accessories,172.23,366.44,53.0,4.4,97.0,4.3066,58.59
+390,B0100795,ProCraft Air Fryer 4L Series-3,Home&Kitchen,7.2,120.0,94.0,1.8,11.0,3.8598,58.59
+391,B0100457,PrimeGear Smart Plug WiFi Series-2,HomeImprovement,995.34,1508.09,34.0,4.5,443.0,4.4556,58.58
+392,B0101026,EcoHome Electric Kettle Series-1,Home&Kitchen,199.14,737.55,73.0,3.8,316.0,3.8695,58.55
+393,B0100102,Lumina Noise Cancelling Headphones Series-3,Electronics,1091.25,2058.97,47.0,4.3,451.0,4.2835,58.55
+394,B0101055,NovaTech Mechanical Keyboard Series-6,Computers&Accessories,1963.73,3570.41,45.0,4.1,2338.0,4.1023,58.53
+395,B0100246,Lumina Air Fryer 4L Series-2,Home&Kitchen,629.69,1104.72,43.0,4.4,296.0,4.3572,58.48
+396,B0100209,EcoHome Wall Shelf Brackets Series-5,HomeImprovement,194.54,341.29,43.0,4.2,494.0,4.1973,58.47
+397,B0100564,PrimeGear Guitar Strings Pack Series-5,MusicalInstruments,2347.53,3978.87,41.0,5.0,94.0,4.6467,58.46
+398,B0100834,Velo Studio Condenser Mic Series-3,MusicalInstruments,3485.84,4979.77,30.0,4.5,933.0,4.4773,58.46
+399,B0100631,Lumina Coffee Grinder Series-7,Home&Kitchen,439.57,976.82,55.0,4.2,248.0,4.1953,58.44
+400,B0101124,Zenith Power Bank 20000mAh Series-8,Electronics,277.12,644.46,57.0,4.2,168.0,4.1937,58.43
+401,B0100737,EcoHome Stainless Water Bottle Series-4,Home&Kitchen,62.4,120.0,48.0,4.2,187.0,4.1942,58.42
+402,B0100420,Zenith Electric Toothbrush Series-1,Health&PersonalCare,731.65,1524.27,52.0,4.1,720.0,4.1071,58.38
+403,B0100593,Lumina Mechanical Keyboard Series-4,Computers&Accessories,581.1,1529.22,62.0,4.1,246.0,4.1177,58.37
+404,B0100229,PrimeGear Massage Gun Mini Series-2,Health&PersonalCare,758.85,1204.52,37.0,4.1,2875.0,4.1019,58.37
+405,B0100293,EcoHome Electric Kettle Series-2,Home&Kitchen,693.3,1308.11,47.0,3.8,8198.0,3.8033,58.36
+406,B0100616,Lumina Magnetic Building Tiles Series-4,Toys&Games,594.18,771.66,23.0,4.7,312.0,4.6034,58.33
+407,B0100100,NovaTech Stainless Water Bottle Series-6,Home&Kitchen,697.01,1315.12,47.0,4.1,1077.0,4.1049,58.3
+408,B0101147,ProCraft Vacuum Flask Series-1,Home&Kitchen,677.89,1303.64,48.0,4.1,958.0,4.1054,58.27
+409,B0101225,Velo Wireless Mouse Series-8,Computers&Accessories,944.95,1817.21,48.0,4.2,601.0,4.1978,58.25
+410,B0100150,ProCraft Laptop Stand Series-7,Computers&Accessories,2462.05,4396.52,44.0,4.5,276.0,4.4343,58.23
+411,B0100182,Apex Webcam 1080p Series-3,Computers&Accessories,1068.43,2180.46,51.0,4.3,286.0,4.2759,58.22
+412,B0100879,Apex Smart Watch Series-3,Electronics,1587.63,1960.04,19.0,4.2,9753.0,4.1998,58.2
+413,B0100127,Apex Gaming Mousepad Series-8,Computers&Accessories,421.64,726.96,42.0,4.8,83.0,4.5136,58.18
+414,B0101322,Lumina Wireless Mouse Series-3,Computers&Accessories,958.92,2905.83,67.0,3.6,5488.0,3.6074,58.18
+415,B0100620,NovaTech Digital Multimeter Series-1,HomeImprovement,120.26,174.29,31.0,4.1,1890.0,4.1029,58.16
+416,B0100113,Zenith Wooden Chess Set Series-7,Toys&Games,338.03,444.77,24.0,4.2,2942.0,4.1995,58.12
+417,B0101060,Zenith Massage Gun Mini Series-8,Health&PersonalCare,1107.08,1437.76,23.0,4.5,891.0,4.4763,58.12
+418,B0100930,Lumina USB-C Fast Charger Series-3,Electronics,2312.9,3987.75,42.0,4.5,297.0,4.438,58.11
+419,B0100059,EcoHome Coffee Grinder Series-8,Home&Kitchen,2047.92,2730.56,25.0,4.7,383.0,4.6185,58.11
+420,B0101343,NovaTech Heavy Duty Tape Series-7,HomeImprovement,60.0,120.0,50.0,4.0,410.0,4.0264,58.1
+421,B0100742,PrimeGear USB-C Fast Charger Series-2,Electronics,1563.86,3127.71,50.0,4.3,347.0,4.2794,58.1
+422,B0101270,PrimeGear 4K HDMI Cable Series-3,Electronics,616.93,1504.7,59.0,3.9,1111.0,3.9168,58.07
+423,B0100585,Apex Wireless Mouse Series-4,Computers&Accessories,1759.04,4397.6,60.0,4.2,256.0,4.1954,58.04
+424,B0101068,ProCraft 4K HDMI Cable Series-7,Electronics,1682.66,4314.5,61.0,4.2,230.0,4.195,58.04
+425,B0100699,Lumina Vacuum Flask Series-8,Home&Kitchen,56.4,120.0,53.0,4.4,55.0,4.2754,57.99
+426,B0101247,PrimeGear Cordless Screwdriver Series-3,HomeImprovement,369.02,709.65,48.0,4.0,1188.0,4.0101,57.94
+427,B0100971,ProCraft Mechanical Keyboard Series-5,Computers&Accessories,925.98,1493.52,38.0,4.3,694.0,4.2888,57.94
+428,B0100853,ProCraft Bluetooth Speaker Series-2,Electronics,2096.12,3128.53,33.0,4.5,504.0,4.4604,57.92
+429,B0100140,NovaTech Bluetooth Speaker Series-2,Electronics,1748.76,3363.0,48.0,4.4,240.0,4.3495,57.78
+430,B0101186,EcoHome Mechanical Keyboard Series-7,Computers&Accessories,45.6,120.0,62.0,3.9,130.0,3.9985,57.77
+431,B0100025,Apex Motion Sensor Light Series-8,HomeImprovement,353.23,642.23,45.0,3.8,5495.0,3.8048,57.76
+432,B0100804,ProCraft Mechanical Keyboard Series-6,Computers&Accessories,1074.55,1377.63,22.0,4.3,2716.0,4.2969,57.76
+433,B0100639,Velo Webcam 1080p Series-4,Computers&Accessories,46.8,120.0,61.0,3.9,152.0,3.9888,57.75
+434,B0100944,ProCraft Stainless Water Bottle Series-6,Home&Kitchen,407.47,848.9,52.0,4.0,773.0,4.015,57.74
+435,B0100299,EcoHome Wall Shelf Brackets Series-3,HomeImprovement,357.34,503.3,29.0,4.2,1640.0,4.1991,57.71
+436,B0100273,Apex Coffee Grinder Series-8,Home&Kitchen,651.43,1514.96,57.0,3.9,1175.0,3.9159,57.7
+437,B0100356,Velo A4 Notebook Pack Series-3,OfficeProducts,229.22,290.15,21.0,4.7,223.0,4.5742,57.7
+438,B0100718,Velo Electric Toothbrush Series-5,Health&PersonalCare,124.32,234.57,47.0,4.3,133.0,4.2579,57.65
+439,B0100845,Zenith Cordless Screwdriver Series-4,HomeImprovement,72.0,120.0,40.0,4.2,290.0,4.1958,57.64
+440,B0101129,EcoHome Air Fryer 4L Series-7,Home&Kitchen,174.25,435.62,60.0,4.1,112.0,4.1306,57.61
+441,B0100219,Apex Vacuum Flask Series-8,Home&Kitchen,743.25,1615.77,54.0,4.4,111.0,4.3137,57.61
+442,B0100110,Zenith Essential Oil Diffuser Series-3,Health&PersonalCare,795.5,1371.55,42.0,4.2,718.0,4.1981,57.6
+443,B0101083,Apex Webcam 1080p Series-4,Computers&Accessories,1961.05,4085.53,52.0,4.2,451.0,4.1971,57.59
+444,B0100213,NovaTech Electric Kettle Series-7,Home&Kitchen,452.54,853.84,47.0,4.3,218.0,4.2702,57.59
+445,B0100068,NovaTech Wireless Mouse Series-3,Computers&Accessories,1112.35,2139.14,48.0,4.2,491.0,4.1973,57.58
+446,B0101300,PrimeGear Vacuum Flask Series-4,Home&Kitchen,54.0,120.0,55.0,4.3,51.0,4.2295,57.56
+447,B0100212,EcoHome Electric Kettle Series-2,Home&Kitchen,526.1,1503.14,65.0,4.0,206.0,4.0459,57.55
+448,B0100572,Zenith Cordless Screwdriver Series-1,HomeImprovement,1319.81,2587.87,49.0,4.7,83.0,4.4598,57.54
+449,B0101125,Lumina USB Hub 7-Port Series-7,Computers&Accessories,214.39,334.98,36.0,4.2,643.0,4.1979,57.51
+450,B0100632,Apex Wireless Mouse Series-8,Computers&Accessories,1051.16,2627.91,60.0,4.6,53.0,4.3589,57.47
+451,B0101039,Velo Digital Thermometer Series-8,Health&PersonalCare,235.22,452.35,48.0,4.1,402.0,4.1118,57.47
+452,B0100635,Lumina Laptop Stand Series-3,Computers&Accessories,80.4,120.0,33.0,4.2,522.0,4.1975,57.46
+453,B0100985,Lumina Puzzle 1000 Pieces Series-8,Toys&Games,410.76,622.37,34.0,4.2,1008.0,4.1986,57.45
+454,B0100262,EcoHome Smart Plug WiFi Series-6,HomeImprovement,1205.15,1912.94,37.0,4.0,4687.0,4.0027,57.45
+455,B0100300,ProCraft Vacuum Flask Series-1,Home&Kitchen,276.03,475.91,42.0,4.3,250.0,4.2732,57.45
+456,B0100419,Apex LED Desk Lamp Series-5,Home&Kitchen,80.4,120.0,33.0,4.2,520.0,4.1975,57.45
+457,B0100548,PrimeGear Power Bank 20000mAh Series-3,Electronics,1185.98,2964.96,60.0,3.9,1055.0,3.9176,57.44
+458,B0100925,Zenith SSD 1TB External Series-6,Computers&Accessories,255.73,456.66,44.0,4.5,104.0,4.3697,57.41
+459,B0101023,NovaTech Cordless Screwdriver Series-7,HomeImprovement,1048.18,1776.58,41.0,4.2,816.0,4.1983,57.39
+460,B0100016,Zenith Non-Stick Pan Series-3,Home&Kitchen,1397.59,1996.56,30.0,4.3,1308.0,4.2938,57.37
+461,B0100464,ProCraft Hair Dryer Ionic Series-8,Health&PersonalCare,807.06,1467.38,45.0,3.8,6871.0,3.8039,57.36
+462,B0100991,PrimeGear 4K HDMI Cable Series-1,Electronics,4073.11,6364.23,36.0,4.6,285.0,4.516,57.34
+463,B0100469,Apex SSD 1TB External Series-6,Computers&Accessories,1750.95,3891.0,55.0,4.4,128.0,4.3211,57.33
+464,B0100540,Lumina Desk Organizer Series-2,OfficeProducts,277.08,384.83,28.0,4.4,437.0,4.3691,57.32
+465,B0101304,Lumina Noise Cancelling Headphones Series-2,Electronics,5598.0,7775.0,28.0,4.2,5414.0,4.1997,57.3
+466,B0100259,PrimeGear Whiteboard Markers Series-3,OfficeProducts,97.2,120.0,19.0,4.6,241.0,4.5042,57.3
+467,B0100313,Zenith Desk Organizer Series-4,OfficeProducts,84.17,300.59,72.0,3.7,152.0,3.8525,57.28
+468,B0100430,EcoHome Webcam 1080p Series-1,Computers&Accessories,1570.8,3739.99,58.0,4.0,691.0,4.0167,57.27
+469,B0101165,Zenith Non-Stick Pan Series-8,Home&Kitchen,79.31,141.63,44.0,4.1,313.0,4.1146,57.27
+470,B0101355,EcoHome Wireless Earbuds Series-7,Electronics,1382.65,3005.76,54.0,4.1,501.0,4.1098,57.27
+471,B0100565,PrimeGear 4K HDMI Cable Series-3,Electronics,3173.66,4121.64,23.0,4.2,6375.0,4.1998,57.26
+472,B0100543,PrimeGear Magnetic Building Tiles Series-2,Toys&Games,684.43,1140.72,40.0,4.1,1292.0,4.1041,57.25
+473,B0101251,NovaTech Card Game Family Series-2,Toys&Games,207.76,519.41,60.0,4.2,69.0,4.1893,57.21
+474,B0101339,Velo SSD 1TB External Series-3,Computers&Accessories,450.13,1406.65,68.0,4.1,67.0,4.1406,57.2
+475,B0100654,Lumina Coffee Grinder Series-4,Home&Kitchen,411.04,775.54,47.0,4.1,517.0,4.1095,57.2
+476,B0101305,PrimeGear Electric Kettle Series-3,Home&Kitchen,461.01,1280.57,64.0,4.2,68.0,4.1892,57.13
+477,B0101359,ProCraft SSD 1TB External Series-4,Computers&Accessories,44.4,120.0,63.0,4.0,41.0,4.1134,57.12
+478,B0100474,Zenith A4 Notebook Pack Series-6,OfficeProducts,1059.28,1126.89,6.0,4.4,4365.0,4.3965,57.09
+479,B0100819,Zenith Wireless Earbuds Series-8,Electronics,1727.47,2433.05,29.0,4.2,2594.0,4.1994,57.06
+480,B0101296,PrimeGear Laptop Stand Series-6,Computers&Accessories,507.22,939.3,46.0,4.6,82.0,4.4046,57.06
+481,B0101167,EcoHome SSD 1TB External Series-5,Computers&Accessories,913.35,1473.15,38.0,4.1,1634.0,4.1033,57.05
+482,B0100509,ProCraft Laptop Stand Series-4,Computers&Accessories,684.42,1140.7,40.0,4.7,97.0,4.4798,57.05
+483,B0100243,EcoHome Bluetooth Speaker Series-8,Electronics,675.72,979.31,31.0,4.5,287.0,4.4363,57.03
+484,B0100162,EcoHome Magnetic Building Tiles Series-3,Toys&Games,137.14,217.69,37.0,4.3,237.0,4.2721,57.02
+485,B0101289,Lumina Wireless Mouse Series-5,Computers&Accessories,1517.25,2709.38,44.0,4.1,1185.0,4.1045,57.01
+486,B0101173,NovaTech Electric Kettle Series-4,Home&Kitchen,52.8,120.0,56.0,3.9,204.0,3.972,56.99
+487,B0100318,Velo Smart Watch Series-6,Electronics,2197.53,3855.32,43.0,4.1,1537.0,4.1035,56.99
+488,B0101310,Apex 4K HDMI Cable Series-5,Electronics,467.7,917.06,49.0,4.4,108.0,4.3123,56.98
+489,B0100754,PrimeGear Smart Watch Series-7,Electronics,305.64,694.64,56.0,4.0,302.0,4.0341,56.97
+490,B0100535,Apex Laptop Stand Series-2,Computers&Accessories,898.11,1230.29,27.0,4.8,151.0,4.6014,56.96
+491,B0100337,Lumina LED Desk Lamp Series-4,Home&Kitchen,663.19,1579.03,58.0,4.4,67.0,4.2862,56.96
+492,B0100492,Zenith Stainless Water Bottle Series-4,Home&Kitchen,28.82,411.67,93.0,1.6,9.0,3.8888,56.96
+493,B0100122,EcoHome Heavy Duty Tape Series-2,HomeImprovement,140.07,269.37,48.0,3.9,908.0,3.9202,56.95
+494,B0101049,PrimeGear Sticky Notes Bundle Series-1,OfficeProducts,427.54,700.88,39.0,4.1,982.0,4.1053,56.92
+495,B0100363,EcoHome STEM Robot Kit Series-1,Toys&Games,121.7,187.23,35.0,4.3,251.0,4.2733,56.88
+496,B0101158,Lumina Whiteboard Markers Series-1,OfficeProducts,601.57,716.15,16.0,4.4,1320.0,4.3887,56.86
+497,B0101185,NovaTech Card Game Family Series-6,Toys&Games,450.4,763.39,41.0,4.4,174.0,4.3359,56.83
+498,B0101119,Apex Noise Cancelling Headphones Series-7,Electronics,1931.98,2414.98,20.0,4.4,1548.0,4.3903,56.82
+499,B0101132,Apex BP Monitor Series-7,Health&PersonalCare,97.2,120.0,19.0,4.5,303.0,4.439,56.81
+500,B0101265,EcoHome Mechanical Keyboard Series-3,Computers&Accessories,268.53,745.93,64.0,4.4,31.0,4.2461,56.8
+501,B0101042,EcoHome Coffee Grinder Series-7,Home&Kitchen,1264.36,1975.56,36.0,4.3,595.0,4.2871,56.77
+502,B0100931,EcoHome Air Fryer 4L Series-5,Home&Kitchen,48.0,120.0,60.0,4.0,51.0,4.1041,56.76
+503,B0100562,Apex Bluetooth Speaker Series-8,Electronics,1689.75,2816.25,40.0,4.3,483.0,4.2845,56.76
+504,B0101047,ProCraft SSD 1TB External Series-6,Computers&Accessories,81.6,120.0,32.0,4.0,1505.0,4.0081,56.75
+505,B0100270,Velo Monitor Riser Series-5,OfficeProducts,177.27,242.84,27.0,3.9,6729.0,3.9029,56.74
+506,B0100156,PrimeGear Mechanical Keyboard Series-8,Computers&Accessories,1013.81,1635.18,38.0,4.3,452.0,4.2836,56.73
+507,B0100359,ProCraft Air Fryer 4L Series-6,Home&Kitchen,266.86,533.72,50.0,4.2,151.0,4.1933,56.72
+508,B0101199,Zenith Digital Multimeter Series-1,HomeImprovement,309.3,572.78,46.0,3.8,2989.0,3.8088,56.72
+509,B0101118,Lumina Motion Sensor Light Series-6,HomeImprovement,36095.09,38399.03,6.0,4.6,5161.0,4.5943,56.7
+510,B0100222,Velo Magnetic Building Tiles Series-7,Toys&Games,132.3,189.0,30.0,4.0,2236.0,4.0055,56.69
+511,B0100403,PrimeGear Non-Stick Pan Series-6,Home&Kitchen,575.38,1106.5,48.0,3.9,1659.0,3.9114,56.68
+512,B0100755,Lumina Sticky Notes Bundle Series-6,OfficeProducts,68.4,120.0,43.0,4.1,241.0,4.118,56.65
+513,B0100267,ProCraft Motion Sensor Light Series-7,HomeImprovement,831.06,1568.04,47.0,4.2,318.0,4.1961,56.63
+514,B0100400,PrimeGear RC Stunt Car Series-4,Toys&Games,204.59,365.34,44.0,4.0,714.0,4.0162,56.63
+515,B0100153,Lumina Wall Shelf Brackets Series-8,HomeImprovement,1274.95,1961.46,35.0,4.2,1109.0,4.1987,56.63
+516,B0101365,Apex Whiteboard Markers Series-5,OfficeProducts,610.1,924.4,34.0,4.2,828.0,4.1983,56.53
+517,B0100425,Apex Air Fryer 4L Series-7,Home&Kitchen,1233.52,1957.97,37.0,4.7,116.0,4.5021,56.53
+518,B0100924,PrimeGear Gaming Mousepad Series-7,Computers&Accessories,97.2,120.0,19.0,4.9,96.0,4.5934,56.53
+519,B0101000,Lumina Gaming Mousepad Series-7,Computers&Accessories,704.26,809.49,13.0,4.3,2935.0,4.2971,56.5
+520,B0100591,NovaTech Monitor Riser Series-8,OfficeProducts,76.8,120.0,36.0,4.3,168.0,4.264,56.5
+521,B0100918,ProCraft Laptop Stand Series-6,Computers&Accessories,597.03,1658.41,64.0,5.0,19.0,4.3522,56.47
+522,B0100836,PrimeGear Wooden Chess Set Series-7,Toys&Games,301.14,528.31,43.0,4.2,265.0,4.1955,56.47
+523,B0101345,ProCraft Sticky Notes Bundle Series-2,OfficeProducts,587.89,816.52,28.0,4.6,195.0,4.4876,56.45
+524,B0101181,Apex Noise Cancelling Headphones Series-6,Electronics,81.6,120.0,32.0,4.2,379.0,4.1967,56.45
+525,B0100993,Velo Smart Watch Series-8,Electronics,747.03,1009.5,26.0,4.5,344.0,4.4451,56.43
+526,B0101131,PrimeGear Digital Multimeter Series-1,HomeImprovement,92.4,120.0,23.0,4.1,1642.0,4.1033,56.42
+527,B0100962,Velo 4K HDMI Cable Series-4,Electronics,2586.09,4104.91,37.0,4.3,649.0,4.2881,56.41
+528,B0100124,EcoHome Magnetic Building Tiles Series-5,Toys&Games,165.43,337.61,51.0,4.0,276.0,4.0366,56.41
+529,B0101344,Apex LED Strip Lights Series-3,HomeImprovement,1169.12,1538.31,24.0,4.0,9559.0,4.0013,56.4
+530,B0100304,Lumina Digital Multimeter Series-5,HomeImprovement,418.17,696.95,40.0,4.2,388.0,4.1967,56.39
+531,B0101073,NovaTech Electric Kettle Series-6,Home&Kitchen,879.34,1870.94,53.0,4.4,84.0,4.2987,56.31
+532,B0100339,PrimeGear Digital Metronome Series-4,MusicalInstruments,1983.0,3741.51,47.0,4.3,248.0,4.273,56.29
+533,B0100856,EcoHome Noise Cancelling Headphones Series-7,Electronics,3528.62,5881.04,40.0,4.0,3618.0,4.0034,56.28
+534,B0101403,Apex Webcam 1080p Series-8,Computers&Accessories,73.2,120.0,39.0,4.1,306.0,4.1149,56.25
+535,B0101012,Apex Coffee Grinder Series-6,Home&Kitchen,1956.42,2877.09,32.0,4.7,157.0,4.5377,56.24
+536,B0100587,Lumina Digital Multimeter Series-2,HomeImprovement,531.6,1042.36,49.0,4.2,185.0,4.1941,56.23
+537,B0100225,PrimeGear Wall Shelf Brackets Series-5,HomeImprovement,929.34,1191.46,22.0,4.4,762.0,4.3812,56.22
+538,B0100689,PrimeGear USB Hub 7-Port Series-2,Computers&Accessories,653.02,1865.77,65.0,4.0,111.0,4.0698,56.22
+539,B0100884,Lumina Essential Oil Diffuser Series-8,Health&PersonalCare,526.68,1032.71,49.0,4.2,183.0,4.1941,56.22
+540,B0100705,Apex RC Stunt Car Series-8,Toys&Games,79.2,120.0,34.0,4.3,179.0,4.2656,56.21
+541,B0101400,Zenith Air Fryer 4L Series-3,Home&Kitchen,651.92,1761.95,63.0,4.1,85.0,4.1359,56.21
+542,B0101038,EcoHome Smart Watch Series-6,Electronics,1729.93,2581.98,33.0,4.4,415.0,4.3677,56.2
+543,B0100208,Lumina Wall Shelf Brackets Series-3,HomeImprovement,299.78,336.83,11.0,4.2,3937.0,4.1996,56.18
+544,B0101223,ProCraft Stainless Water Bottle Series-6,Home&Kitchen,832.27,1434.94,42.0,4.5,120.0,4.3806,56.18
+545,B0100062,PrimeGear Ukulele 21-inch Series-7,MusicalInstruments,3283.37,4004.11,18.0,4.3,3334.0,4.2975,56.16
+546,B0101349,Apex LED Desk Lamp Series-5,Home&Kitchen,1211.71,2125.81,43.0,4.4,174.0,4.3359,56.15
+547,B0100878,EcoHome STEM Robot Kit Series-8,Toys&Games,88.8,120.0,26.0,3.8,7949.0,3.8034,56.11
+548,B0101099,Apex Coffee Grinder Series-6,Home&Kitchen,391.68,584.59,33.0,4.0,2203.0,4.0056,56.09
+549,B0100455,Velo STEM Robot Kit Series-1,Toys&Games,87.6,120.0,27.0,4.1,962.0,4.1054,56.08
+550,B0100411,PrimeGear Wireless Earbuds Series-4,Electronics,6031.36,10398.9,42.0,4.7,123.0,4.5093,56.08
+551,B0101065,Zenith Digital Multimeter Series-1,HomeImprovement,432.48,772.28,44.0,4.0,807.0,4.0145,56.06
+552,B0101092,Apex Smart Watch Series-8,Electronics,1511.63,2438.11,38.0,4.5,178.0,4.4084,56.04
+553,B0101327,Lumina Wireless Earbuds Series-3,Electronics,2896.01,5362.99,46.0,4.7,83.0,4.4598,56.03
+554,B0100837,NovaTech Stainless Water Bottle Series-1,Home&Kitchen,627.45,1493.93,58.0,3.8,942.0,3.8266,56.01
+555,B0101353,Apex Laptop Stand Series-3,Computers&Accessories,774.11,1090.3,29.0,4.6,177.0,4.4794,55.99
+556,B0100892,Velo Motion Sensor Light Series-8,HomeImprovement,103.2,120.0,14.0,4.1,3252.0,4.1017,55.99
+557,B0100976,EcoHome Smart Plug WiFi Series-2,HomeImprovement,62.4,120.0,48.0,4.2,69.0,4.1893,55.98
+558,B0101015,PrimeGear Smart Watch Series-4,Electronics,2574.07,3386.94,24.0,4.6,347.0,4.5285,55.97
+559,B0100409,NovaTech Electric Kettle Series-1,Home&Kitchen,1346.17,1896.01,29.0,4.4,465.0,4.3707,55.95
+560,B0101406,Zenith SSD 1TB External Series-3,Computers&Accessories,122.02,244.05,50.0,4.2,75.0,4.1897,55.87
+561,B0101081,Velo Bluetooth Speaker Series-3,Electronics,3313.0,4359.21,24.0,4.3,1757.0,4.2953,55.86
+562,B0100661,ProCraft Sticky Notes Bundle Series-3,OfficeProducts,411.78,840.37,51.0,4.2,118.0,4.1921,55.84
+563,B0101027,NovaTech Magnetic Building Tiles Series-6,Toys&Games,251.53,513.33,51.0,3.6,4541.0,3.6089,55.84
+564,B0100610,Lumina STEM Robot Kit Series-8,Toys&Games,880.97,1334.8,34.0,4.1,1360.0,4.1039,55.81
+565,B0100139,Lumina Wireless Earbuds Series-2,Electronics,3655.46,6897.1,47.0,4.4,176.0,4.3364,55.8
+566,B0101237,NovaTech A4 Notebook Pack Series-5,OfficeProducts,333.17,584.51,43.0,4.4,98.0,4.3071,55.77
+567,B0100035,Lumina Power Bank 20000mAh Series-1,Electronics,3446.84,6047.09,43.0,4.1,1123.0,4.1047,55.76
+568,B0101358,Velo Wireless Mouse Series-8,Computers&Accessories,826.26,972.07,15.0,4.8,200.0,4.6373,55.74
+569,B0100729,PrimeGear Mechanical Keyboard Series-8,Computers&Accessories,119.99,153.83,22.0,4.2,812.0,4.1983,55.74
+570,B0100353,Velo USB Hub 7-Port Series-1,Computers&Accessories,1737.85,2413.68,28.0,4.3,890.0,4.2911,55.74
+571,B0100905,Apex Wireless Mouse Series-7,Computers&Accessories,1046.28,2433.22,57.0,4.0,289.0,4.0353,55.72
+572,B0100378,Zenith Paper Shredder Series-1,OfficeProducts,387.53,605.51,36.0,4.2,396.0,4.1968,55.68
+573,B0100782,NovaTech Webcam 1080p Series-3,Computers&Accessories,512.07,1024.13,50.0,4.5,56.0,4.3205,55.67
+574,B0100328,NovaTech Non-Stick Pan Series-5,Home&Kitchen,498.11,778.29,36.0,4.1,785.0,4.1065,55.6
+575,B0101401,ProCraft Gaming Mousepad Series-2,Computers&Accessories,1261.7,2035.0,38.0,4.2,549.0,4.1976,55.58
+576,B0100476,Velo Magnetic Building Tiles Series-8,Toys&Games,188.62,554.76,66.0,3.6,694.0,3.6537,55.57
+577,B0101397,Lumina Wireless Earbuds Series-4,Electronics,3936.53,5046.83,22.0,4.5,640.0,4.4679,55.57
+578,B0101040,PrimeGear Gaming Mousepad Series-4,Computers&Accessories,2300.27,3538.87,35.0,4.3,524.0,4.2855,55.56
+579,B0101246,NovaTech Wireless Mouse Series-2,Computers&Accessories,920.85,1705.28,46.0,4.3,150.0,4.2611,55.55
+580,B0100390,ProCraft Acoustic Guitar Capo Series-2,MusicalInstruments,1344.92,1511.15,11.0,4.5,952.0,4.4777,55.53
+581,B0100943,PrimeGear Hair Dryer Ionic Series-2,Health&PersonalCare,70.76,168.47,58.0,3.8,144.0,3.9251,55.52
+582,B0101395,Lumina Gaming Mousepad Series-6,Computers&Accessories,632.04,1663.27,62.0,4.2,48.0,4.1874,55.51
+583,B0100670,Apex Guitar Strings Pack Series-6,MusicalInstruments,1975.02,3085.97,36.0,4.3,443.0,4.2833,55.51
+584,B0100505,Zenith Bluetooth Speaker Series-4,Electronics,851.03,1395.13,39.0,4.4,164.0,4.3332,55.51
+585,B0101140,EcoHome Digital Thermometer Series-1,Health&PersonalCare,906.44,1313.68,31.0,4.5,198.0,4.4152,55.49
+586,B0100184,Velo SSD 1TB External Series-1,Computers&Accessories,1585.63,2265.18,30.0,4.6,180.0,4.4809,55.47
+587,B0100434,Apex Electric Kettle Series-6,Home&Kitchen,32.54,120.51,73.0,3.3,1183.0,3.3498,55.44
+588,B0100816,Velo Digital Multimeter Series-6,HomeImprovement,985.97,2143.42,54.0,4.2,114.0,4.1919,55.42
+589,B0100011,EcoHome Stainless Water Bottle Series-2,Home&Kitchen,64.8,120.0,46.0,4.1,94.0,4.1339,55.37
+590,B0101080,Zenith Noise Cancelling Headphones Series-2,Electronics,4761.54,7679.91,38.0,4.1,1753.0,4.1031,55.37
+591,B0101417,Lumina Heavy Duty Tape Series-8,HomeImprovement,190.18,679.2,72.0,3.6,174.0,3.7678,55.35
+592,B0100275,EcoHome Wireless Mouse Series-1,Computers&Accessories,484.85,950.68,49.0,4.7,39.0,4.3637,55.35
+593,B0100789,Zenith Wireless Mouse Series-3,Computers&Accessories,387.96,1020.94,62.0,4.7,18.0,4.2843,55.32
+594,B0100869,Lumina RC Stunt Car Series-5,Toys&Games,726.2,1117.23,35.0,4.0,1744.0,4.007,55.29
+595,B0100134,ProCraft Stainless Water Bottle Series-4,Home&Kitchen,1012.03,1510.5,33.0,4.1,1272.0,4.1042,55.29
+596,B0100445,EcoHome Cordless Screwdriver Series-4,HomeImprovement,636.34,1060.57,40.0,4.6,77.0,4.398,55.28
+597,B0100793,ProCraft Studio Condenser Mic Series-5,MusicalInstruments,1736.52,2480.75,30.0,5.0,76.0,4.6034,55.27
+598,B0100085,PrimeGear Card Game Family Series-6,Toys&Games,947.2,1821.54,48.0,4.5,68.0,4.336,55.26
+599,B0100809,PrimeGear Magnetic Building Tiles Series-8,Toys&Games,122.74,255.71,52.0,3.8,459.0,3.8508,55.21
+600,B0100372,PrimeGear Mechanical Keyboard Series-6,Computers&Accessories,831.56,1205.16,31.0,4.5,177.0,4.4081,55.2
+601,B0100018,PrimeGear Paper Shredder Series-3,OfficeProducts,387.75,842.94,54.0,3.9,340.0,3.9482,55.19
+602,B0100269,Velo SSD 1TB External Series-5,Computers&Accessories,986.11,1760.91,44.0,3.9,1589.0,3.9119,55.13
+603,B0100813,Zenith Coffee Grinder Series-4,Home&Kitchen,1109.48,1733.56,36.0,4.0,1791.0,4.0068,55.09
+604,B0101405,ProCraft RC Stunt Car Series-1,Toys&Games,452.51,665.45,32.0,4.5,131.0,4.3871,55.04
+605,B0100541,Velo Beard Trimmer Series-2,Health&PersonalCare,343.71,731.29,53.0,3.9,326.0,3.9499,55.04
+606,B0100251,PrimeGear Electric Kettle Series-7,Home&Kitchen,776.18,1338.24,42.0,3.9,1607.0,3.9118,55.0
+607,B0100692,EcoHome Noise Cancelling Headphones Series-4,Electronics,3484.14,6007.13,42.0,3.9,3293.0,3.9059,54.95
+608,B0101357,Lumina Coffee Grinder Series-6,Home&Kitchen,948.73,1635.74,42.0,4.2,261.0,4.1955,54.94
+609,B0101391,Apex LED Strip Lights Series-8,HomeImprovement,611.79,1154.32,47.0,4.0,420.0,4.0259,54.93
+610,B0100365,Lumina Mechanical Keyboard Series-1,Computers&Accessories,363.83,638.29,43.0,4.4,78.0,4.2946,54.93
+611,B0100039,Lumina STEM Robot Kit Series-5,Toys&Games,78.0,120.0,35.0,4.3,104.0,4.2509,54.92
+612,B0100404,NovaTech Gaming Mousepad Series-6,Computers&Accessories,74.4,120.0,38.0,4.1,184.0,4.122,54.92
+613,B0100691,Zenith Puzzle 1000 Pieces Series-8,Toys&Games,308.82,467.91,34.0,4.4,133.0,4.323,54.91
+614,B0101024,ProCraft Wireless Mouse Series-4,Computers&Accessories,780.21,1098.89,29.0,4.5,180.0,4.4092,54.91
+615,B0100768,Lumina Webcam 1080p Series-8,Computers&Accessories,2745.02,3709.48,26.0,4.2,1704.0,4.1992,54.9
+616,B0100138,Zenith USB Hub 7-Port Series-3,Computers&Accessories,675.43,1731.86,61.0,4.3,34.0,4.2181,54.9
+617,B0100939,PrimeGear USB-C Fast Charger Series-6,Electronics,3348.05,4238.04,21.0,4.6,331.0,4.5256,54.88
+618,B0100770,EcoHome Desk Organizer Series-5,OfficeProducts,425.07,644.05,34.0,4.4,147.0,4.328,54.87
+619,B0101188,NovaTech Stainless Water Bottle Series-4,Home&Kitchen,64.8,120.0,46.0,4.0,119.0,4.0669,54.86
+620,B0100832,NovaTech Smart Watch Series-4,Electronics,708.15,1072.96,34.0,4.2,444.0,4.1971,54.86
+621,B0101107,Zenith 4K HDMI Cable Series-1,Electronics,2086.93,3366.01,38.0,4.5,140.0,4.392,54.85
+622,B0100934,EcoHome Heavy Duty Tape Series-7,HomeImprovement,212.02,321.24,34.0,4.3,162.0,4.2631,54.85
+623,B0100044,ProCraft Smart Watch Series-5,Electronics,2469.3,3741.36,34.0,4.3,442.0,4.2832,54.82
+624,B0100917,NovaTech Digital Thermometer Series-2,Health&PersonalCare,1094.12,1420.93,23.0,4.3,760.0,4.2897,54.79
+625,B0100146,Velo Electric Kettle Series-4,Home&Kitchen,100.8,120.0,16.0,4.4,297.0,4.3573,54.78
+626,B0100588,ProCraft Smart Watch Series-4,Electronics,1245.68,6556.2,81.0,3.6,27.0,4.0194,54.78
+627,B0100713,PrimeGear Electric Kettle Series-8,Home&Kitchen,965.61,1788.16,46.0,4.2,173.0,4.1939,54.77
+628,B0101018,EcoHome Digital Metronome Series-8,MusicalInstruments,1745.56,2727.43,36.0,4.2,541.0,4.1976,54.76
+629,B0100662,EcoHome Coffee Grinder Series-1,Home&Kitchen,310.2,517.0,40.0,4.3,115.0,4.2538,54.74
+630,B0100942,PrimeGear Electric Toothbrush Series-1,Health&PersonalCare,291.18,334.69,13.0,4.0,6544.0,4.0019,54.71
+631,B0100885,Apex Webcam 1080p Series-5,Computers&Accessories,1568.41,2036.89,23.0,4.3,847.0,4.2906,54.66
+632,B0100281,Zenith Hair Dryer Ionic Series-2,Health&PersonalCare,929.27,1407.99,34.0,4.4,180.0,4.3375,54.63
+633,B0100137,Velo Essential Oil Diffuser Series-2,Health&PersonalCare,560.79,950.49,41.0,4.1,336.0,4.1138,54.62
+634,B0100123,EcoHome Vacuum Flask Series-4,Home&Kitchen,64.8,120.0,46.0,3.8,440.0,3.8526,54.57
+635,B0101115,Lumina Gaming Mousepad Series-3,Computers&Accessories,57.6,120.0,52.0,4.2,26.0,4.1846,54.57
+636,B0100302,NovaTech Whiteboard Markers Series-2,OfficeProducts,287.09,428.49,33.0,4.4,124.0,4.3195,54.56
+637,B0100407,Zenith Motion Sensor Light Series-8,HomeImprovement,751.37,1295.46,42.0,4.6,60.0,4.3718,54.52
+638,B0100743,PrimeGear Beard Trimmer Series-2,Health&PersonalCare,92.4,120.0,23.0,4.0,1380.0,4.0088,54.5
+639,B0100820,Zenith Monitor Riser Series-7,OfficeProducts,542.23,763.71,29.0,4.3,309.0,4.2774,54.5
+640,B0101050,Velo Power Bank 20000mAh Series-3,Electronics,2669.65,2933.68,9.0,4.6,596.0,4.5552,54.46
+641,B0100502,Lumina Monitor Riser Series-8,OfficeProducts,379.85,716.7,47.0,4.3,65.0,4.2368,54.38
+642,B0100349,Velo Vacuum Flask Series-3,Home&Kitchen,628.6,1142.91,45.0,3.9,798.0,3.9228,54.37
+643,B0100710,Lumina Hair Dryer Ionic Series-6,Health&PersonalCare,551.99,1061.52,48.0,3.9,535.0,3.9327,54.36
+644,B0100826,NovaTech Laptop Stand Series-1,Computers&Accessories,1730.33,2544.61,32.0,4.2,651.0,4.1979,54.36
+645,B0101076,Zenith Electric Kettle Series-1,Home&Kitchen,723.9,952.5,24.0,4.2,857.0,4.1984,54.3
+646,B0100563,EcoHome Wall Shelf Brackets Series-5,HomeImprovement,232.58,447.27,48.0,4.1,90.0,4.1348,54.29
+647,B0100115,PrimeGear Cordless Screwdriver Series-6,HomeImprovement,752.69,1090.85,31.0,4.1,859.0,4.106,54.28
+648,B0100775,PrimeGear Smart Watch Series-4,Electronics,58.8,120.0,51.0,4.2,25.0,4.1844,54.24
+649,B0100671,EcoHome Stainless Water Bottle Series-3,Home&Kitchen,1008.81,1769.84,43.0,4.0,589.0,4.0192,54.23
+650,B0100109,PrimeGear Bluetooth Speaker Series-5,Electronics,1409.36,2818.71,50.0,4.0,338.0,4.0311,54.21
+651,B0100873,Apex Monitor Riser Series-6,OfficeProducts,752.74,1017.22,26.0,4.6,130.0,4.4513,54.2
+652,B0100735,Lumina Power Bank 20000mAh Series-4,Electronics,1703.43,2839.05,40.0,3.8,3963.0,3.8067,54.19
+653,B0100529,Apex USB-C Fast Charger Series-5,Electronics,5509.77,7249.7,24.0,4.4,631.0,4.3776,54.15
+654,B0100181,Zenith BP Monitor Series-2,Health&PersonalCare,905.7,1104.51,18.0,4.3,822.0,4.2904,54.14
+655,B0100451,Lumina Power Bank 20000mAh Series-3,Electronics,93.6,120.0,22.0,4.1,676.0,4.1075,54.14
+656,B0101205,Lumina Webcam 1080p Series-3,Computers&Accessories,810.25,920.74,12.0,4.2,2415.0,4.1994,54.11
+657,B0100485,EcoHome USB Hub 7-Port Series-5,Computers&Accessories,80.4,120.0,33.0,4.0,399.0,4.027,54.1
+658,B0100097,Zenith Electric Toothbrush Series-3,Health&PersonalCare,181.15,341.79,47.0,3.9,260.0,3.9598,54.09
+659,B0101048,Zenith SSD 1TB External Series-8,Computers&Accessories,1066.54,2539.39,58.0,4.1,66.0,4.1409,54.08
+660,B0100143,EcoHome Electric Kettle Series-8,Home&Kitchen,90.0,120.0,25.0,3.9,1839.0,3.9104,54.08
+661,B0100858,EcoHome Stainless Water Bottle Series-5,Home&Kitchen,353.56,1104.89,68.0,3.6,258.0,3.7249,54.07
+662,B0101035,Lumina Motion Sensor Light Series-8,HomeImprovement,294.38,577.22,49.0,3.5,5363.0,3.5089,54.05
+663,B0100042,Velo Wall Shelf Brackets Series-7,HomeImprovement,332.12,851.6,61.0,3.7,288.0,3.7947,54.02
+664,B0100758,Zenith Whiteboard Markers Series-8,OfficeProducts,92.4,120.0,23.0,4.5,102.0,4.3682,54.0
+665,B0100957,Zenith Bluetooth Speaker Series-8,Electronics,2255.89,4423.32,49.0,3.5,14092.0,3.5034,54.0
+666,B0100704,EcoHome Motion Sensor Light Series-2,HomeImprovement,294.54,414.84,29.0,4.0,1105.0,4.0108,53.99
+667,B0100672,Velo Monitor Riser Series-6,OfficeProducts,966.76,1272.05,24.0,4.9,78.0,4.5564,53.96
+668,B0100626,EcoHome Audio Interface Series-1,MusicalInstruments,939.59,1999.12,53.0,4.2,67.0,4.1891,53.96
+669,B0100988,ProCraft Ergonomic Pen Set Series-6,OfficeProducts,335.84,541.68,38.0,4.2,154.0,4.1933,53.96
+670,B0101213,EcoHome Stainless Water Bottle Series-8,Home&Kitchen,203.7,318.28,36.0,4.3,100.0,4.2497,53.96
+671,B0100326,Zenith Electric Kettle Series-6,Home&Kitchen,131.52,222.92,41.0,3.9,403.0,3.9418,53.93
+672,B0100659,PrimeGear USB-C Fast Charger Series-3,Electronics,73.2,120.0,39.0,4.0,176.0,4.0514,53.92
+673,B0101404,NovaTech Puzzle 1000 Pieces Series-1,Toys&Games,204.08,212.58,4.0,4.8,158.0,4.6074,53.92
+674,B0100655,PrimeGear Wooden Chess Set Series-8,Toys&Games,397.68,864.53,54.0,4.0,81.0,4.0836,53.91
+675,B0100004,Lumina Air Fryer 4L Series-6,Home&Kitchen,1132.56,1716.0,34.0,4.2,371.0,4.1966,53.9
+676,B0101051,NovaTech LED Desk Lamp Series-4,Home&Kitchen,673.22,1771.64,62.0,4.1,31.0,4.1549,53.9
+677,B0100645,PrimeGear Vacuum Flask Series-2,Home&Kitchen,183.04,469.33,61.0,3.7,114.0,3.8838,53.89
+678,B0100231,Velo USB-C Fast Charger Series-8,Electronics,69.6,120.0,42.0,3.9,230.0,3.9658,53.89
+679,B0100717,ProCraft STEM Robot Kit Series-8,Toys&Games,412.77,515.96,20.0,4.2,789.0,4.1983,53.88
+680,B0101069,PrimeGear Vacuum Flask Series-4,Home&Kitchen,552.92,1675.51,67.0,4.3,13.0,4.1976,53.88
+681,B0101254,EcoHome LED Desk Lamp Series-4,Home&Kitchen,445.46,890.93,50.0,3.9,279.0,3.9566,53.85
+682,B0101172,NovaTech Paper Shredder Series-8,OfficeProducts,525.26,564.8,7.0,4.2,2745.0,4.1995,53.84
+683,B0100249,Velo Smart Watch Series-1,Electronics,1637.82,3275.65,50.0,4.0,305.0,4.0338,53.84
+684,B0100703,Zenith Non-Stick Pan Series-7,Home&Kitchen,55.2,120.0,54.0,3.7,134.0,3.8659,53.83
+685,B0100444,Lumina Smart Watch Series-8,Electronics,3468.24,4751.02,27.0,4.3,615.0,4.2875,53.81
+686,B0101160,PrimeGear Power Bank 20000mAh Series-7,Electronics,2167.95,3284.78,34.0,4.7,83.0,4.4598,53.8
+687,B0100915,Velo USB Hub 7-Port Series-4,Computers&Accessories,1257.11,2205.46,43.0,3.6,8551.0,3.6048,53.8
+688,B0100866,Apex Power Bank 20000mAh Series-5,Electronics,2687.54,4265.94,37.0,4.2,405.0,4.1969,53.79
+689,B0100194,Lumina Stainless Water Bottle Series-1,Home&Kitchen,72.0,120.0,40.0,4.1,85.0,4.1359,53.77
+690,B0100912,Zenith SSD 1TB External Series-1,Computers&Accessories,64.8,120.0,46.0,4.1,43.0,4.1491,53.76
+691,B0100811,EcoHome Stainless Water Bottle Series-3,Home&Kitchen,37552.83,43164.17,13.0,4.7,586.0,4.6437,53.72
+692,B0100195,EcoHome Noise Cancelling Headphones Series-3,Electronics,1797.48,2605.05,31.0,4.1,1026.0,4.1051,53.72
+693,B0100185,Lumina USB-C Fast Charger Series-6,Electronics,2076.3,3145.91,34.0,4.1,829.0,4.1062,53.71
+694,B0101295,EcoHome Power Bank 20000mAh Series-6,Electronics,462.31,889.05,48.0,4.0,168.0,4.0531,53.71
+695,B0101105,Zenith SSD 1TB External Series-5,Computers&Accessories,79.2,120.0,34.0,4.5,47.0,4.3068,53.71
+696,B0100814,Velo USB-C Fast Charger Series-5,Electronics,2959.46,3894.03,24.0,4.1,2449.0,4.1022,53.71
+697,B0100875,Zenith Wireless Earbuds Series-3,Electronics,2495.07,3723.99,33.0,4.4,204.0,4.3429,53.7
+698,B0100277,ProCraft LED Desk Lamp Series-4,Home&Kitchen,439.46,955.35,54.0,4.0,76.0,4.0864,53.69
+699,B0100676,Apex LED Desk Lamp Series-6,Home&Kitchen,1157.6,1837.46,37.0,3.9,1746.0,3.9109,53.67
+700,B0101227,PrimeGear Noise Cancelling Headphones Series-2,Electronics,2150.39,4388.56,51.0,4.1,161.0,4.1241,53.66
+701,B0100427,Lumina Mechanical Keyboard Series-4,Computers&Accessories,400.32,588.7,32.0,4.2,249.0,4.1953,53.66
+702,B0100093,PrimeGear Air Fryer 4L Series-4,Home&Kitchen,939.93,1593.1,41.0,4.1,280.0,4.116,53.64
+703,B0101393,PrimeGear Coffee Grinder Series-4,Home&Kitchen,57.6,120.0,52.0,3.8,57.0,4.0102,53.62
+704,B0101041,EcoHome Motion Sensor Light Series-1,HomeImprovement,62.4,120.0,48.0,3.8,155.0,3.919,53.6
+705,B0100054,PrimeGear LED Desk Lamp Series-1,Home&Kitchen,82.8,120.0,31.0,4.0,382.0,4.028,53.56
+706,B0100324,Apex Bluetooth Speaker Series-6,Electronics,1604.6,2111.31,24.0,4.1,1714.0,4.1031,53.56
+707,B0100163,Velo Vacuum Flask Series-1,Home&Kitchen,54.0,120.0,55.0,4.0,16.0,4.146,53.55
+708,B0100823,ProCraft RC Stunt Car Series-5,Toys&Games,241.15,382.77,37.0,3.9,729.0,3.9248,53.55
+709,B0100428,Zenith Noise Cancelling Headphones Series-8,Electronics,2132.94,3615.15,41.0,4.2,232.0,4.1951,53.54
+710,B0100292,Velo Digital Multimeter Series-5,HomeImprovement,591.45,1408.22,58.0,4.2,29.0,4.185,53.52
+711,B0101230,Velo LED Strip Lights Series-3,HomeImprovement,751.1,1043.19,28.0,4.4,176.0,4.3364,53.52
+712,B0100818,PrimeGear Laptop Stand Series-4,Computers&Accessories,2049.79,3660.34,44.0,4.3,116.0,4.254,53.51
+713,B0100732,Velo SSD 1TB External Series-2,Computers&Accessories,1203.36,2507.01,52.0,3.8,728.0,3.8337,53.5
+714,B0100482,EcoHome Laptop Stand Series-1,Computers&Accessories,329.1,567.42,42.0,4.1,137.0,4.1269,53.5
+715,B0100254,ProCraft RC Stunt Car Series-8,Toys&Games,574.79,1222.95,53.0,4.2,44.0,4.187,53.49
+716,B0100956,NovaTech Smart Plug WiFi Series-1,HomeImprovement,261.73,503.32,48.0,3.7,997.0,3.7318,53.48
+717,B0100087,PrimeGear Gaming Mousepad Series-2,Computers&Accessories,78.0,120.0,35.0,4.2,85.0,4.1904,53.48
+718,B0101112,Lumina Wall Shelf Brackets Series-5,HomeImprovement,681.27,2128.97,68.0,3.7,46.0,3.9906,53.47
+719,B0101416,Zenith Massage Gun Mini Series-6,Health&PersonalCare,1373.15,2327.38,41.0,4.1,313.0,4.1146,53.46
+720,B0101412,PrimeGear Laptop Stand Series-4,Computers&Accessories,226.71,453.42,50.0,4.1,48.0,4.1471,53.46
+721,B0100291,Zenith SSD 1TB External Series-6,Computers&Accessories,2333.68,3590.28,35.0,4.8,63.0,4.4709,53.45
+722,B0100488,Apex Non-Stick Pan Series-1,Home&Kitchen,217.78,463.36,53.0,3.7,465.0,3.7634,53.43
+723,B0101335,EcoHome Audio Interface Series-5,MusicalInstruments,2914.46,3992.41,27.0,4.2,868.0,4.1984,53.42
+724,B0100796,NovaTech Monitor Riser Series-2,OfficeProducts,142.04,302.22,53.0,4.4,17.0,4.2216,53.4
+725,B0100537,NovaTech Webcam 1080p Series-5,Computers&Accessories,69.6,120.0,42.0,4.3,34.0,4.2181,53.38
+726,B0101233,PrimeGear Sticky Notes Bundle Series-4,OfficeProducts,607.14,758.93,20.0,4.8,88.0,4.5227,53.38
+727,B0101228,NovaTech Mechanical Keyboard Series-4,Computers&Accessories,647.27,2157.56,70.0,3.6,68.0,3.8957,53.37
+728,B0101414,EcoHome RC Stunt Car Series-2,Toys&Games,564.27,641.22,12.0,4.1,2851.0,4.1019,53.37
+729,B0100609,Lumina Webcam 1080p Series-4,Computers&Accessories,2335.9,2848.66,18.0,4.3,920.0,4.2913,53.36
+730,B0100073,Lumina Air Fryer 4L Series-6,Home&Kitchen,1319.94,2588.12,49.0,3.8,973.0,3.8258,53.33
+731,B0100946,PrimeGear Gaming Mousepad Series-1,Computers&Accessories,1104.63,1600.92,31.0,4.6,89.0,4.4131,53.33
+732,B0100906,Lumina Wireless Earbuds Series-4,Electronics,533.21,579.58,8.0,4.4,624.0,4.3774,53.32
+733,B0100682,NovaTech Desk Organizer Series-1,OfficeProducts,928.67,1345.9,31.0,4.4,145.0,4.3273,53.32
+734,B0100088,ProCraft Coffee Grinder Series-1,Home&Kitchen,701.1,1188.3,41.0,4.1,203.0,4.1204,53.27
+735,B0101384,PrimeGear Gaming Mousepad Series-5,Computers&Accessories,63778.9,71661.69,11.0,4.5,2055.0,4.4893,53.25
+736,B0100402,PrimeGear Wireless Earbuds Series-5,Electronics,1445.77,2581.73,44.0,4.3,92.0,4.2472,53.24
+737,B0100001,ProCraft Wireless Mouse Series-7,Computers&Accessories,1620.85,3178.14,49.0,4.4,52.0,4.2724,53.23
+738,B0100080,Apex LED Strip Lights Series-1,HomeImprovement,722.24,1641.46,56.0,3.8,262.0,3.8808,53.23
+739,B0100030,PrimeGear Bluetooth Speaker Series-4,Electronics,1232.56,3521.59,65.0,4.4,15.0,4.2175,53.2
+740,B0101370,Lumina LED Desk Lamp Series-7,Home&Kitchen,1260.84,2001.34,37.0,4.3,145.0,4.2602,53.19
+741,B0100205,PrimeGear USB-C Fast Charger Series-5,Electronics,1473.58,2728.86,46.0,4.1,171.0,4.1231,53.14
+742,B0101284,Apex Studio Condenser Mic Series-1,MusicalInstruments,78.0,120.0,35.0,4.1,109.0,4.1311,53.13
+743,B0100601,ProCraft 4K HDMI Cable Series-4,Electronics,4593.02,7176.59,36.0,4.1,780.0,4.1066,53.11
+744,B0101409,Apex Smart Watch Series-4,Electronics,1070.99,1245.34,14.0,4.3,826.0,4.2904,53.11
+745,B0100830,ProCraft RC Stunt Car Series-4,Toys&Games,213.43,344.24,38.0,4.0,239.0,4.041,53.09
+746,B0100081,EcoHome Audio Interface Series-3,MusicalInstruments,225.8,289.49,22.0,4.2,361.0,4.1965,53.08
+747,B0100760,Zenith Audio Interface Series-3,MusicalInstruments,2479.55,3350.74,26.0,4.2,764.0,4.1982,53.07
+748,B0100923,Apex Electric Kettle Series-5,Home&Kitchen,314.94,437.42,28.0,4.3,158.0,4.2625,53.06
+749,B0100483,Lumina 4K HDMI Cable Series-3,Electronics,2031.71,2308.76,12.0,4.4,714.0,4.38,53.05
+750,B0101204,Zenith Electric Kettle Series-1,Home&Kitchen,1509.0,1934.61,22.0,4.1,1606.0,4.1033,53.05
+751,B0101152,PrimeGear Bluetooth Speaker Series-2,Electronics,1129.2,1851.15,39.0,4.1,283.0,4.1158,53.04
+752,B0100171,PrimeGear Wireless Earbuds Series-1,Electronics,3093.41,7030.48,56.0,3.9,291.0,3.9547,53.03
+753,B0101374,EcoHome RC Stunt Car Series-2,Toys&Games,178.52,330.6,46.0,4.3,32.0,4.2165,53.03
+754,B0100907,Zenith 4K HDMI Cable Series-2,Electronics,1757.11,2978.15,41.0,4.1,290.0,4.1155,53.02
+755,B0101166,Velo Coffee Grinder Series-8,Home&Kitchen,896.97,2242.43,60.0,3.9,58.0,4.0535,53.01
+756,B0101346,EcoHome USB Hub 7-Port Series-6,Computers&Accessories,79.2,120.0,34.0,4.0,201.0,4.0467,53.01
+757,B0100435,EcoHome Wooden Chess Set Series-3,Toys&Games,569.75,739.93,23.0,4.1,897.0,4.1058,52.99
+758,B0101308,Lumina Smart Watch Series-4,Electronics,3971.02,4784.36,17.0,4.2,2014.0,4.1993,52.97
+759,B0100519,Velo Audio Interface Series-2,MusicalInstruments,3911.79,5926.95,34.0,4.3,267.0,4.2746,52.97
+760,B0100204,ProCraft Cordless Screwdriver Series-8,HomeImprovement,16.8,120.0,86.0,2.1,34.0,3.5057,52.96
+761,B0100453,Lumina Laptop Stand Series-6,Computers&Accessories,1751.27,2501.81,30.0,4.2,434.0,4.197,52.94
+762,B0101267,ProCraft Ukulele 21-inch Series-8,MusicalInstruments,4267.9,5204.76,18.0,4.6,245.0,4.5054,52.93
+763,B0100787,Zenith Digital Metronome Series-4,MusicalInstruments,1448.86,1448.86,0.0,4.2,5568.0,4.1997,52.92
+764,B0100056,EcoHome Webcam 1080p Series-4,Computers&Accessories,642.93,880.72,27.0,4.3,215.0,4.2699,52.9
+765,B0100465,Lumina USB-C Fast Charger Series-3,Electronics,3195.36,5706.0,44.0,3.9,1030.0,3.918,52.88
+766,B0100679,PrimeGear STEM Robot Kit Series-7,Toys&Games,461.4,709.85,35.0,4.0,457.0,4.0241,52.87
+767,B0100544,EcoHome USB-C Fast Charger Series-5,Electronics,2014.99,4197.9,52.0,4.4,41.0,4.2598,52.87
+768,B0100244,NovaTech Smart Plug WiFi Series-1,HomeImprovement,297.89,408.07,27.0,4.4,110.0,4.3133,52.86
+769,B0100781,ProCraft SSD 1TB External Series-6,Computers&Accessories,934.52,1532.0,39.0,4.5,59.0,4.3246,52.84
+770,B0100108,ProCraft Hair Dryer Ionic Series-6,Health&PersonalCare,406.75,666.81,39.0,4.0,273.0,4.0369,52.83
+771,B0100158,PrimeGear USB-C Fast Charger Series-4,Electronics,78.0,120.0,35.0,4.2,65.0,4.189,52.83
+772,B0100617,Lumina Power Bank 20000mAh Series-8,Electronics,504.36,1096.43,54.0,3.9,79.0,4.032,52.76
+773,B0100351,NovaTech Sticky Notes Bundle Series-3,OfficeProducts,872.25,1038.39,16.0,4.4,336.0,4.3614,52.74
+774,B0100746,Zenith Wireless Mouse Series-5,Computers&Accessories,391.74,551.74,29.0,3.9,1402.0,3.9134,52.69
+775,B0100047,NovaTech Air Fryer 4L Series-1,Home&Kitchen,948.8,1530.32,38.0,4.2,146.0,4.1931,52.67
+776,B0100756,ProCraft Gaming Mousepad Series-1,Computers&Accessories,413.14,1032.85,60.0,3.7,95.0,3.9048,52.67
+777,B0100532,PrimeGear Wireless Earbuds Series-3,Electronics,75.6,120.0,37.0,4.0,112.0,4.0694,52.67
+778,B0100510,Lumina Digital Multimeter Series-5,HomeImprovement,82.8,120.0,31.0,4.1,136.0,4.1271,52.67
+779,B0100909,Zenith Air Fryer 4L Series-4,Home&Kitchen,933.21,2276.12,59.0,4.0,36.0,4.1187,52.67
+780,B0101410,ProCraft Card Game Family Series-1,Toys&Games,82.8,120.0,31.0,4.1,136.0,4.1271,52.67
+781,B0100726,Apex Wireless Earbuds Series-2,Electronics,799.29,1192.97,33.0,4.7,52.0,4.3992,52.63
+782,B0101145,Zenith Keyboard Sustain Pedal Series-6,MusicalInstruments,2897.29,4749.66,39.0,4.6,64.0,4.3785,52.63
+783,B0101239,NovaTech Webcam 1080p Series-6,Computers&Accessories,934.21,1099.07,15.0,4.5,234.0,4.4253,52.61
+784,B0100395,EcoHome A4 Notebook Pack Series-4,OfficeProducts,649.25,998.85,35.0,4.2,154.0,4.1933,52.58
+785,B0101336,Lumina Noise Cancelling Headphones Series-4,Electronics,1512.14,3600.33,58.0,4.0,53.0,4.1024,52.57
+786,B0100189,ProCraft Smart Watch Series-5,Electronics,1722.73,2871.21,40.0,4.3,105.0,4.2511,52.57
+787,B0100423,ProCraft Air Fryer 4L Series-6,Home&Kitchen,1425.77,2263.13,37.0,3.9,1166.0,3.916,52.56
+788,B0100849,Lumina Noise Cancelling Headphones Series-3,Electronics,3128.56,4813.17,35.0,4.5,100.0,4.3667,52.56
+789,B0101317,Apex Desk Organizer Series-8,OfficeProducts,106.8,120.0,11.0,4.2,544.0,4.1976,52.56
+790,B0100429,EcoHome Laptop Stand Series-3,Computers&Accessories,68.4,120.0,43.0,4.0,45.0,4.1095,52.54
+791,B0100099,ProCraft 4K HDMI Cable Series-4,Electronics,2363.95,3528.29,33.0,4.5,102.0,4.3682,52.52
+792,B0100967,ProCraft Smart Watch Series-3,Electronics,3459.08,4218.39,18.0,4.0,5212.0,4.0024,52.48
+793,B0100950,NovaTech Webcam 1080p Series-7,Computers&Accessories,2202.7,2653.85,17.0,4.3,686.0,4.2886,52.47
+794,B0100266,Lumina USB Hub 7-Port Series-2,Computers&Accessories,1563.95,1797.64,13.0,4.7,158.0,4.5384,52.47
+795,B0100666,Apex Non-Stick Pan Series-3,Home&Kitchen,131.21,234.31,44.0,3.9,101.0,4.0151,52.44
+796,B0100694,ProCraft Bluetooth Speaker Series-5,Electronics,227.77,406.73,44.0,4.3,33.0,4.2173,52.42
+797,B0100982,Zenith USB-C Fast Charger Series-6,Electronics,2224.45,2586.57,14.0,4.6,220.0,4.4973,52.42
+798,B0101279,Lumina USB Hub 7-Port Series-4,Computers&Accessories,640.19,1032.56,38.0,4.1,175.0,4.1228,52.42
+799,B0101066,Lumina USB-C Fast Charger Series-5,Electronics,76.8,120.0,36.0,4.6,25.0,4.2886,52.41
+800,B0100955,Zenith Monitor Riser Series-5,OfficeProducts,403.8,651.29,38.0,4.0,243.0,4.0405,52.41
+801,B0100396,Zenith Laptop Stand Series-6,Computers&Accessories,177.5,328.71,46.0,4.1,38.0,4.1514,52.4
+802,B0100634,ProCraft Studio Condenser Mic Series-2,MusicalInstruments,3425.3,5112.39,33.0,4.3,220.0,4.2705,52.38
+803,B0101162,PrimeGear Mechanical Keyboard Series-7,Computers&Accessories,64.8,120.0,46.0,4.0,27.0,4.1296,52.37
+804,B0101368,PrimeGear Whiteboard Markers Series-8,OfficeProducts,195.61,201.66,3.0,4.4,428.0,4.3685,52.33
+805,B0100043,EcoHome Studio Condenser Mic Series-8,MusicalInstruments,79.2,120.0,34.0,4.4,37.0,4.2546,52.32
+806,B0100803,ProCraft Laptop Stand Series-1,Computers&Accessories,3400.99,7236.15,53.0,3.9,292.0,3.9545,52.3
+807,B0101029,EcoHome Non-Stick Pan Series-8,Home&Kitchen,111.7,272.45,59.0,3.5,21.0,4.0239,52.28
+808,B0101325,Zenith Studio Condenser Mic Series-8,MusicalInstruments,3413.16,3835.01,11.0,4.6,290.0,4.5172,52.28
+809,B0100449,Zenith Motion Sensor Light Series-4,HomeImprovement,474.05,803.48,41.0,3.7,1588.0,3.7205,52.27
+810,B0100693,NovaTech Paper Shredder Series-5,OfficeProducts,1299.91,1299.91,0.0,4.5,671.0,4.4693,52.26
+811,B0101315,Zenith Puzzle 1000 Pieces Series-2,Toys&Games,250.39,338.37,26.0,4.1,326.0,4.1141,52.26
+812,B0101135,Lumina Webcam 1080p Series-7,Computers&Accessories,525.56,583.95,10.0,4.9,87.0,4.576,52.23
+813,B0101394,Velo Desk Organizer Series-2,OfficeProducts,362.95,417.18,13.0,4.4,250.0,4.3511,52.21
+814,B0100913,Zenith USB-C Fast Charger Series-5,Electronics,1150.29,1825.85,37.0,4.4,74.0,4.2917,52.2
+815,B0100677,Velo Gaming Mousepad Series-2,Computers&Accessories,1129.02,1946.58,42.0,4.2,92.0,4.1908,52.19
+816,B0101263,Velo Noise Cancelling Headphones Series-8,Electronics,4511.42,5185.54,13.0,4.0,8183.0,4.0015,52.19
+817,B0100160,Lumina Puzzle 1000 Pieces Series-6,Toys&Games,296.37,449.05,34.0,4.0,281.0,4.0361,52.18
+818,B0100207,ProCraft Hair Dryer Ionic Series-1,Health&PersonalCare,384.24,492.61,22.0,4.1,567.0,4.1088,52.17
+819,B0101168,PrimeGear Gaming Mousepad Series-5,Computers&Accessories,1252.26,3384.5,63.0,4.4,12.0,4.2109,52.16
+820,B0100468,PrimeGear Webcam 1080p Series-6,Computers&Accessories,1250.85,2405.49,48.0,4.0,130.0,4.0632,52.15
+821,B0100621,NovaTech Electric Toothbrush Series-4,Health&PersonalCare,1118.43,1747.55,36.0,4.2,151.0,4.1933,52.14
+822,B0100159,Velo Gaming Mousepad Series-1,Computers&Accessories,1210.59,3185.77,62.0,4.1,18.0,4.1629,52.13
+823,B0100549,NovaTech LED Strip Lights Series-7,HomeImprovement,694.62,1218.64,43.0,4.0,162.0,4.0545,52.13
+824,B0100348,PrimeGear Webcam 1080p Series-7,Computers&Accessories,74.36,148.73,50.0,3.9,19.0,4.12,52.11
+825,B0100098,Velo Digital Metronome Series-4,MusicalInstruments,2250.7,2369.16,5.0,4.5,543.0,4.4629,52.11
+826,B0100126,NovaTech Gaming Mousepad Series-7,Computers&Accessories,918.37,1530.62,40.0,4.4,54.0,4.2744,52.07
+827,B0101082,Velo Smart Watch Series-8,Electronics,4327.7,5277.68,18.0,4.6,194.0,4.4872,52.07
+828,B0100524,EcoHome Noise Cancelling Headphones Series-6,Electronics,73.2,120.0,39.0,3.9,104.0,4.0132,52.06
+829,B0100019,Zenith Bluetooth Speaker Series-5,Electronics,280.67,364.5,23.0,4.0,778.0,4.015,52.0
+830,B0100038,PrimeGear Noise Cancelling Headphones Series-5,Electronics,1093.77,1793.06,39.0,3.7,2584.0,3.7128,51.95
+831,B0100481,NovaTech Puzzle 1000 Pieces Series-1,Toys&Games,607.8,1030.17,41.0,3.9,342.0,3.9479,51.94
+832,B0100413,EcoHome Wireless Earbuds Series-4,Electronics,64.8,120.0,46.0,4.0,21.0,4.1381,51.93
+833,B0100627,Lumina Essential Oil Diffuser Series-7,Health&PersonalCare,263.02,559.61,53.0,4.1,18.0,4.1629,51.91
+834,B0100598,Velo Monitor Riser Series-4,OfficeProducts,73.2,120.0,39.0,4.4,22.0,4.2312,51.89
+835,B0100673,ProCraft Non-Stick Pan Series-4,Home&Kitchen,702.41,949.2,26.0,3.9,1716.0,3.9111,51.85
+836,B0100653,EcoHome Power Bank 20000mAh Series-2,Electronics,2166.31,5554.63,61.0,4.0,30.0,4.1258,51.85
+837,B0100656,Lumina Non-Stick Pan Series-3,Home&Kitchen,941.01,1809.63,48.0,3.7,893.0,3.7353,51.85
+838,B0101054,NovaTech 4K HDMI Cable Series-7,Electronics,1484.66,3227.52,54.0,3.7,576.0,3.7526,51.85
+839,B0100947,Lumina Non-Stick Pan Series-2,Home&Kitchen,2373.13,3766.87,37.0,4.3,115.0,4.2538,51.83
+840,B0100536,Lumina SSD 1TB External Series-8,Computers&Accessories,884.97,2212.43,60.0,4.6,10.0,4.2309,51.82
+841,B0100408,ProCraft Guitar Strings Pack Series-7,MusicalInstruments,3070.04,4796.93,36.0,4.5,76.0,4.3449,51.8
+842,B0100494,Apex Laptop Stand Series-7,Computers&Accessories,51.6,120.0,57.0,3.9,5.0,4.1605,51.77
+843,B0100561,Lumina Electric Kettle Series-5,Home&Kitchen,66.0,120.0,45.0,3.6,496.0,3.6725,51.76
+844,B0100190,ProCraft Paper Shredder Series-5,OfficeProducts,201.3,372.78,46.0,3.8,138.0,3.9287,51.76
+845,B0100806,ProCraft Stainless Water Bottle Series-1,Home&Kitchen,1328.85,2076.33,36.0,4.5,58.0,4.3233,51.75
+846,B0100940,ProCraft Bluetooth Speaker Series-1,Electronics,916.2,1454.29,37.0,4.0,309.0,4.0334,51.74
+847,B0100723,Lumina Guitar Strings Pack Series-7,MusicalInstruments,2324.15,2766.85,16.0,4.1,1948.0,4.1028,51.74
+848,B0100279,NovaTech Wireless Earbuds Series-1,Electronics,2257.86,4515.71,50.0,3.7,1116.0,3.7286,51.73
+849,B0100520,PrimeGear Stainless Water Bottle Series-6,Home&Kitchen,357.08,605.22,41.0,4.2,49.0,4.1875,51.73
+850,B0100575,Lumina USB-C Fast Charger Series-6,Electronics,2003.35,2861.93,30.0,3.9,1853.0,3.9103,51.71
+851,B0100579,Zenith Webcam 1080p Series-5,Computers&Accessories,1040.66,1892.1,45.0,4.2,56.0,4.1882,51.71
+852,B0100531,EcoHome Noise Cancelling Headphones Series-8,Electronics,3215.61,5954.84,46.0,4.0,231.0,4.0421,51.7
+853,B0100321,EcoHome Massage Gun Mini Series-7,Health&PersonalCare,613.58,1157.7,47.0,4.3,30.0,4.2149,51.69
+854,B0101215,EcoHome USB-C Fast Charger Series-5,Electronics,561.98,878.09,36.0,4.2,91.0,4.1908,51.67
+855,B0100310,EcoHome USB-C Fast Charger Series-2,Electronics,2535.47,4024.56,37.0,4.0,514.0,4.0217,51.64
+856,B0100615,ProCraft Magnetic Building Tiles Series-3,Toys&Games,311.41,457.95,32.0,3.8,1140.0,3.8222,51.64
+857,B0101104,Velo LED Strip Lights Series-4,HomeImprovement,1292.01,2392.61,46.0,4.0,126.0,4.0645,51.63
+858,B0100887,Velo Massage Gun Mini Series-4,Health&PersonalCare,105.71,271.05,61.0,3.7,5.0,4.1474,51.62
+859,B0100958,EcoHome LED Desk Lamp Series-1,Home&Kitchen,601.0,939.06,36.0,4.2,91.0,4.1908,51.59
+860,B0100480,PrimeGear LED Desk Lamp Series-7,Home&Kitchen,338.36,966.73,65.0,3.5,8.0,4.1101,51.56
+861,B0100968,PrimeGear Laptop Stand Series-2,Computers&Accessories,1382.93,3143.03,56.0,4.1,27.0,4.1572,51.54
+862,B0101123,Zenith Laptop Stand Series-8,Computers&Accessories,1653.12,2583.0,36.0,4.3,97.0,4.2488,51.54
+863,B0101348,PrimeGear LED Desk Lamp Series-4,Home&Kitchen,1852.15,3086.91,40.0,4.0,300.0,4.0342,51.54
+864,B0100992,Zenith USB-C Fast Charger Series-6,Electronics,2820.73,4624.14,39.0,3.7,3433.0,3.7097,51.53
+865,B0100637,Velo RC Stunt Car Series-1,Toys&Games,378.33,450.39,16.0,4.7,76.0,4.4483,51.52
+866,B0100886,Velo Mechanical Keyboard Series-5,Computers&Accessories,1620.89,3859.25,58.0,4.7,12.0,4.2542,51.49
+867,B0101195,Apex Air Fryer 4L Series-8,Home&Kitchen,1067.35,3680.52,71.0,4.0,5.0,4.1671,51.49
+868,B0100515,Zenith Smart Watch Series-6,Electronics,7513.38,9391.73,20.0,4.4,369.0,4.3643,51.46
+869,B0101010,PrimeGear Whiteboard Markers Series-4,OfficeProducts,241.16,430.64,44.0,4.2,28.0,4.1849,51.46
+870,B0101057,Zenith Coffee Grinder Series-6,Home&Kitchen,773.29,1487.1,48.0,4.4,24.0,4.2348,51.45
+871,B0100477,Apex Gaming Mousepad Series-7,Computers&Accessories,1837.86,2784.64,34.0,4.3,113.0,4.2533,51.43
+872,B0100478,Velo Smart Watch Series-4,Electronics,1058.26,1469.81,28.0,4.2,217.0,4.1948,51.39
+873,B0100463,Velo SSD 1TB External Series-1,Computers&Accessories,219.66,385.37,43.0,3.9,80.0,4.0311,51.36
+874,B0100410,Velo Wooden Chess Set Series-5,Toys&Games,146.03,243.39,40.0,3.8,215.0,3.8941,51.35
+875,B0100557,Lumina Sticky Notes Bundle Series-3,OfficeProducts,482.32,861.29,44.0,4.0,70.0,4.0901,51.32
+876,B0100719,Apex 4K HDMI Cable Series-8,Electronics,4584.84,6843.04,33.0,3.9,1768.0,3.9108,51.32
+877,B0101127,Lumina USB Hub 7-Port Series-2,Computers&Accessories,72.0,120.0,40.0,3.8,99.0,3.9582,51.3
+878,B0100416,NovaTech Sticky Notes Bundle Series-1,OfficeProducts,791.12,909.33,13.0,4.0,2439.0,4.0051,51.29
+879,B0100708,ProCraft Card Game Family Series-4,Toys&Games,47.21,393.39,88.0,2.4,61.0,3.3568,51.28
+880,B0101110,Velo Magnetic Building Tiles Series-1,Toys&Games,224.53,311.85,28.0,4.0,291.0,4.0351,51.28
+881,B0100489,NovaTech Motion Sensor Light Series-2,HomeImprovement,311.97,663.77,53.0,3.6,342.0,3.6995,51.28
+882,B0100920,NovaTech Bluetooth Speaker Series-7,Electronics,64.8,120.0,46.0,4.5,9.0,4.215,51.27
+883,B0100780,Zenith Essential Oil Diffuser Series-5,Health&PersonalCare,222.14,341.75,35.0,3.9,250.0,3.9617,51.25
+884,B0100839,PrimeGear LED Desk Lamp Series-3,Home&Kitchen,665.94,1513.5,56.0,3.7,88.0,3.9138,51.25
+885,B0100458,NovaTech Air Fryer 4L Series-5,Home&Kitchen,993.72,1380.16,28.0,3.8,2526.0,3.8104,51.22
+886,B0100475,Velo USB Hub 7-Port Series-6,Computers&Accessories,323.88,409.97,21.0,4.2,215.0,4.1948,51.2
+887,B0100264,Zenith Smart Watch Series-6,Electronics,1140.93,1870.37,39.0,4.1,119.0,4.1295,51.18
+888,B0101056,Velo Wireless Mouse Series-4,Computers&Accessories,115.2,120.0,4.0,4.1,1092.0,4.1048,51.18
+889,B0100922,Lumina Digital Thermometer Series-8,Health&PersonalCare,141.11,231.33,39.0,3.8,217.0,3.8934,51.18
+890,B0101196,ProCraft Wooden Chess Set Series-2,Toys&Games,676.82,1025.48,34.0,4.5,45.0,4.3035,51.17
+891,B0100446,NovaTech Vacuum Flask Series-2,Home&Kitchen,139.34,278.67,50.0,3.8,20.0,4.0956,51.15
+892,B0101367,PrimeGear Mechanical Keyboard Series-1,Computers&Accessories,2286.93,4235.05,46.0,4.2,58.0,4.1884,51.13
+893,B0100761,Apex Smart Watch Series-6,Electronics,1089.03,1432.93,24.0,4.5,92.0,4.3601,51.1
+894,B0101143,Zenith Guitar Strings Pack Series-4,MusicalInstruments,4318.51,6543.2,34.0,4.4,101.0,4.3087,51.09
+895,B0100512,ProCraft Gaming Mousepad Series-7,Computers&Accessories,1678.09,3496.02,52.0,4.0,50.0,4.105,51.08
+896,B0101102,NovaTech Magnetic Building Tiles Series-3,Toys&Games,88.8,120.0,26.0,3.9,379.0,3.944,51.06
+897,B0101067,EcoHome Coffee Grinder Series-8,Home&Kitchen,654.88,1309.77,50.0,4.2,22.0,4.1839,51.05
+898,B0101006,Lumina Monitor Riser Series-1,OfficeProducts,311.25,451.09,31.0,4.2,83.0,4.1903,51.04
+899,B0100919,Zenith Ukulele 21-inch Series-8,MusicalInstruments,2503.08,2910.56,14.0,4.3,533.0,4.2858,51.04
+900,B0100431,Apex Puzzle 1000 Pieces Series-8,Toys&Games,377.82,517.56,27.0,4.3,89.0,4.2463,51.03
+901,B0100736,Lumina Cordless Screwdriver Series-2,HomeImprovement,512.95,1068.64,52.0,3.8,47.0,4.028,51.03
+902,B0101087,Lumina Noise Cancelling Headphones Series-4,Electronics,3081.8,6289.38,51.0,3.9,159.0,3.9861,51.03
+903,B0101146,ProCraft SSD 1TB External Series-4,Computers&Accessories,2116.49,3206.81,34.0,4.1,252.0,4.1173,51.02
+904,B0100462,PrimeGear Non-Stick Pan Series-8,Home&Kitchen,778.03,1144.16,32.0,4.0,332.0,4.0315,51.0
+905,B0100812,Zenith Non-Stick Pan Series-1,Home&Kitchen,750.72,1597.27,53.0,3.7,195.0,3.8278,51.0
+906,B0100221,EcoHome Wireless Earbuds Series-6,Electronics,4413.16,7608.9,42.0,3.9,585.0,3.9302,50.94
+907,B0101241,Velo USB Hub 7-Port Series-1,Computers&Accessories,1438.86,2358.78,39.0,3.8,889.0,3.828,50.93
+908,B0100470,Zenith Coffee Grinder Series-6,Home&Kitchen,644.07,894.54,28.0,4.0,439.0,4.0249,50.92
+909,B0100199,Apex Digital Thermometer Series-1,Health&PersonalCare,800.18,1403.83,43.0,4.5,25.0,4.2625,50.88
+910,B0100193,PrimeGear Power Bank 20000mAh Series-1,Electronics,881.84,1145.25,23.0,4.8,50.0,4.4356,50.88
+911,B0100964,ProCraft Noise Cancelling Headphones Series-3,Electronics,60.0,120.0,50.0,3.5,93.0,3.7939,50.87
+912,B0101294,Apex 4K HDMI Cable Series-1,Electronics,74.4,120.0,38.0,4.0,33.0,4.1221,50.86
+913,B0100125,PrimeGear Non-Stick Pan Series-4,Home&Kitchen,996.2,1486.87,33.0,4.3,78.0,4.2423,50.85
+914,B0100172,PrimeGear Sticky Notes Bundle Series-5,OfficeProducts,94.8,120.0,21.0,3.8,1269.0,3.8201,50.85
+915,B0100286,PrimeGear 4K HDMI Cable Series-8,Electronics,1572.16,2068.63,24.0,4.1,522.0,4.1094,50.84
+916,B0101321,NovaTech USB Hub 7-Port Series-1,Computers&Accessories,801.43,1908.17,58.0,3.6,197.0,3.7534,50.84
+917,B0101201,Velo Electric Kettle Series-6,Home&Kitchen,1025.96,1628.5,37.0,3.9,407.0,3.9414,50.81
+918,B0100002,Zenith Guitar Strings Pack Series-1,MusicalInstruments,2380.81,3013.68,21.0,4.5,129.0,4.386,50.8
+919,B0100078,Lumina Noise Cancelling Headphones Series-2,Electronics,220.84,394.36,44.0,3.7,272.0,3.7991,50.79
+920,B0100546,Apex Wall Shelf Brackets Series-1,HomeImprovement,643.36,1312.97,51.0,3.8,61.0,4.0038,50.79
+921,B0100567,Apex Non-Stick Pan Series-8,Home&Kitchen,186.01,442.89,58.0,4.1,5.0,4.1737,50.77
+922,B0100802,Lumina Stainless Water Bottle Series-6,Home&Kitchen,357.68,503.77,29.0,3.7,2215.0,3.7149,50.74
+923,B0101396,Velo Wooden Chess Set Series-6,Toys&Games,189.82,316.37,40.0,4.0,44.0,4.1104,50.74
+924,B0101216,EcoHome A4 Notebook Pack Series-5,OfficeProducts,171.7,264.16,35.0,3.9,145.0,3.9917,50.72
+925,B0100382,PrimeGear A4 Notebook Pack Series-4,OfficeProducts,863.08,1039.86,17.0,4.1,709.0,4.1072,50.71
+926,B0101382,Velo Coffee Grinder Series-8,Home&Kitchen,352.11,607.09,42.0,4.2,29.0,4.185,50.69
+927,B0100026,PrimeGear Bluetooth Speaker Series-1,Electronics,1524.93,2276.02,33.0,4.0,371.0,4.0287,50.69
+928,B0100298,Apex STEM Robot Kit Series-8,Toys&Games,354.04,364.99,3.0,4.1,1650.0,4.1033,50.68
+929,B0100779,PrimeGear Electric Kettle Series-8,Home&Kitchen,986.83,2145.28,54.0,3.6,498.0,3.6722,50.68
+930,B0100998,Lumina Stainless Water Bottle Series-8,Home&Kitchen,1119.31,1599.01,30.0,3.9,845.0,3.9216,50.66
+931,B0100500,PrimeGear Power Bank 20000mAh Series-6,Electronics,3499.34,5554.5,37.0,3.8,1517.0,3.8169,50.61
+932,B0100307,Apex Noise Cancelling Headphones Series-2,Electronics,5522.3,6817.66,19.0,4.0,2673.0,4.0046,50.61
+933,B0100753,Apex Acoustic Guitar Capo Series-4,MusicalInstruments,3484.89,6113.84,43.0,3.8,812.0,3.8305,50.61
+934,B0100730,Velo Mechanical Keyboard Series-1,Computers&Accessories,913.53,2469.0,63.0,3.5,202.0,3.6766,50.59
+935,B0100851,ProCraft USB-C Fast Charger Series-2,Electronics,2306.5,6406.95,64.0,4.2,9.0,4.1813,50.59
+936,B0100628,PrimeGear Laptop Stand Series-3,Computers&Accessories,1013.88,1513.25,33.0,4.5,46.0,4.3051,50.58
+937,B0100223,Apex Guitar Strings Pack Series-8,MusicalInstruments,5619.62,6314.18,11.0,4.6,210.0,4.4936,50.58
+938,B0101369,Velo Keyboard Sustain Pedal Series-4,MusicalInstruments,120.0,120.0,0.0,4.4,241.0,4.3497,50.57
+939,B0100518,Velo Paper Shredder Series-6,OfficeProducts,281.07,453.34,38.0,4.0,67.0,4.092,50.57
+940,B0100287,Velo Power Bank 20000mAh Series-5,Electronics,2259.45,2972.96,24.0,4.0,1048.0,4.0114,50.54
+941,B0100757,Zenith Heavy Duty Tape Series-3,HomeImprovement,449.44,713.39,37.0,3.8,442.0,3.8524,50.52
+942,B0100380,EcoHome Vacuum Flask Series-4,Home&Kitchen,1053.41,1423.53,26.0,4.8,42.0,4.4097,50.5
+943,B0101108,Zenith Laptop Stand Series-7,Computers&Accessories,893.6,2482.21,27.0,5.0,31.0,4.4284,50.49
+944,B0100927,NovaTech Non-Stick Pan Series-6,Home&Kitchen,443.3,836.42,47.0,3.9,38.0,4.0817,50.49
+945,B0100092,Lumina Card Game Family Series-6,Toys&Games,335.18,761.77,56.0,4.0,8.0,4.1608,50.46
+946,B0100188,NovaTech SSD 1TB External Series-1,Computers&Accessories,652.19,785.77,17.0,4.1,553.0,4.109,50.46
+947,B0100340,Velo Heavy Duty Tape Series-4,HomeImprovement,1062.72,2214.0,52.0,4.5,13.0,4.2286,50.46
+948,B0101282,Velo A4 Notebook Pack Series-8,OfficeProducts,723.17,1185.52,28.0,4.9,31.0,4.3981,50.45
+949,B0100460,NovaTech Wireless Earbuds Series-4,Electronics,806.24,1612.47,50.0,3.8,69.0,3.9922,50.44
+950,B0100385,PrimeGear Bluetooth Speaker Series-1,Electronics,69.6,120.0,26.0,4.9,19.0,4.3311,50.44
+951,B0100824,PrimeGear Air Fryer 4L Series-6,Home&Kitchen,869.04,1738.09,50.0,4.2,19.0,4.1834,50.39
+952,B0100101,Velo Smart Watch Series-2,Electronics,2499.7,4463.75,44.0,4.6,26.0,4.2918,50.38
+953,B0100253,ProCraft Laptop Stand Series-8,Computers&Accessories,62.4,120.0,48.0,3.5,123.0,3.7485,50.34
+954,B0100167,Zenith Studio Condenser Mic Series-5,MusicalInstruments,5370.97,6471.05,17.0,4.2,774.0,4.1982,50.33
+955,B0100040,Apex Monitor Riser Series-6,OfficeProducts,728.59,888.53,18.0,4.3,177.0,4.2653,50.31
+956,B0100375,EcoHome Wireless Mouse Series-1,Computers&Accessories,62.4,120.0,48.0,3.8,8.0,4.1405,50.3
+957,B0100479,ProCraft Wireless Mouse Series-6,Computers&Accessories,682.96,1393.8,51.0,4.0,20.0,4.1396,50.29
+958,B0101002,ProCraft Digital Multimeter Series-7,HomeImprovement,69.6,120.0,42.0,3.8,21.0,4.0924,50.27
+959,B0101413,Lumina Beard Trimmer Series-2,Health&PersonalCare,392.21,653.68,40.0,4.1,38.0,4.1514,50.24
+960,B0101175,NovaTech Electric Kettle Series-4,Home&Kitchen,388.12,554.45,30.0,3.9,372.0,3.9447,50.24
+961,B0101097,NovaTech Power Bank 20000mAh Series-3,Electronics,2624.97,3697.14,29.0,4.8,43.0,4.4132,50.23
+962,B0100072,Apex Wooden Chess Set Series-1,Toys&Games,109.2,120.0,9.0,4.0,840.0,4.0139,50.23
+963,B0101189,Zenith Bluetooth Speaker Series-6,Electronics,3130.68,4537.22,31.0,4.3,114.0,4.2535,50.22
+964,B0100278,Lumina Power Bank 20000mAh Series-5,Electronics,69.6,120.0,42.0,3.8,20.0,4.0956,50.21
+965,B0100817,PrimeGear Magnetic Building Tiles Series-6,Toys&Games,395.3,581.33,32.0,4.0,143.0,4.0594,50.19
+966,B0101261,PrimeGear Coffee Grinder Series-4,Home&Kitchen,643.7,932.9,31.0,4.4,48.0,4.2681,50.18
+967,B0101200,Lumina Keyboard Sustain Pedal Series-5,MusicalInstruments,2751.3,3821.25,28.0,4.0,664.0,4.0173,50.17
+968,B0100295,PrimeGear LED Desk Lamp Series-6,Home&Kitchen,81.6,120.0,32.0,3.8,195.0,3.9011,50.17
+969,B0101096,ProCraft Bluetooth Speaker Series-2,Electronics,4022.59,6704.31,40.0,3.8,966.0,3.8259,50.16
+970,B0100255,EcoHome Bluetooth Speaker Series-4,Electronics,2049.54,3202.41,36.0,3.9,486.0,3.9356,50.16
+971,B0100383,Lumina Bluetooth Speaker Series-8,Electronics,1065.13,1902.02,44.0,4.3,27.0,4.2123,50.15
+972,B0100091,NovaTech Power Bank 20000mAh Series-8,Electronics,73.2,120.0,39.0,3.8,35.0,4.0538,50.15
+973,B0100128,NovaTech LED Desk Lamp Series-4,Home&Kitchen,641.3,1257.45,49.0,4.0,22.0,4.1366,50.11
+974,B0100555,Zenith 4K HDMI Cable Series-1,Electronics,1862.42,2387.72,22.0,4.2,275.0,4.1957,50.06
+975,B0101381,ProCraft Smart Plug WiFi Series-5,HomeImprovement,957.05,1993.86,52.0,3.7,91.0,3.9099,50.02
+976,B0100358,Lumina Noise Cancelling Headphones Series-5,Electronics,1411.49,2714.4,48.0,3.9,61.0,4.05,50.01
+977,B0100583,ProCraft Motion Sensor Light Series-6,HomeImprovement,614.56,1024.26,40.0,4.4,24.0,4.2348,50.0
+978,B0101063,Velo SSD 1TB External Series-4,Computers&Accessories,1672.94,3217.2,48.0,4.0,43.0,4.1114,49.98
+979,B0101014,Apex Wooden Chess Set Series-4,Toys&Games,247.14,418.88,41.0,3.7,256.0,3.804,49.96
+980,B0100148,Zenith 4K HDMI Cable Series-7,Electronics,2113.45,3522.41,40.0,4.1,80.0,4.1371,49.89
+981,B0100574,Lumina Coffee Grinder Series-8,Home&Kitchen,88.8,120.0,26.0,4.0,96.0,4.0761,49.89
+982,B0100745,Apex STEM Robot Kit Series-6,Toys&Games,61.2,120.0,49.0,3.9,5.0,4.1605,49.88
+983,B0100880,Zenith Coffee Grinder Series-7,Home&Kitchen,981.71,1722.29,43.0,4.1,38.0,4.1514,49.86
+984,B0100112,Apex Air Fryer 4L Series-5,Home&Kitchen,805.98,1202.95,33.0,4.0,160.0,4.055,49.81
+985,B0100989,ProCraft USB-C Fast Charger Series-3,Electronics,736.09,1132.44,35.0,4.1,73.0,4.1389,49.81
+986,B0100833,Velo Paper Shredder Series-6,OfficeProducts,668.04,867.58,23.0,4.4,73.0,4.291,49.78
+987,B0100582,Zenith STEM Robot Kit Series-7,Toys&Games,78.42,135.2,42.0,3.6,81.0,3.8704,49.76
+988,B0100175,Velo Whiteboard Markers Series-5,OfficeProducts,128.95,176.65,27.0,4.5,27.0,4.2674,49.76
+989,B0101273,Lumina Audio Interface Series-1,MusicalInstruments,1480.42,2056.14,28.0,4.3,88.0,4.2459,49.68
+990,B0100965,EcoHome Non-Stick Pan Series-2,Home&Kitchen,66.0,120.0,45.0,3.5,192.0,3.6833,49.67
+991,B0100960,Velo Noise Cancelling Headphones Series-8,Electronics,1255.03,2852.33,56.0,3.6,62.0,3.909,49.64
+992,B0100495,Lumina Vacuum Flask Series-3,Home&Kitchen,1150.4,1386.03,17.0,3.7,7487.0,3.7045,49.63
+993,B0101203,Zenith Power Bank 20000mAh Series-4,Electronics,1096.83,1687.43,35.0,4.2,58.0,4.1884,49.61
+994,B0100230,EcoHome Laptop Stand Series-3,Computers&Accessories,1344.36,3360.89,60.0,3.5,249.0,3.6506,49.61
+995,B0100173,Lumina Webcam 1080p Series-6,Computers&Accessories,1803.2,2539.72,29.0,4.3,86.0,4.2452,49.61
+996,B0100503,Apex SSD 1TB External Series-2,Computers&Accessories,2014.66,2722.51,26.0,4.2,165.0,4.1937,49.58
+997,B0100733,Apex Smart Watch Series-4,Electronics,1430.81,2235.64,36.0,4.2,58.0,4.1884,49.53
+998,B0100497,Zenith Whiteboard Markers Series-1,OfficeProducts,215.36,336.5,36.0,3.7,373.0,3.7766,49.51
+999,B0101390,EcoHome Motion Sensor Light Series-2,HomeImprovement,918.87,1531.45,40.0,4.1,42.0,4.1496,49.5
+1000,B0101235,PrimeGear Webcam 1080p Series-2,Computers&Accessories,1468.96,2489.76,41.0,4.1,48.0,4.1471,49.46
+1001,B0101120,Lumina Heavy Duty Tape Series-5,HomeImprovement,1034.78,1815.4,43.0,3.8,157.0,3.918,49.44
+1002,B0101136,Apex Laptop Stand Series-7,Computers&Accessories,1753.64,3578.86,51.0,3.8,46.0,4.0299,49.43
+1003,B0100622,Apex USB-C Fast Charger Series-8,Electronics,271.71,348.34,22.0,4.2,88.0,4.1906,49.42
+1004,B0100090,Lumina Wireless Earbuds Series-3,Electronics,496.6,902.9,45.0,4.2,15.0,4.1826,49.4
+1005,B0100389,Zenith Desk Organizer Series-3,OfficeProducts,538.09,827.83,35.0,3.9,138.0,3.9947,49.38
+1006,B0101372,Velo Noise Cancelling Headphones Series-3,Electronics,438.52,685.19,36.0,4.0,56.0,4.1,49.36
+1007,B0100597,EcoHome Electric Kettle Series-1,Home&Kitchen,858.79,1244.63,31.0,4.4,41.0,4.2598,49.35
+1008,B0100862,EcoHome Mechanical Keyboard Series-3,Computers&Accessories,1797.45,2428.98,26.0,4.2,143.0,4.193,49.35
+1009,B0100306,Lumina Smart Watch Series-1,Electronics,899.74,1764.19,49.0,3.8,30.0,4.0664,49.33
+1010,B0100352,Lumina Bluetooth Speaker Series-8,Electronics,596.83,1126.1,47.0,3.7,64.0,3.9519,49.31
+1011,B0100559,ProCraft Digital Metronome Series-7,MusicalInstruments,2135.73,5085.06,58.0,4.8,6.0,4.2273,49.28
+1012,B0101190,EcoHome Gaming Mousepad Series-6,Computers&Accessories,97.2,120.0,19.0,3.9,339.0,3.9483,49.28
+1013,B0100391,PrimeGear Puzzle 1000 Pieces Series-5,Toys&Games,731.0,1142.18,36.0,3.9,141.0,3.9934,49.28
+1014,B0100367,Zenith Gaming Mousepad Series-5,Computers&Accessories,93.6,120.0,22.0,3.9,223.0,3.9674,49.26
+1015,B0101031,Lumina Motion Sensor Light Series-5,HomeImprovement,455.12,948.16,52.0,3.6,14.0,4.0835,49.26
+1016,B0100236,Velo Motion Sensor Light Series-8,HomeImprovement,269.04,538.09,50.0,3.5,81.0,3.8171,49.25
+1017,B0100660,Velo 4K HDMI Cable Series-3,Electronics,362.44,503.39,28.0,3.9,253.0,3.9611,49.24
+1018,B0100528,PrimeGear Bluetooth Speaker Series-7,Electronics,1832.65,4469.88,59.0,4.2,7.0,4.1808,49.24
+1019,B0101148,EcoHome Smart Plug WiFi Series-2,HomeImprovement,367.47,612.45,40.0,3.7,242.0,3.8086,49.24
+1020,B0100095,EcoHome USB Hub 7-Port Series-6,Computers&Accessories,62.4,120.0,48.0,3.5,5.0,4.1342,49.23
+1021,B0100412,Zenith Wooden Chess Set Series-1,Toys&Games,667.77,1131.81,41.0,3.9,54.0,4.0584,49.21
+1022,B0101079,Zenith 4K HDMI Cable Series-1,Electronics,522.53,779.89,33.0,3.9,160.0,3.9857,49.19
+1023,B0100966,ProCraft 4K HDMI Cable Series-8,Electronics,92.87,157.4,41.0,4.3,8.0,4.1912,49.17
+1024,B0101326,NovaTech Bluetooth Speaker Series-3,Electronics,1715.33,3989.13,57.0,4.4,7.0,4.1987,49.17
+1025,B0101257,Apex Power Bank 20000mAh Series-7,Electronics,703.4,1529.13,54.0,3.7,11.0,4.1147,49.16
+1026,B0100075,Apex Digital Multimeter Series-3,HomeImprovement,1122.33,2158.32,48.0,3.7,125.0,3.8735,49.16
+1027,B0100551,Zenith Digital Metronome Series-7,MusicalInstruments,3931.77,5868.31,33.0,4.6,40.0,4.3306,49.15
+1028,B0100450,NovaTech A4 Notebook Pack Series-2,OfficeProducts,1369.96,1457.4,6.0,4.4,241.0,4.3497,49.13
+1029,B0100436,Apex Mechanical Keyboard Series-3,Computers&Accessories,87.6,120.0,27.0,4.2,30.0,4.1852,49.13
+1030,B0101285,EcoHome Wireless Earbuds Series-7,Electronics,3156.1,4323.42,27.0,4.3,105.0,4.2511,49.13
+1031,B0100082,Velo Magnetic Building Tiles Series-4,Toys&Games,395.06,647.64,39.0,4.0,31.0,4.1245,49.12
+1032,B0101245,ProCraft Studio Condenser Mic Series-8,MusicalInstruments,2416.7,3661.66,34.0,4.2,74.0,4.1897,49.11
+1033,B0100439,Apex Audio Interface Series-5,MusicalInstruments,100.8,120.0,16.0,4.5,40.0,4.2946,49.04
+1034,B0100876,ProCraft Smart Watch Series-1,Electronics,2058.44,2541.29,19.0,3.8,3217.0,3.8082,49.03
+1035,B0100578,Apex Electric Kettle Series-4,Home&Kitchen,63.6,120.0,47.0,3.4,169.0,3.6304,48.99
+1036,B0101232,Velo Vacuum Flask Series-3,Home&Kitchen,1379.0,2337.28,41.0,4.0,51.0,4.1041,48.99
+1037,B0100538,Velo Hair Dryer Ionic Series-5,Health&PersonalCare,565.13,1086.79,48.0,3.6,153.0,3.7835,48.98
+1038,B0100658,NovaTech Audio Interface Series-7,MusicalInstruments,4585.2,6947.27,34.0,4.3,68.0,4.2381,48.97
+1039,B0101194,NovaTech Smart Watch Series-5,Electronics,1993.6,3497.55,43.0,4.1,36.0,4.1524,48.96
+1040,B0100667,Lumina Mechanical Keyboard Series-6,Computers&Accessories,79.2,120.0,34.0,3.6,383.0,3.6905,48.89
+1041,B0100678,Lumina LED Strip Lights Series-7,HomeImprovement,458.29,1091.17,58.0,3.1,6.0,4.0948,48.89
+1042,B0100157,ProCraft Massage Gun Mini Series-1,Health&PersonalCare,983.0,1404.29,30.0,3.8,658.0,3.8369,48.86
+1043,B0100560,EcoHome Gaming Mousepad Series-3,Computers&Accessories,1033.63,2109.44,51.0,3.6,116.0,3.8198,48.86
+1044,B0100762,Velo Cordless Screwdriver Series-7,HomeImprovement,285.63,476.05,40.0,3.9,24.0,4.1084,48.85
+1045,B0101130,NovaTech Laptop Stand Series-6,Computers&Accessories,666.69,913.27,27.0,3.9,339.0,3.9483,48.84
+1046,B0101151,EcoHome Whiteboard Markers Series-7,OfficeProducts,545.97,909.95,40.0,4.1,23.0,4.1596,48.84
+1047,B0100496,PrimeGear 4K HDMI Cable Series-5,Electronics,1911.73,2655.18,28.0,4.3,72.0,4.2399,48.83
+1048,B0100772,PrimeGear Guitar Strings Pack Series-2,MusicalInstruments,4474.81,6047.04,26.0,5.0,33.0,4.4394,48.8
+1049,B0100608,NovaTech Electric Kettle Series-5,Home&Kitchen,569.31,948.85,40.0,4.3,17.0,4.2023,48.78
+1050,B0100493,PrimeGear 4K HDMI Cable Series-5,Electronics,2423.51,4178.47,42.0,3.9,101.0,4.0151,48.77
+1051,B0100344,Lumina Bluetooth Speaker Series-4,Electronics,4228.27,4860.08,13.0,4.5,141.0,4.3925,48.77
+1052,B0101084,Lumina Smart Watch Series-6,Electronics,73.2,120.0,39.0,3.9,10.0,4.1445,48.75
+1053,B0100612,Apex LED Strip Lights Series-8,HomeImprovement,781.44,1100.62,29.0,3.9,278.0,3.9567,48.75
+1054,B0101350,EcoHome Webcam 1080p Series-6,Computers&Accessories,796.52,1048.05,24.0,3.8,1059.0,3.8238,48.75
+1055,B0101210,ProCraft Bluetooth Speaker Series-3,Electronics,6149.6,6757.8,9.0,4.6,147.0,4.4629,48.72
+1056,B0101220,Lumina Webcam 1080p Series-6,Computers&Accessories,3098.07,3971.88,22.0,4.1,341.0,4.1136,48.7
+1057,B0100381,Lumina LED Desk Lamp Series-1,Home&Kitchen,520.41,897.26,42.0,4.0,20.0,4.1396,48.68
+1058,B0101094,EcoHome Non-Stick Pan Series-7,Home&Kitchen,1408.51,2560.92,45.0,4.0,26.0,4.1309,48.67
+1059,B0100374,PrimeGear Noise Cancelling Headphones Series-7,Electronics,2420.3,4840.6,50.0,3.7,110.0,3.8879,48.65
+1060,B0101144,Velo Monitor Riser Series-5,OfficeProducts,610.57,693.83,12.0,4.7,54.0,4.404,48.63
+1061,B0100105,Zenith Plush Teddy Series-7,Toys&Games,616.25,725.0,15.0,4.2,169.0,4.1938,48.62
+1062,B0100808,NovaTech Keyboard Sustain Pedal Series-2,MusicalInstruments,2617.83,4592.69,43.0,4.3,24.0,4.2095,48.62
+1063,B0100644,Apex Ergonomic Pen Set Series-1,OfficeProducts,398.54,538.57,26.0,4.1,74.0,4.1386,48.61
+1064,B0100461,Apex Air Fryer 4L Series-3,Home&Kitchen,86.4,120.0,28.0,3.8,104.0,3.9537,48.59
+1065,B0100749,ProCraft Webcam 1080p Series-1,Computers&Accessories,981.04,1325.73,26.0,4.1,119.0,4.1295,48.58
+1066,B0100686,Zenith Power Bank 20000mAh Series-8,Electronics,2907.53,3825.7,24.0,3.9,960.0,3.9192,48.58
+1067,B0101286,EcoHome Beard Trimmer Series-5,Health&PersonalCare,82.8,120.0,31.0,3.9,29.0,4.098,48.57
+1068,B0100414,PrimeGear Non-Stick Pan Series-7,Home&Kitchen,959.42,1776.7,46.0,3.7,63.0,3.9537,48.56
+1069,B0101005,Apex Webcam 1080p Series-5,Computers&Accessories,105.6,120.0,12.0,3.9,536.0,3.9326,48.54
+1070,B0100046,Lumina Stainless Water Bottle Series-5,Home&Kitchen,587.72,1175.43,50.0,3.5,54.0,3.8856,48.52
+1071,B0100155,NovaTech Bluetooth Speaker Series-7,Electronics,1710.66,2479.22,31.0,3.9,314.0,3.9514,48.51
+1072,B0100702,PrimeGear USB Hub 7-Port Series-6,Computers&Accessories,974.22,2214.14,56.0,4.1,5.0,4.1737,48.5
+1073,B0100033,ProCraft Power Bank 20000mAh Series-2,Electronics,3184.84,6124.7,48.0,3.8,69.0,3.9922,48.48
+1074,B0101088,Lumina Power Bank 20000mAh Series-5,Electronics,2186.28,5084.37,57.0,3.5,269.0,3.6418,48.47
+1075,B0100801,ProCraft Beard Trimmer Series-8,Health&PersonalCare,922.36,1647.08,44.0,4.0,20.0,4.1396,48.47
+1076,B0100342,ProCraft LED Strip Lights Series-4,HomeImprovement,319.15,523.19,39.0,4.2,14.0,4.1824,48.46
+1077,B0100594,EcoHome Mechanical Keyboard Series-2,Computers&Accessories,702.17,1493.98,53.0,4.3,5.0,4.1869,48.44
+1078,B0100739,NovaTech Noise Cancelling Headphones Series-8,Electronics,4090.2,5381.84,24.0,4.3,114.0,4.2535,48.43
+1079,B0100456,Lumina Vacuum Flask Series-4,Home&Kitchen,2180.01,2626.52,17.0,4.4,107.0,4.3118,48.42
+1080,B0100798,ProCraft Sticky Notes Bundle Series-1,OfficeProducts,296.93,436.66,32.0,3.6,954.0,3.6401,48.38
+1081,B0101155,ProCraft Audio Interface Series-2,MusicalInstruments,93.6,120.0,22.0,4.4,25.0,4.2365,48.38
+1082,B0101226,PrimeGear Mechanical Keyboard Series-2,Computers&Accessories,880.02,1157.92,24.0,3.8,934.0,3.8268,48.38
+1083,B0100897,EcoHome Gaming Mousepad Series-4,Computers&Accessories,3333.36,6410.3,48.0,3.8,65.0,3.9978,48.37
+1084,B0101314,ProCraft Wireless Mouse Series-7,Computers&Accessories,2211.76,2872.42,23.0,4.4,71.0,4.2894,48.36
+1085,B0101354,Lumina Mechanical Keyboard Series-3,Computers&Accessories,131.03,222.09,41.0,3.5,37.0,3.9463,48.35
+1086,B0100387,ProCraft Massage Gun Mini Series-8,Health&PersonalCare,528.15,926.58,43.0,3.5,806.0,3.555,48.32
+1087,B0100507,Apex USB-C Fast Charger Series-4,Electronics,3310.57,5093.18,35.0,3.9,261.0,3.9596,48.31
+1088,B0101244,Apex Vacuum Flask Series-4,Home&Kitchen,305.05,417.88,27.0,3.9,133.0,3.9971,48.26
+1089,B0100951,Zenith Electric Toothbrush Series-2,Health&PersonalCare,687.44,1010.94,32.0,3.9,117.0,4.0053,48.24
+1090,B0100647,Zenith Noise Cancelling Headphones Series-4,Electronics,2683.17,3675.57,27.0,4.3,71.0,4.2394,48.2
+1091,B0100288,Zenith Noise Cancelling Headphones Series-8,Electronics,2332.15,2844.08,18.0,4.0,651.0,4.0176,48.19
+1092,B0100910,Lumina A4 Notebook Pack Series-3,OfficeProducts,1070.24,1103.34,3.0,4.6,108.0,4.433,48.19
+1093,B0101091,Velo USB Hub 7-Port Series-1,Computers&Accessories,1389.7,1903.7,27.0,4.1,106.0,4.1316,48.17
+1094,B0100132,EcoHome Webcam 1080p Series-2,Computers&Accessories,1595.4,2954.45,46.0,4.2,14.0,4.1824,48.16
+1095,B0100263,Lumina Wireless Earbuds Series-8,Electronics,1983.2,2754.45,28.0,3.9,396.0,3.9424,48.11
+1096,B0100916,EcoHome Ergonomic Pen Set Series-1,OfficeProducts,192.25,315.17,39.0,4.4,8.0,4.2013,48.1
+1097,B0100842,Lumina Cordless Screwdriver Series-5,HomeImprovement,1112.33,1794.08,38.0,3.8,130.0,3.9338,48.1
+1098,B0100384,Velo BP Monitor Series-1,Health&PersonalCare,535.5,923.27,42.0,3.6,252.0,3.7272,48.05
+1099,B0100320,ProCraft Wireless Earbuds Series-4,Electronics,1410.84,2661.96,47.0,3.9,17.0,4.125,48.03
+1100,B0101022,EcoHome Wireless Mouse Series-5,Computers&Accessories,559.42,860.65,35.0,4.3,19.0,4.2045,48.03
+1101,B0101163,Lumina Magnetic Building Tiles Series-1,Toys&Games,866.47,1155.29,25.0,4.0,159.0,4.0552,48.02
+1102,B0100008,Zenith Smart Plug WiFi Series-2,HomeImprovement,432.73,645.86,33.0,4.1,28.0,4.1566,48.02
+1103,B0101109,Velo USB Hub 7-Port Series-4,Computers&Accessories,269.87,518.98,48.0,3.9,5.0,4.1605,48.02
+1104,B0100948,EcoHome Mechanical Keyboard Series-1,Computers&Accessories,1960.24,3379.72,42.0,4.1,25.0,4.1583,48.01
+1105,B0100980,PrimeGear Wireless Earbuds Series-6,Electronics,3380.39,3841.35,12.0,4.6,87.0,4.4108,47.95
+1106,B0100896,NovaTech A4 Notebook Pack Series-7,OfficeProducts,1089.3,1266.63,14.0,4.4,88.0,4.3013,47.93
+1107,B0101234,PrimeGear Hair Dryer Ionic Series-3,Health&PersonalCare,218.8,336.61,35.0,3.6,367.0,3.6938,47.93
+1108,B0101330,Velo Wall Shelf Brackets Series-5,HomeImprovement,87.6,120.0,27.0,3.7,205.0,3.8232,47.91
+1109,B0100377,ProCraft Noise Cancelling Headphones Series-1,Electronics,2927.13,4646.24,37.0,3.9,137.0,3.9952,47.9
+1110,B0100926,Zenith Noise Cancelling Headphones Series-3,Electronics,1702.99,2332.86,27.0,4.1,104.0,4.132,47.9
+1111,B0100979,Apex Paper Shredder Series-3,OfficeProducts,245.34,430.42,43.0,3.8,9.0,4.1363,47.9
+1112,B0100333,Apex Webcam 1080p Series-2,Computers&Accessories,96.64,172.58,44.0,3.4,221.0,3.5894,47.88
+1113,B0100252,PrimeGear Massage Gun Mini Series-7,Health&PersonalCare,804.52,1183.12,32.0,3.9,101.0,4.0151,47.87
+1114,B0101206,Zenith Non-Stick Pan Series-4,Home&Kitchen,511.62,700.85,27.0,4.0,80.0,4.0841,47.86
+1115,B0100716,Apex USB-C Fast Charger Series-2,Electronics,89.23,1274.73,93.0,2.4,142.0,2.993,47.86
+1116,B0100978,Zenith Card Game Family Series-6,Toys&Games,415.7,755.81,45.0,3.5,302.0,3.6292,47.85
+1117,B0100766,Lumina A4 Notebook Pack Series-8,OfficeProducts,274.4,334.64,18.0,4.6,30.0,4.304,47.83
+1118,B0100664,Velo SSD 1TB External Series-4,Computers&Accessories,1053.04,1224.47,14.0,3.9,1069.0,3.9174,47.82
+1119,B0100334,NovaTech RC Stunt Car Series-3,Toys&Games,429.59,671.24,36.0,3.7,154.0,3.8511,47.82
+1120,B0100401,EcoHome Electric Kettle Series-2,Home&Kitchen,591.58,1056.39,44.0,3.7,18.0,4.082,47.81
+1121,B0100086,Lumina Laptop Stand Series-2,Computers&Accessories,1077.03,2071.22,48.0,4.4,7.0,4.1987,47.78
+1122,B0100786,EcoHome A4 Notebook Pack Series-5,OfficeProducts,428.85,703.03,21.0,4.9,21.0,4.3435,47.78
+1123,B0100711,EcoHome A4 Notebook Pack Series-4,OfficeProducts,518.96,763.17,32.0,4.2,25.0,4.1844,47.78
+1124,B0100144,EcoHome Noise Cancelling Headphones Series-8,Electronics,4111.23,6136.17,33.0,4.1,84.0,4.1361,47.75
+1125,B0100241,Apex Mechanical Keyboard Series-7,Computers&Accessories,1080.95,1743.46,38.0,3.9,43.0,4.0737,47.74
+1126,B0100954,PrimeGear Digital Multimeter Series-4,HomeImprovement,762.73,1230.21,22.0,4.7,28.0,4.3263,47.74
+1127,B0101052,EcoHome Coffee Grinder Series-4,Home&Kitchen,657.29,1095.48,40.0,4.5,10.0,4.2185,47.7
+1128,B0100168,EcoHome Acoustic Guitar Capo Series-3,MusicalInstruments,97.2,120.0,19.0,4.4,25.0,4.2365,47.7
+1129,B0100683,PrimeGear Digital Thermometer Series-3,Health&PersonalCare,447.57,639.38,30.0,4.2,27.0,4.1847,47.7
+1130,B0101221,Apex Power Bank 20000mAh Series-2,Electronics,1786.32,2835.43,37.0,3.8,175.0,3.9094,47.67
+1131,B0100969,PrimeGear Noise Cancelling Headphones Series-1,Electronics,2604.89,3946.81,34.0,3.8,378.0,3.8599,47.66
+1132,B0100118,EcoHome USB Hub 7-Port Series-6,Computers&Accessories,1466.74,2486.0,41.0,4.1,20.0,4.1616,47.66
+1133,B0101249,NovaTech Bluetooth Speaker Series-5,Electronics,3231.14,4970.98,35.0,4.1,56.0,4.1441,47.62
+1134,B0100552,Zenith STEM Robot Kit Series-5,Toys&Games,560.62,747.49,25.0,4.7,21.0,4.2978,47.61
+1135,B0100406,ProCraft Non-Stick Pan Series-8,Home&Kitchen,1849.49,3362.71,45.0,3.7,61.0,3.9576,47.6
+1136,B0100894,Lumina Electric Toothbrush Series-7,Health&PersonalCare,615.72,789.39,22.0,4.1,87.0,4.1355,47.6
+1137,B0101264,Zenith Beard Trimmer Series-1,Health&PersonalCare,465.42,567.59,18.0,4.0,196.0,4.0476,47.6
+1138,B0100014,EcoHome Vacuum Flask Series-4,Home&Kitchen,1003.49,1454.33,31.0,3.9,115.0,4.0065,47.58
+1139,B0100394,Velo Essential Oil Diffuser Series-7,Health&PersonalCare,168.24,180.9,7.0,4.0,363.0,4.0293,47.57
+1140,B0100623,PrimeGear Mechanical Keyboard Series-8,Computers&Accessories,697.63,1316.29,47.0,4.3,6.0,4.1883,47.56
+1141,B0101332,ProCraft Plush Teddy Series-4,Toys&Games,536.47,909.27,41.0,4.2,10.0,4.1815,47.55
+1142,B0100731,Zenith A4 Notebook Pack Series-8,OfficeProducts,761.74,952.17,20.0,4.1,117.0,4.1298,47.55
+1143,B0100441,Velo Laptop Stand Series-8,Computers&Accessories,1160.98,1547.97,25.0,3.9,293.0,3.9544,47.54
+1144,B0100651,Velo Heavy Duty Tape Series-4,HomeImprovement,705.03,903.88,22.0,4.0,153.0,4.0567,47.54
+1145,B0100203,Zenith LED Desk Lamp Series-2,Home&Kitchen,946.91,1297.14,27.0,3.7,972.0,3.7326,47.54
+1146,B0100751,EcoHome Electric Kettle Series-7,Home&Kitchen,1035.59,1593.21,35.0,3.9,57.0,4.0547,47.51
+1147,B0101019,Apex Noise Cancelling Headphones Series-3,Electronics,1978.59,5819.37,66.0,3.1,64.0,3.6674,47.5
+1148,B0100077,Velo Wireless Earbuds Series-3,Electronics,2118.62,2983.97,29.0,4.7,24.0,4.3105,47.48
+1149,B0101198,EcoHome Air Fryer 4L Series-2,Home&Kitchen,610.87,803.78,24.0,4.0,105.0,4.0722,47.48
+1150,B0100792,Velo Beard Trimmer Series-2,Health&PersonalCare,866.16,1019.01,15.0,4.0,359.0,4.0295,47.42
+1151,B0100028,Apex USB-C Fast Charger Series-7,Electronics,1857.93,3378.05,45.0,4.4,10.0,4.2062,47.41
+1152,B0100323,Apex Bluetooth Speaker Series-2,Electronics,4941.44,6417.46,23.0,4.2,133.0,4.1927,47.41
+1153,B0101301,Lumina Monitor Riser Series-2,OfficeProducts,74.4,120.0,38.0,3.4,514.0,3.4945,47.39
+1154,B0100232,Lumina 4K HDMI Cable Series-5,Electronics,2262.75,2381.84,5.0,4.4,174.0,4.3359,47.37
+1155,B0100473,EcoHome Desk Organizer Series-6,OfficeProducts,889.64,1034.47,14.0,4.3,91.0,4.2469,47.37
+1156,B0100933,Zenith Wireless Mouse Series-8,Computers&Accessories,1481.77,2179.07,32.0,4.9,15.0,4.3047,47.36
+1157,B0100805,Lumina Hair Dryer Ionic Series-8,Health&PersonalCare,877.02,1153.98,24.0,4.2,54.0,4.188,47.34
+1158,B0100052,NovaTech Noise Cancelling Headphones Series-4,Electronics,4979.25,6383.66,22.0,4.6,49.0,4.3508,47.34
+1159,B0101280,Lumina Wireless Mouse Series-2,Computers&Accessories,444.37,608.72,27.0,4.1,38.0,4.1514,47.34
+1160,B0100057,ProCraft Noise Cancelling Headphones Series-6,Electronics,2763.64,3213.54,14.0,4.2,216.0,4.1948,47.33
+1161,B0100060,ProCraft Cordless Screwdriver Series-4,HomeImprovement,837.23,1468.82,43.0,4.1,10.0,4.1692,47.29
+1162,B0100421,Velo Wireless Earbuds Series-5,Electronics,737.27,933.25,21.0,4.2,63.0,4.1888,47.28
+1163,B0101275,Velo Wireless Earbuds Series-2,Electronics,3070.98,4387.11,30.0,4.1,77.0,4.1378,47.26
+1164,B0100685,ProCraft Keyboard Sustain Pedal Series-3,MusicalInstruments,4257.55,5753.45,26.0,4.4,52.0,4.2724,47.26
+1165,B0100179,PrimeGear SSD 1TB External Series-6,Computers&Accessories,585.1,1026.49,43.0,4.3,7.0,4.1898,47.25
+1166,B0100233,EcoHome Coffee Grinder Series-2,Home&Kitchen,605.6,1164.61,48.0,3.3,28.0,3.9303,47.24
+1167,B0100135,Apex Bluetooth Speaker Series-1,Electronics,2639.66,3825.59,31.0,4.0,98.0,4.0752,47.22
+1168,B0100065,EcoHome Wireless Earbuds Series-2,Electronics,108.0,120.0,10.0,3.9,328.0,3.9496,47.19
+1169,B0100166,ProCraft SSD 1TB External Series-4,Computers&Accessories,1382.62,2230.03,38.0,4.5,13.0,4.2286,47.19
+1170,B0100120,EcoHome Air Fryer 4L Series-2,Home&Kitchen,727.8,1102.72,34.0,3.8,72.0,3.9881,47.18
+1171,B0100067,PrimeGear Wooden Chess Set Series-2,Toys&Games,69.6,120.0,42.0,3.3,95.0,3.6759,47.18
+1172,B0100688,Lumina Laptop Stand Series-1,Computers&Accessories,1807.85,3064.16,41.0,3.8,41.0,4.0402,47.16
+1173,B0100111,PrimeGear Webcam 1080p Series-3,Computers&Accessories,2319.89,3682.36,37.0,4.1,30.0,4.1555,47.14
+1174,B0101025,NovaTech Bluetooth Speaker Series-7,Electronics,2369.61,3702.52,36.0,4.4,20.0,4.2275,47.11
+1175,B0101058,Velo Ergonomic Pen Set Series-4,OfficeProducts,266.28,341.38,22.0,4.4,24.0,4.2348,47.1
+1176,B0100867,PrimeGear LED Desk Lamp Series-2,Home&Kitchen,885.81,1610.57,45.0,3.6,15.0,4.0779,47.1
+1177,B0100611,Lumina Air Fryer 4L Series-5,Home&Kitchen,401.51,590.45,32.0,3.9,29.0,4.098,47.04
+1178,B0100506,Lumina Digital Thermometer Series-8,Health&PersonalCare,902.36,1013.89,11.0,4.1,244.0,4.1178,47.01
+1179,B0100763,Apex Power Bank 20000mAh Series-8,Electronics,88.8,120.0,26.0,4.1,15.0,4.1651,47.0
+1180,B0101256,Velo Coffee Grinder Series-8,Home&Kitchen,2126.72,3323.0,36.0,4.0,39.0,4.1155,46.99
+1181,B0100487,ProCraft Whiteboard Markers Series-4,OfficeProducts,449.44,449.44,0.0,4.2,277.0,4.1957,46.98
+1182,B0100079,EcoHome Noise Cancelling Headphones Series-8,Electronics,1912.2,2897.27,34.0,4.1,34.0,4.1533,46.97
+1183,B0100807,Zenith LED Desk Lamp Series-2,Home&Kitchen,760.34,1000.45,24.0,4.2,43.0,4.1869,46.95
+1184,B0101299,Velo Webcam 1080p Series-2,Computers&Accessories,473.71,802.89,41.0,3.5,335.0,3.6187,46.93
+1185,B0101156,Lumina Ergonomic Pen Set Series-8,OfficeProducts,526.36,731.06,28.0,4.0,38.0,4.1165,46.81
+1186,B0100695,EcoHome Bluetooth Speaker Series-3,Electronics,3471.49,5181.33,33.0,4.2,37.0,4.1861,46.81
+1187,B0100187,Zenith Noise Cancelling Headphones Series-4,Electronics,2709.46,3386.82,24.0,4.9,23.0,4.3553,46.76
+1188,B0100840,ProCraft Air Fryer 4L Series-1,Home&Kitchen,1207.44,1775.64,32.0,4.1,29.0,4.156,46.73
+1189,B0100831,Velo USB-C Fast Charger Series-3,Electronics,3799.07,5844.72,35.0,3.6,1281.0,3.6304,46.72
+1190,B0100986,Velo USB-C Fast Charger Series-4,Electronics,2510.03,2587.66,3.0,4.5,122.0,4.3819,46.71
+1191,B0100545,ProCraft Digital Multimeter Series-5,HomeImprovement,309.53,407.28,24.0,3.9,66.0,4.0445,46.7
+1192,B0100284,ProCraft Noise Cancelling Headphones Series-5,Electronics,1559.31,2942.1,47.0,3.9,8.0,4.1507,46.67
+1193,B0100680,ProCraft Webcam 1080p Series-5,Computers&Accessories,547.76,1141.16,52.0,3.3,142.0,3.593,46.66
+1194,B0101399,EcoHome Desk Organizer Series-1,OfficeProducts,693.6,825.71,16.0,3.9,378.0,3.9441,46.65
+1195,B0100663,ProCraft Keyboard Sustain Pedal Series-1,MusicalInstruments,6956.94,8381.86,17.0,4.2,191.0,4.1943,46.64
+1196,B0101045,Velo STEM Robot Kit Series-1,Toys&Games,295.48,388.79,24.0,3.7,380.0,3.7754,46.63
+1197,B0100863,Apex Wireless Mouse Series-7,Computers&Accessories,97.2,120.0,19.0,4.1,27.0,4.1572,46.62
+1198,B0101363,Lumina Non-Stick Pan Series-4,Home&Kitchen,786.9,1380.52,23.0,4.7,20.0,4.2934,46.62
+1199,B0100170,Zenith Cordless Screwdriver Series-8,HomeImprovement,632.0,820.78,23.0,3.8,307.0,3.8712,46.59
+1200,B0101231,PrimeGear Webcam 1080p Series-2,Computers&Accessories,2140.56,3628.07,41.0,3.6,337.0,3.7007,46.57
+1201,B0100422,Velo Bluetooth Speaker Series-6,Electronics,1015.55,1846.46,45.0,3.8,8.0,4.1405,46.56
+1202,B0100010,ProCraft Webcam 1080p Series-3,Computers&Accessories,1921.74,2632.52,27.0,3.9,169.0,3.9825,46.54
+1203,B0100825,EcoHome Massage Gun Mini Series-4,Health&PersonalCare,1007.86,1259.82,20.0,4.1,82.0,4.1366,46.51
+1204,B0100599,Zenith Guitar Strings Pack Series-8,MusicalInstruments,3368.38,4374.52,23.0,4.2,77.0,4.1899,46.5
+1205,B0100491,EcoHome Noise Cancelling Headphones Series-2,Electronics,2566.89,3615.34,29.0,3.9,152.0,3.9888,46.49
+1206,B0100214,Apex Wireless Mouse Series-5,Computers&Accessories,1783.94,2548.48,30.0,3.9,95.0,4.0193,46.48
+1207,B0100850,Velo Massage Gun Mini Series-4,Health&PersonalCare,172.39,218.22,21.0,4.0,35.0,4.1198,46.42
+1208,B0101193,Zenith Paper Shredder Series-2,OfficeProducts,521.6,869.33,40.0,4.7,5.0,4.2132,46.42
+1209,B0100180,Velo Gaming Mousepad Series-3,Computers&Accessories,58708.65,69891.25,16.0,4.6,106.0,4.4311,46.41
+1210,B0100131,Zenith Cordless Screwdriver Series-6,HomeImprovement,1398.63,2185.36,36.0,3.6,481.0,3.6745,46.41
+1211,B0101334,PrimeGear Wireless Mouse Series-5,Computers&Accessories,1167.52,1423.8,18.0,4.0,174.0,4.0518,46.35
+1212,B0101307,EcoHome USB Hub 7-Port Series-4,Computers&Accessories,873.11,1164.15,25.0,4.0,59.0,4.0977,46.34
+1213,B0100665,Apex Power Bank 20000mAh Series-3,Electronics,1363.18,1703.98,20.0,4.0,145.0,4.0588,46.28
+1214,B0101153,ProCraft USB Hub 7-Port Series-3,Computers&Accessories,105.6,120.0,12.0,4.0,73.0,4.0882,46.27
+1215,B0100714,NovaTech Smart Plug WiFi Series-2,HomeImprovement,185.91,265.58,30.0,3.6,94.0,3.8491,46.27
+1216,B0100074,ProCraft Wireless Earbuds Series-1,Electronics,2255.54,4511.09,50.0,3.3,13.0,4.0429,46.24
+1217,B0101250,Lumina Essential Oil Diffuser Series-2,Health&PersonalCare,534.28,848.07,37.0,3.6,21.0,4.0468,46.23
+1218,B0100361,NovaTech Puzzle 1000 Pieces Series-4,Toys&Games,672.42,1084.55,38.0,3.6,21.0,4.0468,46.18
+1219,B0101046,NovaTech USB-C Fast Charger Series-3,Electronics,422.79,509.39,17.0,4.2,44.0,4.187,46.17
+1220,B0101351,ProCraft Motion Sensor Light Series-5,HomeImprovement,912.04,1495.15,39.0,3.9,11.0,4.1415,46.11
+1221,B0100652,Zenith Smart Watch Series-3,Electronics,2505.28,2783.64,10.0,4.0,561.0,4.0201,46.09
+1222,B0100317,ProCraft Power Bank 20000mAh Series-8,Electronics,79.2,120.0,21.0,4.7,9.0,4.2375,46.08
+1223,B0101392,Zenith LED Desk Lamp Series-2,Home&Kitchen,685.8,868.1,21.0,4.2,37.0,4.1861,46.06
+1224,B0100975,Zenith 4K HDMI Cable Series-5,Electronics,1195.08,1810.73,34.0,3.7,112.0,3.8858,46.05
+1225,B0100290,ProCraft Webcam 1080p Series-5,Computers&Accessories,1590.04,1987.55,20.0,4.0,139.0,4.0605,46.04
+1226,B0101008,EcoHome Noise Cancelling Headphones Series-8,Electronics,3604.15,4620.71,22.0,4.1,104.0,4.132,46.0
+1227,B0101283,Zenith 4K HDMI Cable Series-6,Electronics,4111.2,4725.52,13.0,4.1,271.0,4.1164,45.97
+1228,B0100330,ProCraft Magnetic Building Tiles Series-7,Toys&Games,289.57,445.49,35.0,3.5,229.0,3.6607,45.96
+1229,B0100309,Lumina Studio Condenser Mic Series-2,MusicalInstruments,4375.78,5272.03,17.0,4.1,185.0,4.1219,45.93
+1230,B0101183,Velo Wireless Earbuds Series-8,Electronics,928.99,1290.26,28.0,3.8,92.0,3.965,45.84
+1231,B0101309,Apex SSD 1TB External Series-1,Computers&Accessories,210.99,254.21,17.0,4.0,47.0,4.1076,45.84
+1232,B0100815,Zenith Coffee Grinder Series-6,Home&Kitchen,1268.79,1762.21,28.0,4.2,24.0,4.1842,45.84
+1233,B0100314,Velo Wireless Mouse Series-3,Computers&Accessories,1515.93,2076.62,27.0,3.9,80.0,4.0311,45.81
+1234,B0100589,Apex Wireless Earbuds Series-2,Electronics,843.09,1277.41,34.0,3.6,235.0,3.7343,45.79
+1235,B0100245,ProCraft Power Bank 20000mAh Series-1,Electronics,498.01,803.24,38.0,4.1,6.0,4.1727,45.78
+1236,B0100034,NovaTech Noise Cancelling Headphones Series-5,Electronics,4097.89,4139.28,1.0,4.2,423.0,4.197,45.76
+1237,B0100114,Velo Keyboard Sustain Pedal Series-4,MusicalInstruments,120.0,120.0,0.0,4.2,92.0,4.1908,45.75
+1238,B0101016,NovaTech Desk Organizer Series-2,OfficeProducts,1175.58,1175.58,0.0,4.2,258.0,4.1954,45.74
+1239,B0100013,EcoHome SSD 1TB External Series-5,Computers&Accessories,1056.89,1288.89,18.0,4.3,39.0,4.2218,45.63
+1240,B0100681,EcoHome Bluetooth Speaker Series-3,Electronics,2292.0,2761.44,17.0,4.1,114.0,4.1303,45.63
+1241,B0100438,NovaTech Wireless Earbuds Series-3,Electronics,3331.59,4442.12,25.0,3.9,181.0,3.9786,45.6
+1242,B0101211,Apex Digital Metronome Series-2,MusicalInstruments,3140.84,3695.1,15.0,4.2,103.0,4.1914,45.59
+1243,B0100614,EcoHome Digital Thermometer Series-4,Health&PersonalCare,102.69,153.27,33.0,3.3,1121.0,3.3524,45.58
+1244,B0100899,ProCraft Mechanical Keyboard Series-8,Computers&Accessories,3160.33,3718.04,15.0,4.5,47.0,4.3068,45.56
+1245,B0101338,PrimeGear Vacuum Flask Series-7,Home&Kitchen,840.55,1377.95,39.0,4.2,6.0,4.1805,45.53
+1246,B0100071,Velo Wireless Earbuds Series-4,Electronics,3984.38,5108.18,22.0,4.3,47.0,4.2271,45.53
+1247,B0100303,Zenith Bluetooth Speaker Series-5,Electronics,1843.31,2633.3,30.0,4.0,31.0,4.1245,45.49
+1248,B0101121,ProCraft LED Strip Lights Series-6,HomeImprovement,808.77,1225.41,34.0,3.6,89.0,3.8569,45.48
+1249,B0100329,Velo Bluetooth Speaker Series-7,Electronics,3962.25,4502.56,12.0,4.2,139.0,4.1929,45.42
+1250,B0100844,PrimeGear Digital Metronome Series-2,MusicalInstruments,2563.22,2670.02,4.0,4.2,228.0,4.195,45.42
+1251,B0100748,Apex Webcam 1080p Series-1,Computers&Accessories,2563.99,4006.24,36.0,3.7,75.0,3.9329,45.42
+1252,B0100107,NovaTech Wall Shelf Brackets Series-2,HomeImprovement,594.5,762.18,29.0,4.8,8.0,4.2418,45.36
+1253,B0100197,Velo Noise Cancelling Headphones Series-5,Electronics,834.09,1112.12,25.0,4.2,21.0,4.1837,45.35
+1254,B0101021,EcoHome Cordless Screwdriver Series-4,HomeImprovement,498.66,631.22,21.0,3.9,57.0,4.0547,45.34
+1255,B0101276,Apex Digital Thermometer Series-2,Health&PersonalCare,1096.11,1796.9,39.0,3.5,223.0,3.664,45.32
+1256,B0101269,Apex Gaming Mousepad Series-7,Computers&Accessories,823.09,1003.77,18.0,5.0,15.0,4.3221,45.31
+1257,B0100994,Lumina Laptop Stand Series-8,Computers&Accessories,2243.15,3347.99,33.0,3.7,144.0,3.8581,45.29
+1258,B0101271,NovaTech Paper Shredder Series-4,OfficeProducts,619.14,764.37,19.0,3.9,90.0,4.023,45.25
+1259,B0100289,Velo Bluetooth Speaker Series-5,Electronics,5394.2,6828.1,24.0,4.9,19.0,4.3311,45.17
+1260,B0100220,Lumina Noise Cancelling Headphones Series-1,Electronics,1179.59,1371.62,14.0,3.9,289.0,3.955,45.16
+1261,B0101161,Velo Wireless Earbuds Series-8,Electronics,2748.62,4042.09,32.0,3.7,209.0,3.8214,45.15
+1262,B0100935,Apex USB-C Fast Charger Series-4,Electronics,683.48,876.26,22.0,3.8,116.0,3.9439,45.12
+1263,B0100343,Zenith Bluetooth Speaker Series-3,Electronics,2744.31,4498.87,39.0,3.7,19.0,4.0778,45.09
+1264,B0100595,ProCraft Wireless Mouse Series-6,Computers&Accessories,858.76,1160.48,26.0,4.2,17.0,4.183,45.04
+1265,B0100977,Velo Electric Toothbrush Series-5,Health&PersonalCare,635.96,1059.94,40.0,3.4,131.0,3.6738,45.03
+1266,B0101207,Lumina Wireless Earbuds Series-7,Electronics,2173.24,2786.21,22.0,4.2,36.0,4.186,44.93
+1267,B0100386,ProCraft Electric Kettle Series-6,Home&Kitchen,637.17,951.0,33.0,3.5,27.0,3.9919,44.88
+1268,B0100972,Apex Ukulele 21-inch Series-6,MusicalInstruments,3772.02,5629.88,33.0,4.2,17.0,4.183,44.88
+1269,B0101255,Zenith STEM Robot Kit Series-1,Toys&Games,664.78,820.71,19.0,4.0,44.0,4.1104,44.88
+1270,B0100486,Lumina Guitar Strings Pack Series-4,MusicalInstruments,4062.94,6348.34,36.0,4.0,17.0,4.1443,44.82
+1271,B0100945,Lumina Gaming Mousepad Series-1,Computers&Accessories,90.0,120.0,25.0,4.0,6.0,4.165,44.79
+1272,B0100785,ProCraft Air Fryer 4L Series-7,Home&Kitchen,88.8,120.0,26.0,4.1,5.0,4.1737,44.78
+1273,B0100734,NovaTech Power Bank 20000mAh Series-3,Electronics,2132.45,2600.55,18.0,3.9,201.0,3.9728,44.77
+1274,B0100164,Lumina STEM Robot Kit Series-2,Toys&Games,550.45,764.52,28.0,3.6,159.0,3.7787,44.77
+1275,B0100373,EcoHome BP Monitor Series-3,Health&PersonalCare,929.64,968.37,4.0,4.2,110.0,4.1917,44.76
+1276,B0101224,Apex Air Fryer 4L Series-5,Home&Kitchen,57751.16,65626.32,12.0,4.5,110.0,4.374,44.76
+1277,B0101071,Zenith Wireless Earbuds Series-6,Electronics,1195.73,1660.74,28.0,3.7,104.0,3.8943,44.73
+1278,B0100258,PrimeGear Heavy Duty Tape Series-8,HomeImprovement,1293.95,1725.27,25.0,3.9,40.0,4.0784,44.68
+1279,B0101170,PrimeGear USB-C Fast Charger Series-4,Electronics,2205.43,2756.79,20.0,4.0,75.0,4.087,44.63
+1280,B0101217,ProCraft Studio Condenser Mic Series-6,MusicalInstruments,54916.77,66164.78,17.0,4.8,46.0,4.4231,44.6
+1281,B0100346,Zenith LED Strip Lights Series-2,HomeImprovement,587.14,733.92,20.0,3.9,43.0,4.0737,44.59
+1282,B0100744,PrimeGear Laptop Stand Series-1,Computers&Accessories,1094.46,1368.08,20.0,3.8,169.0,3.9121,44.56
+1283,B0100061,PrimeGear STEM Robot Kit Series-7,Toys&Games,670.9,729.24,8.0,3.8,644.0,3.8376,44.56
+1284,B0101212,NovaTech Power Bank 20000mAh Series-4,Electronics,933.38,1458.4,36.0,4.0,6.0,4.165,44.53
+1285,B0101114,PrimeGear Non-Stick Pan Series-7,Home&Kitchen,480.29,676.47,29.0,4.0,9.0,4.1588,44.53
+1286,B0101361,Lumina Massage Gun Mini Series-2,Health&PersonalCare,1025.43,1444.27,29.0,3.6,235.0,3.7343,44.51
+1287,B0100316,Apex USB-C Fast Charger Series-1,Electronics,474.77,641.58,26.0,3.6,128.0,3.8065,44.43
+1288,B0101418,Velo Whiteboard Markers Series-2,OfficeProducts,230.14,291.32,21.0,4.1,12.0,4.1675,44.42
+1289,B0100459,PrimeGear Laptop Stand Series-8,Computers&Accessories,3922.46,3922.46,0.0,5.0,40.0,4.4748,44.42
+1290,B0101290,NovaTech Wireless Earbuds Series-7,Electronics,2907.34,3461.12,16.0,3.8,574.0,3.8417,44.42
+1291,B0100522,EcoHome 4K HDMI Cable Series-7,Electronics,3757.76,4527.42,17.0,3.8,588.0,3.8408,44.39
+1292,B0101126,ProCraft Stainless Water Bottle Series-6,Home&Kitchen,1198.55,1872.74,36.0,3.4,27.0,3.9643,44.38
+1293,B0101415,ProCraft Laptop Stand Series-3,Computers&Accessories,2096.91,3129.72,33.0,3.7,25.0,4.0542,44.37
+1294,B0100053,Apex Acoustic Guitar Capo Series-4,MusicalInstruments,5703.2,7311.8,22.0,4.2,44.0,4.187,44.33
+1295,B0101009,EcoHome USB Hub 7-Port Series-8,Computers&Accessories,2864.94,3114.06,8.0,4.1,168.0,4.1234,44.28
+1296,B0100720,EcoHome Digital Thermometer Series-2,Health&PersonalCare,948.9,1248.55,24.0,3.8,42.0,4.0381,44.28
+1297,B0100070,Apex Electric Kettle Series-8,Home&Kitchen,281.95,414.63,32.0,3.6,5.0,4.1408,44.26
+1298,B0100257,NovaTech Essential Oil Diffuser Series-4,Health&PersonalCare,1062.2,1142.15,7.0,4.3,55.0,4.2318,44.25
+1299,B0100890,ProCraft Acoustic Guitar Capo Series-4,MusicalInstruments,5410.3,7514.31,28.0,3.7,355.0,3.7798,44.15
+1300,B0100051,Lumina Massage Gun Mini Series-4,Health&PersonalCare,925.33,1005.79,8.0,4.0,143.0,4.0594,44.14
+1301,B0100149,EcoHome Digital Multimeter Series-6,HomeImprovement,1104.72,1398.38,21.0,3.8,88.0,3.9692,44.12
+1302,B0101320,Apex BP Monitor Series-4,Health&PersonalCare,82.8,120.0,31.0,3.3,335.0,3.4537,44.12
+1303,B0100550,Velo Sticky Notes Bundle Series-7,OfficeProducts,247.57,247.57,0.0,3.8,676.0,3.836,44.06
+1304,B0100871,PrimeGear Wireless Earbuds Series-2,Electronics,2258.69,3764.49,40.0,4.0,5.0,4.1671,44.06
+1305,B0100283,Lumina Power Bank 20000mAh Series-2,Electronics,1580.71,2052.87,23.0,4.3,17.0,4.2023,44.03
+1306,B0101259,Lumina Laptop Stand Series-6,Computers&Accessories,1265.15,1781.9,29.0,3.6,135.0,3.7995,43.99
+1307,B0101141,Apex USB Hub 7-Port Series-8,Computers&Accessories,1922.41,4179.15,26.0,4.9,9.0,4.26,43.96
+1308,B0100596,Lumina A4 Notebook Pack Series-6,OfficeProducts,923.03,923.03,0.0,3.9,652.0,3.9274,43.96
+1309,B0100603,ProCraft Non-Stick Pan Series-2,Home&Kitchen,997.4,1955.69,49.0,3.2,282.0,3.3969,43.87
+1310,B0100005,Lumina Bluetooth Speaker Series-7,Electronics,3602.39,4188.83,14.0,4.0,137.0,4.0611,43.83
+1311,B0101075,PrimeGear Power Bank 20000mAh Series-6,Electronics,733.29,990.93,26.0,3.6,32.0,3.999,43.74
+1312,B0100901,Apex Whiteboard Markers Series-3,OfficeProducts,115.2,120.0,4.0,4.2,27.0,4.1847,43.68
+1313,B0101329,Lumina Essential Oil Diffuser Series-4,Health&PersonalCare,699.0,984.5,29.0,3.5,153.0,3.7152,43.61
+1314,B0100238,Velo Monitor Riser Series-2,OfficeProducts,282.32,336.1,16.0,4.3,12.0,4.1964,43.59
+1315,B0101398,ProCraft Desk Organizer Series-3,OfficeProducts,1302.42,1302.42,0.0,4.2,111.0,4.1918,43.56
+1316,B0101323,ProCraft Gaming Mousepad Series-7,Computers&Accessories,1751.19,2135.6,18.0,4.2,25.0,4.1844,43.45
+1317,B0100872,Velo Essential Oil Diffuser Series-6,Health&PersonalCare,174.45,1585.94,89.0,2.4,459.0,2.6383,43.42
+1318,B0101313,Lumina Beard Trimmer Series-3,Health&PersonalCare,497.92,559.46,11.0,3.9,65.0,4.0456,43.38
+1319,B0100206,NovaTech Wireless Mouse Series-8,Computers&Accessories,1557.98,1675.25,7.0,4.3,47.0,4.2271,43.38
+1320,B0100024,PrimeGear A4 Notebook Pack Series-1,OfficeProducts,832.13,1155.74,28.0,3.7,10.0,4.1198,43.32
+1321,B0100904,EcoHome Ergonomic Pen Set Series-4,OfficeProducts,519.49,618.44,16.0,3.6,500.0,3.672,43.31
+1322,B0100154,EcoHome Stainless Water Bottle Series-3,Home&Kitchen,1276.34,1575.73,19.0,3.8,66.0,3.9964,43.29
+1323,B0100178,Apex Noise Cancelling Headphones Series-6,Electronics,1967.25,2138.32,8.0,4.0,136.0,4.0614,43.21
+1324,B0100117,Zenith Ergonomic Pen Set Series-4,OfficeProducts,513.76,597.4,14.0,3.7,210.0,3.821,43.2
+1325,B0100183,NovaTech USB-C Fast Charger Series-5,Electronics,114.0,120.0,5.0,3.7,259.0,3.803,43.17
+1326,B0101013,Lumina Smart Plug WiFi Series-5,HomeImprovement,757.43,1113.87,32.0,3.4,253.0,3.5707,43.06
+1327,B0101074,Lumina Non-Stick Pan Series-4,Home&Kitchen,746.9,794.57,6.0,3.9,160.0,3.9857,43.05
+1328,B0101169,Velo Power Bank 20000mAh Series-8,Electronics,1360.89,1512.1,10.0,3.9,139.0,3.9943,43.03
+1329,B0100305,Velo Ergonomic Pen Set Series-1,OfficeProducts,1025.16,1220.43,16.0,3.7,240.0,3.8093,42.99
+1330,B0100020,Velo Wireless Earbuds Series-8,Electronics,2046.54,2692.82,24.0,3.8,27.0,4.0745,42.98
+1331,B0100674,PrimeGear Ergonomic Pen Set Series-6,OfficeProducts,1019.28,1341.16,24.0,3.6,33.0,3.9952,42.96
+1332,B0100996,Lumina USB-C Fast Charger Series-8,Electronics,1794.22,2015.98,11.0,3.6,1628.0,3.6242,42.93
+1333,B0100237,NovaTech Massage Gun Mini Series-1,Health&PersonalCare,754.27,919.84,18.0,3.8,30.0,4.0664,42.93
+1334,B0100023,Lumina Coffee Grinder Series-7,Home&Kitchen,1571.53,2345.56,33.0,3.4,75.0,3.7788,42.88
+1335,B0100130,EcoHome Cordless Screwdriver Series-4,HomeImprovement,724.23,724.23,0.0,4.4,40.0,4.2586,42.87
+1336,B0100484,ProCraft Bluetooth Speaker Series-3,Electronics,2468.63,3010.53,18.0,3.7,338.0,3.7831,42.83
+1337,B0100432,EcoHome A4 Notebook Pack Series-2,OfficeProducts,36761.06,42254.09,13.0,4.7,38.0,4.3606,42.76
+1338,B0100192,ProCraft 4K HDMI Cable Series-7,Electronics,2208.67,2726.75,19.0,3.8,72.0,3.9881,42.75
+1339,B0100995,EcoHome Smart Plug WiFi Series-2,HomeImprovement,323.79,376.5,14.0,3.7,36.0,4.0178,42.67
+1340,B0100900,NovaTech USB Hub 7-Port Series-1,Computers&Accessories,59245.93,63027.59,6.0,4.6,71.0,4.3894,42.66
+1341,B0100336,Apex Wall Shelf Brackets Series-5,HomeImprovement,423.09,542.42,22.0,3.6,10.0,4.1074,42.6
+1342,B0100783,Velo Digital Thermometer Series-8,Health&PersonalCare,369.97,411.08,10.0,4.1,20.0,4.1616,42.6
+1343,B0100517,EcoHome Power Bank 20000mAh Series-3,Electronics,165.5,185.96,11.0,3.6,160.0,3.7779,42.49
+1344,B0100041,Apex Wireless Earbuds Series-2,Electronics,99.6,120.0,17.0,3.2,16.0,3.9989,42.46
+1345,B0100433,Lumina Power Bank 20000mAh Series-2,Electronics,1430.4,1986.66,28.0,4.4,5.0,4.1934,42.43
+1346,B0100224,Zenith Non-Stick Pan Series-5,Home&Kitchen,1619.98,1723.38,6.0,4.1,59.0,4.1431,42.32
+1347,B0100466,PrimeGear USB-C Fast Charger Series-1,Electronics,1029.44,1240.29,17.0,4.0,16.0,4.146,42.2
+1348,B0100936,Zenith Laptop Stand Series-7,Computers&Accessories,1182.95,1460.43,19.0,3.7,31.0,4.0333,42.19
+1349,B0100604,ProCraft Puzzle 1000 Pieces Series-4,Toys&Games,576.73,694.85,17.0,3.6,35.0,3.9878,42.13
+1350,B0100790,EcoHome Noise Cancelling Headphones Series-2,Electronics,2829.88,4287.7,34.0,3.6,5.0,4.1408,42.11
+1351,B0100740,EcoHome Card Game Family Series-3,Toys&Games,553.1,553.1,0.0,4.3,33.0,4.2173,42.07
+1352,B0100941,Lumina Mechanical Keyboard Series-4,Computers&Accessories,1390.41,1580.01,12.0,3.7,298.0,3.7921,42.04
+1353,B0100983,Apex Power Bank 20000mAh Series-1,Electronics,2926.73,3752.22,22.0,4.2,12.0,4.1819,42.02
+1354,B0100235,NovaTech Wireless Earbuds Series-7,Electronics,4287.0,6304.41,32.0,4.3,5.0,4.1869,41.96
+1355,B0101078,NovaTech Motion Sensor Light Series-3,HomeImprovement,1338.44,1487.16,10.0,3.8,128.0,3.9352,41.92
+1356,B0100776,NovaTech Coffee Grinder Series-7,Home&Kitchen,602.12,602.12,0.0,3.7,786.0,3.7397,41.9
+1357,B0100121,ProCraft 4K HDMI Cable Series-1,Electronics,102.0,120.0,15.0,3.2,9.0,4.0688,41.85
+1358,B0100511,Zenith Gaming Mousepad Series-1,Computers&Accessories,2643.99,3110.58,17.0,4.8,10.0,4.2556,41.85
+1359,B0100472,ProCraft Gaming Mousepad Series-7,Computers&Accessories,2070.51,2654.5,22.0,3.6,36.0,3.9841,41.77
+1360,B0100707,Lumina LED Strip Lights Series-2,HomeImprovement,818.5,1036.08,21.0,3.5,127.0,3.7434,41.74
+1361,B0100687,ProCraft Bluetooth Speaker Series-3,Electronics,6678.54,7503.98,11.0,4.1,53.0,4.1452,41.59
+1362,B0101324,Zenith Bluetooth Speaker Series-5,Electronics,248.08,275.64,10.0,3.7,18.0,4.082,41.54
+1363,B0101137,Lumina Bluetooth Speaker Series-8,Electronics,282.66,344.71,18.0,3.6,6.0,4.1338,41.53
+1364,B0100613,Velo Wireless Mouse Series-7,Computers&Accessories,3041.79,3456.58,12.0,3.8,139.0,3.9281,41.51
+1365,B0101113,Velo Mechanical Keyboard Series-8,Computers&Accessories,245.98,2236.18,89.0,2.3,565.0,2.5098,41.5
+1366,B0100523,ProCraft Stainless Water Bottle Series-2,Home&Kitchen,880.22,1100.27,20.0,4.2,6.0,4.1805,41.44
+1367,B0100063,Velo Mechanical Keyboard Series-8,Computers&Accessories,2630.77,3507.7,25.0,4.7,5.0,4.2132,41.43
+1368,B0100727,EcoHome Keyboard Sustain Pedal Series-2,MusicalInstruments,814.26,1057.48,23.0,3.8,5.0,4.154,41.37
+1369,B0100911,Velo Monitor Riser Series-4,OfficeProducts,825.06,1044.38,21.0,3.7,7.0,4.1359,41.33
+1370,B0101103,Velo Noise Cancelling Headphones Series-6,Electronics,2871.67,3828.89,25.0,3.6,12.0,4.0952,41.31
+1371,B0101341,Zenith 4K HDMI Cable Series-8,Electronics,4422.83,6318.33,30.0,4.1,5.0,4.1737,41.29
+1372,B0100399,EcoHome Heavy Duty Tape Series-3,HomeImprovement,945.68,1153.27,18.0,3.6,15.0,4.0779,41.28
+1373,B0100215,ProCraft Puzzle 1000 Pieces Series-1,Toys&Games,1557.81,1675.06,7.0,3.9,64.0,4.0467,41.24
+1374,B0100581,ProCraft Hair Dryer Ionic Series-4,Health&PersonalCare,1007.11,1106.71,9.0,3.8,53.0,4.0169,41.24
+1375,B0100151,PrimeGear Hair Dryer Ionic Series-6,Health&PersonalCare,105.6,120.0,12.0,3.7,5.0,4.1474,41.2
+1376,B0100870,Velo Digital Metronome Series-7,MusicalInstruments,4407.14,5798.87,24.0,3.7,16.0,4.0908,41.19
+1377,B0100009,PrimeGear Air Fryer 4L Series-2,Home&Kitchen,921.9,1124.27,18.0,3.5,18.0,4.0416,41.14
+1378,B0100116,NovaTech Noise Cancelling Headphones Series-4,Electronics,1948.68,2239.86,13.0,3.8,41.0,4.0402,41.12
+1379,B0100513,Lumina Smart Watch Series-1,Electronics,2455.48,3188.93,23.0,3.5,69.0,3.8443,41.1
+1380,B0100089,PrimeGear Power Bank 20000mAh Series-2,Electronics,3821.83,5538.88,31.0,3.5,5.0,4.1342,41.03
+1381,B0101191,NovaTech Desk Organizer Series-6,OfficeProducts,554.83,554.83,0.0,4.1,31.0,4.1549,40.93
+1382,B0100228,Zenith 4K HDMI Cable Series-1,Electronics,1325.56,1721.51,23.0,3.9,5.0,4.1605,40.93
+1383,B0100696,Zenith USB Hub 7-Port Series-7,Computers&Accessories,2175.48,2589.86,16.0,4.0,14.0,4.1494,40.91
+1384,B0101340,Zenith Wall Shelf Brackets Series-1,HomeImprovement,764.57,943.91,19.0,4.1,5.0,4.1737,40.9
+1385,B0101004,EcoHome Digital Multimeter Series-7,HomeImprovement,1270.24,1460.05,13.0,3.8,21.0,4.0924,40.88
+1386,B0101218,NovaTech Ergonomic Pen Set Series-6,OfficeProducts,672.16,819.71,18.0,4.0,5.0,4.1671,40.73
+1387,B0100129,PrimeGear LED Strip Lights Series-2,HomeImprovement,1282.98,1491.84,14.0,3.6,74.0,3.8835,40.7
+1388,B0100499,Zenith Non-Stick Pan Series-6,Home&Kitchen,589.97,819.4,28.0,3.2,113.0,3.5777,40.68
+1389,B0100893,ProCraft Essential Oil Diffuser Series-8,Health&PersonalCare,792.61,1016.17,22.0,3.3,5.0,4.1211,40.66
+1390,B0100000,PrimeGear Heavy Duty Tape Series-4,HomeImprovement,1433.73,1558.4,8.0,4.0,23.0,4.1351,40.57
+1391,B0100774,Lumina Beard Trimmer Series-7,Health&PersonalCare,1213.08,1394.34,13.0,3.6,86.0,3.8618,40.56
+1392,B0100747,Lumina Coffee Grinder Series-5,Home&Kitchen,1290.14,1612.67,20.0,4.1,5.0,4.1737,40.53
+1393,B0101347,PrimeGear USB Hub 7-Port Series-6,Computers&Accessories,1727.67,1941.2,11.0,4.0,17.0,4.1443,40.45
+1394,B0100058,PrimeGear Sticky Notes Bundle Series-8,OfficeProducts,813.55,813.55,0.0,4.1,30.0,4.1555,40.43
+1395,B0100338,Velo Studio Condenser Mic Series-3,MusicalInstruments,3382.51,4633.58,27.0,3.6,5.0,4.1408,40.42
+1396,B0100891,PrimeGear USB-C Fast Charger Series-5,Electronics,4105.72,5624.28,27.0,3.7,5.0,4.1474,40.31
+1397,B0100888,PrimeGear Coffee Grinder Series-4,Home&Kitchen,1380.54,1683.59,18.0,4.3,5.0,4.1869,40.24
+1398,B0101095,Zenith Wall Shelf Brackets Series-5,HomeImprovement,71.65,796.07,91.0,2.0,361.0,2.3581,39.81
+1399,B0100852,Zenith Wooden Chess Set Series-5,Toys&Games,832.01,832.01,0.0,3.8,63.0,4.0008,39.68
+1400,B0100590,Apex Coffee Grinder Series-8,Home&Kitchen,1830.05,1830.05,0.0,3.5,2217.0,3.5211,39.67
+1401,B0100928,NovaTech USB-C Fast Charger Series-6,Electronics,6796.3,9310.0,27.0,3.6,5.0,4.1408,39.64
+1402,B0101253,Apex Essential Oil Diffuser Series-3,Health&PersonalCare,419.61,511.72,18.0,3.3,163.0,3.5667,39.63
+1403,B0101139,Velo Stainless Water Bottle Series-7,Home&Kitchen,14.4,120.0,88.0,1.9,454.0,2.2082,39.06
+1404,B0101122,Lumina Vacuum Flask Series-8,Home&Kitchen,1033.59,1076.66,4.0,3.9,14.0,4.133,38.92
+1405,B0100921,PrimeGear Monitor Riser Series-5,OfficeProducts,717.72,739.92,3.0,3.8,12.0,4.1241,38.63
+1406,B0101281,EcoHome 4K HDMI Cable Series-1,Electronics,1842.13,2423.86,24.0,3.1,75.0,3.6247,38.34
+1407,B0100371,Zenith Acoustic Guitar Capo Series-5,MusicalInstruments,2170.5,2214.8,2.0,3.7,62.0,3.9557,38.29
+1408,B0100501,NovaTech Massage Gun Mini Series-7,Health&PersonalCare,918.57,956.84,4.0,4.3,5.0,4.1869,37.72
+1409,B0101117,EcoHome Whiteboard Markers Series-7,OfficeProducts,1002.05,1022.5,2.0,3.4,13.0,4.0584,37.18
+1410,B0100607,PrimeGear Wooden Chess Set Series-2,Toys&Games,85.17,608.35,86.0,1.9,539.0,2.1652,36.44
+1411,B0100829,NovaTech Wall Shelf Brackets Series-3,HomeImprovement,60798.76,68313.21,11.0,4.9,5.0,4.2263,35.15
+1412,B0101328,Apex Noise Cancelling Headphones Series-6,Electronics,56357.29,64042.37,12.0,4.6,5.0,4.2066,35.14
