@@ -286,7 +286,7 @@ def website() -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>E-Commerce Product Analytics — Unified 6-Task Web Platform</title>
+  <title>E-Commerce Product Analytics</title>
   <style>
     :root {{ --bg: #f1f5f9; --surface: #ffffff; --ink: #0f172a; --muted: #64748b; --primary: #2563eb; --border: #e2e8f0; }}
     * {{ box-sizing: border-box; }}
@@ -344,8 +344,8 @@ def website() -> str:
 <body>
   <header class="topbar">
     <div class="brand">
-      <h1>E-Commerce Product Analytics Platform</h1>
-      <p>Combined 6-Task Data Science, NLP &amp; Machine Learning Website</p>
+      <h1>E-Commerce Product Analytics</h1>
+      <p>Market Intelligence, Customer Sentiment &amp; Predictive Modeling</p>
     </div>
     <div class="actions">
       <button class="btn btn-primary" id="rerunBtn" onclick="rerunPipeline()">Re-Run Pipeline</button>
@@ -354,38 +354,38 @@ def website() -> str:
   </header>
 
   <nav class="nav-tabs">
-    <button class="tab-btn active" onclick="openTab('overview', this)">Overview (All 6 Tasks)</button>
-    <button class="tab-btn" onclick="openTab('task1', this)">1. Segmentation</button>
-    <button class="tab-btn" onclick="openTab('task2', this)">2. Discount–Rating</button>
-    <button class="tab-btn" onclick="openTab('task3', this)">3. Sentiment</button>
-    <button class="tab-btn" onclick="openTab('task4', this)">4. Product Ranking</button>
-    <button class="tab-btn" onclick="openTab('task5', this)">5. Anomalies</button>
-    <button class="tab-btn" onclick="openTab('task6', this)">6. Predictive ML</button>
+    <button class="tab-btn active" onclick="openTab('overview', this)">Overview</button>
+    <button class="tab-btn" onclick="openTab('task1', this)">Product Segments</button>
+    <button class="tab-btn" onclick="openTab('task2', this)">Discount Insights</button>
+    <button class="tab-btn" onclick="openTab('task3', this)">Review Sentiment</button>
+    <button class="tab-btn" onclick="openTab('task4', this)">Product Rankings</button>
+    <button class="tab-btn" onclick="openTab('task5', this)">Anomaly Monitor</button>
+    <button class="tab-btn" onclick="openTab('task6', this)">Rating Predictor</button>
   </nav>
 
   <main class="container">
     <!-- OVERVIEW -->
     <section id="overview" class="tab-panel active">
       <div class="kpi-grid">
-        <div class="kpi"><div class="label">1. Segmentation</div><div class="value">k = {_esc(m1.get('optimal_k', len(clusters)))} Clusters</div><div class="sub">K-Means Sil: {_esc(m1.get('kmeans_silhouette', ''))} • Agg Sil: {_esc(m1.get('agglomerative_silhouette', ''))}</div></div>
-        <div class="kpi"><div class="label">2. Discount–Rating</div><div class="value">r = {_esc(m2.get('pearson_r', ''))}</div><div class="sub">ANOVA F = {_esc(m2.get('anova_f', ''))} (p = {_esc(m2.get('anova_p', ''))})</div></div>
-        <div class="kpi"><div class="label">3. Sentiment NLP</div><div class="value">{pos_pct}% Positive</div><div class="sub">{_esc(m3.get('total_reviews', ''))} reviews • {_esc(m3.get('urls_cleaned_from_reviews', ''))} URLs cleaned</div></div>
-        <div class="kpi"><div class="label">4. Top Product</div><div class="value" style="font-size:15px">{_esc(top_product)}</div><div class="sub">Score: {_esc(top_score)} / 100 • {_esc(m4.get('duplicates_removed', ''))} dups removed</div></div>
-        <div class="kpi"><div class="label">5. Anomalies</div><div class="value">{_esc(m5.get('isolation_forest_anomalies', len(anomalies)))} Isolation Forest</div><div class="sub">{_esc(m5.get('iqr_any_outlier_count', ''))} IQR outliers across {_esc(total_products)} items</div></div>
-        <div class="kpi"><div class="label">6. Best Predictor</div><div class="value">{_esc(best_model)}</div><div class="sub">Test R² = {_esc(best_r2)}</div></div>
+        <div class="kpi"><div class="label">Product Segments</div><div class="value">k = {_esc(m1.get('optimal_k', len(clusters)))} Clusters</div><div class="sub">K-Means Sil: {_esc(m1.get('kmeans_silhouette', ''))} • Agg Sil: {_esc(m1.get('agglomerative_silhouette', ''))}</div></div>
+        <div class="kpi"><div class="label">Discount–Rating</div><div class="value">r = {_esc(m2.get('pearson_r', ''))}</div><div class="sub">ANOVA F = {_esc(m2.get('anova_f', ''))} (p = {_esc(m2.get('anova_p', ''))})</div></div>
+        <div class="kpi"><div class="label">Review Sentiment</div><div class="value">{pos_pct}% Positive</div><div class="sub">{_esc(m3.get('total_reviews', ''))} reviews • {_esc(m3.get('urls_cleaned_from_reviews', ''))} URLs cleaned</div></div>
+        <div class="kpi"><div class="label">Top Ranked Product</div><div class="value" style="font-size:15px">{_esc(top_product)}</div><div class="sub">Score: {_esc(top_score)} / 100 • {_esc(m4.get('duplicates_removed', ''))} dups removed</div></div>
+        <div class="kpi"><div class="label">Anomalies Detected</div><div class="value">{_esc(m5.get('isolation_forest_anomalies', len(anomalies)))} Isolation Forest</div><div class="sub">{_esc(m5.get('iqr_any_outlier_count', ''))} IQR outliers across {_esc(total_products)} items</div></div>
+        <div class="kpi"><div class="label">Best Rating Model</div><div class="value">{_esc(best_model)}</div><div class="sub">Test R² = {_esc(best_r2)}</div></div>
       </div>
 
       <div class="chart-grid">
-        <div class="chart-card"><h3>Task 1: K-Means vs Agglomerative Clusters</h3><img src="/figures/task1_cluster_comparison.png" onclick="zoomImg(this.src)"/></div>
-        <div class="chart-card"><h3>Task 2: Discount % vs Rating</h3><img src="/figures/task2_discount_rating_analysis.png" onclick="zoomImg(this.src)"/></div>
-        <div class="chart-card"><h3>Task 3: Sentiment by Category</h3><img src="/figures/task3_sentiment_by_category.png" onclick="zoomImg(this.src)"/></div>
-        <div class="chart-card"><h3>Task 4: Top 10 Ranked Products</h3><img src="/figures/task4_top10_ranking.png" onclick="zoomImg(this.src)"/></div>
-        <div class="chart-card"><h3>Task 5: Isolation Forest Anomalies</h3><img src="/figures/task5_isolation_forest_anomalies.png" onclick="zoomImg(this.src)"/></div>
-        <div class="chart-card"><h3>Task 6: Feature Importance</h3><img src="/figures/task6_feature_importance.png" onclick="zoomImg(this.src)"/></div>
+        <div class="chart-card"><h3>K-Means vs Agglomerative Clusters</h3><img src="/figures/task1_cluster_comparison.png" onclick="zoomImg(this.src)"/></div>
+        <div class="chart-card"><h3>Discount % vs Customer Rating</h3><img src="/figures/task2_discount_rating_analysis.png" onclick="zoomImg(this.src)"/></div>
+        <div class="chart-card"><h3>Sentiment by Product Category</h3><img src="/figures/task3_sentiment_by_category.png" onclick="zoomImg(this.src)"/></div>
+        <div class="chart-card"><h3>Top 10 Ranked Products</h3><img src="/figures/task4_top10_ranking.png" onclick="zoomImg(this.src)"/></div>
+        <div class="chart-card"><h3>Isolation Forest Anomalies</h3><img src="/figures/task5_isolation_forest_anomalies.png" onclick="zoomImg(this.src)"/></div>
+        <div class="chart-card"><h3>Rating Prediction Feature Importance</h3><img src="/figures/task6_feature_importance.png" onclick="zoomImg(this.src)"/></div>
       </div>
     </section>
 
-    <!-- TASK 1 -->
+    <!-- SEGMENTATION -->
     <section id="task1" class="tab-panel">
       <div class="kpi-grid">
         <div class="kpi"><div class="label">Optimal Clusters</div><div class="value">k = {_esc(m1.get('optimal_k', ''))}</div><div class="sub">Elbow &amp; Max Silhouette</div></div>
@@ -394,7 +394,7 @@ def website() -> str:
         <div class="kpi"><div class="label">Algorithm Agreement</div><div class="value">ARI {_esc(m1.get('adjusted_rand_index', ''))}</div><div class="sub">Top Commercial: Cluster {_esc(m1.get('top_commercial_cluster', ''))}</div></div>
       </div>
       <div class="card">
-        <h2>Task 1: Product Segmentation (K-Means vs Agglomerative)</h2>
+        <h2>Product Segmentation (K-Means vs Agglomerative)</h2>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Cluster</th><th>Products</th><th>Avg Price</th><th>Avg Discount</th><th>Avg Rating</th><th>Median Reviews</th><th>Commercial Score</th></tr></thead>
