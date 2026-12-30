@@ -2,6 +2,7 @@
 
 from pathlib import Path
 import html
+import json
 import numpy as np
 import pandas as pd
 from fastapi import FastAPI
@@ -45,6 +46,13 @@ def _read_csv(filename: str, limit: int | None = None) -> list[dict]:
 
 def _esc(val: object) -> str:
     return html.escape(str(val))
+
+
+def _read_metrics() -> dict:
+    path = OUTPUT_DIR / "metrics.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def _train_live_predictor() -> tuple[Pipeline, list[str]]:
@@ -189,13 +197,28 @@ def website() -> str:
     anomalies = _read_csv("task5_anomalies_detected.csv", limit=60)
     models = _read_csv("task6_model_comparison.csv")
     features = _read_csv("task6_feature_importance.csv", limit=12)
+    metrics = _read_metrics()
+    m1 = metrics.get("task1", {})
+    m2 = metrics.get("task2", {})
+    m3 = metrics.get("task3", {})
+    m4 = metrics.get("task4", {})
+    m5 = metrics.get("task5", {})
+    m6 = metrics.get("task6", {})
 
-    total_products = sum(int(c.get("product_count", 0)) for c in clusters) or 1420
-    best_model = models[0]["model"] if models else "Gradient Boosting"
+    total_products = m4.get("unique_products") or sum(int(c.get("product_count", 0)) for c in clusters) or 1420
+    best_model = m6.get("best_model") or (models[0]["model"] if models else "Gradient Boosting")
     best_r2 = models[0]["test_r2"] if models else "0.4858"
     top_product = top10[0]["product_name"] if top10 else "N/A"
     top_score = top10[0]["ranking_score"] if top10 else "N/A"
     cat_options = "".join(f'<option value="{_esc(c)}">{_esc(c)}</option>' for c in _CATEGORIES)
+
+    s_counts = m3.get("sentiment_counts", {})
+    pos_pct = round(100.0 * s_counts.get("Positive", 0) / max(m3.get("total_reviews", 1), 1), 1)
+    neg_terms_badges = "".join(
+        f"<span class='badge red' style='margin:3px'>{_esc(term)} ({_esc(cnt)})</span>"
+        for term, cnt in m3.get("top_negative_terms", [])
+    )
+    anom_counts = m5.get("anomaly_category_counts", {})
 
     cluster_rows = "".join(
         f"<tr><td><span class='badge blue'>Cluster {_esc(c['kmeans_cluster'])}</span></td>"
@@ -344,11 +367,11 @@ def website() -> str:
     <!-- OVERVIEW -->
     <section id="overview" class="tab-panel active">
       <div class="kpi-grid">
-        <div class="kpi"><div class="label">1. Segmentation</div><div class="value">k = {len(clusters)} Clusters</div><div class="sub">K-Means vs Agglomerative ({total_products} products)</div></div>
-        <div class="kpi"><div class="label">2. Discount–Rating</div><div class="value">r = -0.122</div><div class="sub">ANOVA F = 8.24 (p &lt; 0.0001)</div></div>
-        <div class="kpi"><div class="label">3. Sentiment NLP</div><div class="value">71.2% Positive</div><div class="sub">1,500 reviews • 554 URLs cleaned</div></div>
-        <div class="kpi"><div class="label">4. Top Product</div><div class="value" style="font-size:15px">{_esc(top_product)}</div><div class="sub">Score: {_esc(top_score)} / 100 • 80 dups removed</div></div>
-        <div class="kpi"><div class="label">5. Anomalies</div><div class="value">{len(anomalies)}+ Flagged</div><div class="sub">IQR + Isolation Forest</div></div>
+        <div class="kpi"><div class="label">1. Segmentation</div><div class="value">k = {_esc(m1.get('optimal_k', len(clusters)))} Clusters</div><div class="sub">K-Means Sil: {_esc(m1.get('kmeans_silhouette', ''))} • Agg Sil: {_esc(m1.get('agglomerative_silhouette', ''))}</div></div>
+        <div class="kpi"><div class="label">2. Discount–Rating</div><div class="value">r = {_esc(m2.get('pearson_r', ''))}</div><div class="sub">ANOVA F = {_esc(m2.get('anova_f', ''))} (p = {_esc(m2.get('anova_p', ''))})</div></div>
+        <div class="kpi"><div class="label">3. Sentiment NLP</div><div class="value">{pos_pct}% Positive</div><div class="sub">{_esc(m3.get('total_reviews', ''))} reviews • {_esc(m3.get('urls_cleaned_from_reviews', ''))} URLs cleaned</div></div>
+        <div class="kpi"><div class="label">4. Top Product</div><div class="value" style="font-size:15px">{_esc(top_product)}</div><div class="sub">Score: {_esc(top_score)} / 100 • {_esc(m4.get('duplicates_removed', ''))} dups removed</div></div>
+        <div class="kpi"><div class="label">5. Anomalies</div><div class="value">{_esc(m5.get('isolation_forest_anomalies', len(anomalies)))} Isolation Forest</div><div class="sub">{_esc(m5.get('iqr_any_outlier_count', ''))} IQR outliers across {_esc(total_products)} items</div></div>
         <div class="kpi"><div class="label">6. Best Predictor</div><div class="value">{_esc(best_model)}</div><div class="sub">Test R² = {_esc(best_r2)}</div></div>
       </div>
 
@@ -364,6 +387,12 @@ def website() -> str:
 
     <!-- TASK 1 -->
     <section id="task1" class="tab-panel">
+      <div class="kpi-grid">
+        <div class="kpi"><div class="label">Optimal Clusters</div><div class="value">k = {_esc(m1.get('optimal_k', ''))}</div><div class="sub">Elbow &amp; Max Silhouette</div></div>
+        <div class="kpi"><div class="label">K-Means Metrics</div><div class="value">Sil {_esc(m1.get('kmeans_silhouette', ''))}</div><div class="sub">Davies-Bouldin: {_esc(m1.get('kmeans_davies_bouldin', ''))}</div></div>
+        <div class="kpi"><div class="label">Agglomerative Metrics</div><div class="value">Sil {_esc(m1.get('agglomerative_silhouette', ''))}</div><div class="sub">Davies-Bouldin: {_esc(m1.get('agglomerative_davies_bouldin', ''))}</div></div>
+        <div class="kpi"><div class="label">Algorithm Agreement</div><div class="value">ARI {_esc(m1.get('adjusted_rand_index', ''))}</div><div class="sub">Top Commercial: Cluster {_esc(m1.get('top_commercial_cluster', ''))}</div></div>
+      </div>
       <div class="card">
         <h2>Task 1: Product Segmentation (K-Means vs Agglomerative)</h2>
         <div class="table-wrap">
@@ -381,6 +410,12 @@ def website() -> str:
 
     <!-- TASK 2 -->
     <section id="task2" class="tab-panel">
+      <div class="kpi-grid">
+        <div class="kpi"><div class="label">Pearson Correlation</div><div class="value">r = {_esc(m2.get('pearson_r', ''))}</div><div class="sub">p-value = {_esc(m2.get('pearson_p', ''))}</div></div>
+        <div class="kpi"><div class="label">Spearman Rank Corr</div><div class="value">ρ = {_esc(m2.get('spearman_rho', ''))}</div><div class="sub">p-value = {_esc(m2.get('spearman_p', ''))}</div></div>
+        <div class="kpi"><div class="label">Welch t-test (&ge;50% vs &lt;50%)</div><div class="value">t = {_esc(m2.get('high_vs_low_ttest_t', ''))}</div><div class="sub">p = {_esc(m2.get('high_vs_low_ttest_p', ''))} • MW-U p = {_esc(m2.get('mann_whitney_p', ''))}</div></div>
+        <div class="kpi"><div class="label">ANOVA &amp; Multiple OLS</div><div class="value">F = {_esc(m2.get('anova_f', ''))}</div><div class="sub">OLS R² = {_esc(m2.get('ols_r2', ''))} (Adj {_esc(m2.get('ols_adj_r2', ''))})</div></div>
+      </div>
       <div class="chart-grid">
         <div class="chart-card"><h3>Discount % vs Rating &amp; Tiers</h3><img src="/figures/task2_discount_rating_analysis.png" onclick="zoomImg(this.src)"/></div>
         <div class="chart-card"><h3>Category-Level Correlations</h3><img src="/figures/task2_category_correlations.png" onclick="zoomImg(this.src)"/></div>
@@ -407,6 +442,16 @@ def website() -> str:
 
     <!-- TASK 3 -->
     <section id="task3" class="tab-panel">
+      <div class="kpi-grid">
+        <div class="kpi"><div class="label">Reviews &amp; Cleaning</div><div class="value">{_esc(m3.get('total_reviews', ''))}</div><div class="sub">URLs cleaned from {_esc(m3.get('urls_cleaned_from_reviews', ''))} reviews</div></div>
+        <div class="kpi"><div class="label">Sentiment Split</div><div class="value">{_esc(s_counts.get('Positive', 0))} / {_esc(s_counts.get('Neutral', 0))} / {_esc(s_counts.get('Negative', 0))}</div><div class="sub">Positive / Neutral / Negative</div></div>
+        <div class="kpi"><div class="label">TF-IDF + LogReg CV</div><div class="value">{_esc(m3.get('tfidf_logreg_cv_accuracy', ''))}</div><div class="sub">5-Fold Cross-Validation Accuracy</div></div>
+        <div class="kpi"><div class="label">Rating–Text Mismatches</div><div class="value">{_esc(m3.get('high_rating_negative_review_count', 0))}</div><div class="sub">High Rating (&ge;4.0) w/ Negative Text</div></div>
+      </div>
+      <div class="card">
+        <h2>Top Negative Feedback Keywords</h2>
+        <div>{neg_terms_badges}</div>
+      </div>
       <div class="card">
         <h2>Interactive Review Cleaner &amp; Sentiment Analyzer</h2>
         <textarea id="reviewInput" rows="2" placeholder="Paste any customer review (with URLs or HTML) to test live cleaning & sentiment...">Absolutely love this product! Works smoothly. Visit https://spam.link &lt;br&gt; [Verified]</textarea>
@@ -439,6 +484,11 @@ def website() -> str:
 
     <!-- TASK 4 -->
     <section id="task4" class="tab-panel">
+      <div class="kpi-grid">
+        <div class="kpi"><div class="label">Duplicates Removed</div><div class="value">{_esc(m4.get('duplicates_removed', ''))}</div><div class="sub">{_esc(m4.get('initial_rows', ''))} rows &rarr; {_esc(m4.get('unique_products', ''))} unique IDs</div></div>
+        <div class="kpi"><div class="label">Bayesian Mean (C)</div><div class="value">{_esc(m4.get('bayesian_mean_C', ''))}</div><div class="sub">Catalog baseline rating</div></div>
+        <div class="kpi"><div class="label">Min Votes Threshold (m)</div><div class="value">{_esc(m4.get('bayesian_min_votes_m', ''))}</div><div class="sub">25th percentile review count</div></div>
+      </div>
       <div class="card">
         <h2>Interactive Product Ranking Simulator (Custom Weights)</h2>
         <div class="form-grid">
@@ -465,6 +515,12 @@ def website() -> str:
 
     <!-- TASK 5 -->
     <section id="task5" class="tab-panel">
+      <div class="kpi-grid">
+        <div class="kpi"><div class="label">IQR Outliers</div><div class="value">{_esc(m5.get('iqr_any_outlier_count', ''))}</div><div class="sub">Univariate 1.5×IQR bounds</div></div>
+        <div class="kpi"><div class="label">Isolation Forest</div><div class="value">{_esc(m5.get('isolation_forest_anomalies', ''))}</div><div class="sub">Multivariate anomalies</div></div>
+        <div class="kpi"><div class="label">Database Errors</div><div class="value">{_esc(anom_counts.get('Database Error', 0))}</div><div class="sub">Suspicious Discounts: {_esc(anom_counts.get('Suspicious Discount', 0))}</div></div>
+        <div class="kpi"><div class="label">Commercial Opps</div><div class="value">{_esc(anom_counts.get('Commercial Opportunity', 0))}</div><div class="sub">Premium: {_esc(anom_counts.get('Premium Product', 0))} • Viral: {_esc(anom_counts.get('Unusually Popular', 0))}</div></div>
+      </div>
       <div class="chart-grid">
         <div class="chart-card"><h3>Univariate IQR Box Plots</h3><img src="/figures/task5_iqr_boxplots.png" onclick="zoomImg(this.src)"/></div>
         <div class="chart-card"><h3>Isolation Forest &amp; Business Anomalies</h3><img src="/figures/task5_isolation_forest_anomalies.png" onclick="zoomImg(this.src)"/></div>

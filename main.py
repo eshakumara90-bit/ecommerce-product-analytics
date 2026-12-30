@@ -1,6 +1,7 @@
 """Main Entry Point: Runs all 6 E-Commerce Product Data Analysis Tasks."""
 
 import argparse
+import json
 from pathlib import Path
 
 from src.data_loader import load_ecommerce_data
@@ -96,6 +97,59 @@ def run_all(csv_path: str = "data/ecommerce_products.csv", output_dir: str = "ou
     t6 = run_predictive_rating_analysis(t3["df_with_sentiment"], output_dir=output_dir)
 
     results = {"task1": t1, "task2": t2, "task3": t3, "task4": t4, "task5": t5, "task6": t6}
+    metrics_payload = {
+        "task1": {
+            "optimal_k": t1["optimal_k"],
+            "kmeans_silhouette": t1["kmeans_silhouette"],
+            "kmeans_davies_bouldin": t1["kmeans_davies_bouldin"],
+            "agglomerative_silhouette": t1["agglomerative_silhouette"],
+            "agglomerative_davies_bouldin": t1["agglomerative_davies_bouldin"],
+            "adjusted_rand_index": t1["adjusted_rand_index"],
+            "top_commercial_cluster": t1["top_commercial_cluster"],
+        },
+        "task2": {
+            "pearson_r": t2["pearson_r"],
+            "pearson_p": t2["pearson_p"],
+            "spearman_rho": t2["spearman_rho"],
+            "spearman_p": t2["spearman_p"],
+            "high_vs_low_ttest_t": t2["high_vs_low_ttest_t"],
+            "high_vs_low_ttest_p": t2["high_vs_low_ttest_p"],
+            "mann_whitney_p": t2["mann_whitney_p"],
+            "anova_f": t2["anova_f"],
+            "anova_p": t2["anova_p"],
+            "kruskal_p": t2["kruskal_p"],
+            "ols_r2": t2["ols_r2"],
+            "ols_adj_r2": t2["ols_adj_r2"],
+        },
+        "task3": {
+            "total_reviews": t3["total_reviews"],
+            "urls_cleaned_from_reviews": t3["urls_cleaned_from_reviews"],
+            "sentiment_counts": t3["sentiment_counts"],
+            "tfidf_logreg_cv_accuracy": t3["tfidf_logreg_cv_accuracy"],
+            "high_rating_negative_review_count": t3["high_rating_negative_review_count"],
+            "low_rating_positive_review_count": t3["low_rating_positive_review_count"],
+            "top_negative_terms": t3["top_negative_terms"],
+        },
+        "task4": {
+            "initial_rows": t4["initial_rows"],
+            "unique_products": t4["unique_products"],
+            "duplicates_removed": t4["duplicates_removed"],
+            "bayesian_mean_C": t4["bayesian_mean_C"],
+            "bayesian_min_votes_m": t4["bayesian_min_votes_m"],
+        },
+        "task5": {
+            "total_unique_products": t5["total_unique_products"],
+            "iqr_any_outlier_count": t5["iqr_any_outlier_count"],
+            "isolation_forest_anomalies": t5["isolation_forest_anomalies"],
+            "anomaly_category_counts": t5["anomaly_category_counts"],
+        },
+        "task6": {
+            "best_model": t6["best_model"],
+            "residual_mean": t6["residual_mean"],
+            "residual_std": t6["residual_std"],
+        },
+    }
+    (Path(output_dir) / "metrics.json").write_text(json.dumps(metrics_payload, indent=2), encoding="utf-8")
     summary_path = Path(output_dir) / "executive_summary.md"
     generate_executive_summary(results, summary_path)
     print(f"Pipeline complete! Executive summary written to {summary_path}")

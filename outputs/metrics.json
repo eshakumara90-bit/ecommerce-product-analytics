@@ -1,0 +1,105 @@
+{
+  "task1": {
+    "optimal_k": 2,
+    "kmeans_silhouette": 0.1955,
+    "kmeans_davies_bouldin": 1.8167,
+    "agglomerative_silhouette": 0.2027,
+    "agglomerative_davies_bouldin": 1.905,
+    "adjusted_rand_index": 0.2202,
+    "top_commercial_cluster": 1
+  },
+  "task2": {
+    "pearson_r": -0.122,
+    "pearson_p": 0.0,
+    "spearman_rho": -0.0226,
+    "spearman_p": 0.39526,
+    "high_vs_low_ttest_t": -2.286,
+    "high_vs_low_ttest_p": 0.02273,
+    "mann_whitney_p": 0.37097,
+    "anova_f": 8.235,
+    "anova_p": 2e-05,
+    "kruskal_p": 0.28026,
+    "ols_r2": 0.1241,
+    "ols_adj_r2": 0.1179
+  },
+  "task3": {
+    "total_reviews": 1500,
+    "urls_cleaned_from_reviews": 554,
+    "sentiment_counts": {
+      "Positive": 1068,
+      "Neutral": 244,
+      "Negative": 188
+    },
+    "tfidf_logreg_cv_accuracy": 1.0,
+    "high_rating_negative_review_count": 117,
+    "low_rating_positive_review_count": 0,
+    "top_negative_terms": [
+      [
+        "worst",
+        69
+      ],
+      [
+        "waste",
+        67
+      ],
+      [
+        "poor",
+        57
+      ],
+      [
+        "disappointed",
+        36
+      ],
+      [
+        "terrible",
+        33
+      ],
+      [
+        "drains",
+        25
+      ],
+      [
+        "lags",
+        25
+      ],
+      [
+        "cheap",
+        25
+      ],
+      [
+        "flimsy",
+        25
+      ],
+      [
+        "damaged",
+        21
+      ]
+    ]
+  },
+  "task4": {
+    "initial_rows": 1500,
+    "unique_products": 1420,
+    "duplicates_removed": 80,
+    "bayesian_mean_C": 4.179,
+    "bayesian_min_votes_m": 71.0
+  },
+  "task5": {
+    "total_unique_products": 1420,
+    "iqr_any_outlier_count": 288,
+    "isolation_forest_anomalies": 57,
+    "anomaly_category_counts": {
+      "Normal": 1332,
+      "Multivariate Outlier": 31,
+      "Commercial Opportunity": 19,
+      "Premium Product": 10,
+      "Suspicious Discount": 10,
+      "Unusually Popular": 10,
+      "Database Error": 8
+    }
+  },
+  "task6": {
+    "best_model": "Gradient Boosting",
+    "residual_mean": 0.0125,
+    "residual_std": 0.2688
+  }
+}
